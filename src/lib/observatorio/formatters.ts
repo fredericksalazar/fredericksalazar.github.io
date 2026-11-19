@@ -20,6 +20,7 @@ export const formatPp = (v: number | null, dec = 2): string => {
 };
 
 const nfEntero = new Intl.NumberFormat("es-CO", { maximumFractionDigits: 0 });
+const nfDec2 = new Intl.NumberFormat("es-CO", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
 export const formatValor = (v: number | null, unidad: string, dec = 2): string => {
   if (v === null) return "—";
@@ -30,6 +31,12 @@ export const formatValor = (v: number | null, unidad: string, dec = 2): string =
       return `$${nfEntero.format(v)}`;
     case "personas":
       return `${nfEntero.format(v)} hab.`;
+    case "víctimas":
+    case "casos":
+    case "eventos/afectados":
+      return `${nfEntero.format(v)} ${unidad}`;
+    case "por 100k hab.":
+      return `${nfDec2.format(v)}`;
     default:
       return `${v.toFixed(dec)} ${unidad}`;
   }
@@ -46,6 +53,12 @@ export const formatDelta = (v: number | null, unidad: string, dec = 2): string =
       return `${sign}$${nfEntero.format(abs)}`;
     case "personas":
       return `${sign}${nfEntero.format(abs)} hab.`;
+    case "víctimas":
+    case "casos":
+    case "eventos/afectados":
+      return `${sign}${nfEntero.format(abs)} ${unidad}`;
+    case "por 100k hab.":
+      return `${sign}${nfDec2.format(abs)} pts`;
     default:
       return `${sign}${abs.toFixed(dec)} ${unidad}`;
   }
@@ -101,6 +114,7 @@ export const variacionClass = (
   if (semantic === "comercio") return isUp ? "var-good" : "var-bad";
   if (semantic === "deficit") return isUp ? "var-bad" : "var-good";
   if (semantic === "superavit") return isUp ? "var-good" : "var-bad";
+  if (semantic === "seguridad") return isUp ? "var-bad" : "var-good";
   return "var-neutral";
 };
 

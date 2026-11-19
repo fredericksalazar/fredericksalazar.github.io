@@ -24,6 +24,7 @@ import {
   getExterno,
   getDemografia,
   getSalarioMinimo,
+  getSeguridad,
 } from "../../lib/observatorio/data";
 import {
   DATASETS_PUBLICADOS,
@@ -48,6 +49,7 @@ const datasets = {
   externo: getExterno(),
   demografia: getDemografia(),
   "salario-minimo": getSalarioMinimo(),
+  seguridad: getSeguridad(),
 } as unknown as DatasetsHome;
 
 const indicadores = buildIndicadoresClave(datasets);

@@ -32,6 +32,8 @@ export function presLeyendaHtml(prefix: string, presidentes: Presidente[]): stri
   `;
 }
 
+export type TrazaPresidenteResult = Record<string, unknown> | Record<string, unknown>[];
+
 /**
  * Vincula el interruptor. Con `soloEnBarras`, se muestra únicamente en vista de
  * barras y se apaga al volver a línea.
@@ -40,7 +42,7 @@ export function bindColorPresidente(opts: {
   target: HTMLElement;
   ctx: ChartContext;
   prefix: string;
-  traza: (conPresidente: boolean) => Record<string, unknown>;
+  traza: (conPresidente: boolean) => TrazaPresidenteResult;
   soloEnBarras?: boolean;
 }): void {
   const { target, ctx, prefix, traza, soloEnBarras = false } = opts;
@@ -51,10 +53,15 @@ export function bindColorPresidente(opts: {
   input.dataset.bound = "true";
   const legend = root.querySelector<HTMLElement>(`[data-${prefix}-presidente-legend]`);
 
+  if (soloEnBarras) {
+    toggle.style.display = ctx.vista() === "barras" ? "" : "none";
+  }
+
   const aplicar = (conPresidente: boolean) => {
     input.checked = conPresidente;
     legend?.setAttribute("data-visible", conPresidente ? "true" : "false");
-    ctx.render([traza(conPresidente)]);
+    const res = traza(conPresidente);
+    ctx.render(Array.isArray(res) ? res : [res]);
   };
   input.addEventListener("change", () => aplicar(input.checked));
 

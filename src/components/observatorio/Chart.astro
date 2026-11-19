@@ -240,7 +240,83 @@ const chartElementId = `chart-${def.id}`;
   import { loadDatasets } from "../../lib/observatorio/data-client";
   import { registerChart, mountPlotly, reactPlotly } from "../../lib/observatorio/plotly-mount";
   import { onThemeChange } from "../../lib/theme-client";
-  import { aVista } from "../../lib/observatorio/charts";
+  import { COLORS, aVista } from "../../lib/observatorio/charts";
+  import {
+    getPresidentesClient,
+    presidenteForYear,
+    presidentesEnLeyenda,
+    type Presidente,
+  } from "../../lib/observatorio/presidentes-client";
+  import { presLeyendaHtml, presToggleHtml } from "../../lib/observatorio/chart-defs/color-presidente";
+
+  type TrazaTemporal = Record<string, unknown> & {
+    type?: string;
+    mode?: string;
+    x?: unknown[];
+    fill?: string;
+    line?: { color?: string; width?: number };
+    marker?: { color?: unknown };
+  };
+
+  /** Extrae años "YYYY" de un eje X temporal ("2026-10-01", "2026-10" o "2026"). */
+  function extraerAniosX(x: unknown): string[] | null {
+    if (!Array.isArray(x) || x.length === 0) return null;
+    const years: string[] = [];
+    for (const item of x) {
+      const s = String(item);
+      const m = /^(\d{4})(?:-\d{2}(?:-\d{2})?)?$/.exec(s);
+      if (!m) return null;
+      years.push(m[1]);
+    }
+    return years;
+  }
+
+  /** Determina si la traza es una serie temporal (línea o barra) que puede colorearse por presidente. */
+  function esTrazaColoreablePresidente(t: TrazaTemporal): boolean {
+    const type = t.type ?? "scatter";
+    if (type !== "scatter" && type !== "bar") return false;
+    if (type === "scatter" && (t.fill === "tonexty" || t.line?.width === 0)) return false;
+    if (type === "scatter" && typeof t.mode === "string" && !t.mode.includes("lines")) return false;
+    return extraerAniosX(t.x) !== null;
+  }
+
+  /** Inyecta color y hover del presidente para cada punto de las trazas temporales cuando está activo. */
+  function colorearTrazasPorPresidente(
+    trazas: unknown[],
+    presidentes: Presidente[],
+  ): unknown[] {
+    return (trazas as TrazaTemporal[]).map((t) => {
+      if (!esTrazaColoreablePresidente(t)) return t;
+      const years = extraerAniosX(t.x);
+      if (!years) return t;
+      const baseColor =
+        typeof t.line?.color === "string"
+          ? t.line.color
+          : typeof t.marker?.color === "string"
+            ? t.marker.color
+            : COLORS.brand;
+      const colors = years.map((y) => presidenteForYear(parseInt(y, 10), presidentes)?.color ?? baseColor);
+      const customdata = years.map((y) => {
+        const p = presidenteForYear(parseInt(y, 10), presidentes);
+        return [p?.nombre ?? "Sin datos", p?.partido ?? "—"];
+      });
+      const prevMarker = (t.marker && typeof t.marker === "object" ? t.marker : {}) as Record<string, unknown>;
+      const prevHover = typeof t.hovertemplate === "string" ? t.hovertemplate : "";
+      const hoverConPres =
+        prevHover && !prevHover.includes("Presidente:")
+          ? prevHover.replace(
+              "<extra></extra>",
+              `<br>Presidente: %{customdata[0]}<br><span style='color:${COLORS.textMuted}'>%{customdata[1]}</span><extra></extra>`,
+            )
+          : prevHover;
+      return {
+        ...t,
+        marker: { ...prevMarker, color: colors },
+        ...( !t.customdata ? { customdata } : {} ),
+        ...( hoverConPres ? { hovertemplate: hoverConPres } : {} ),
+      };
+    });
+  }
 
   /** Interruptor "Ver en barras" (UI-08): apagado = línea, encendido = barras. Único en todo el sitio. */
   function controlVistasHtml(activa: Vista): string {
@@ -252,28 +328,42 @@ const chartElementId = `chart-${def.id}`;
       </label>`;
   }
 
+  type ContextoInterno = ChartContext & {
+    cambiarVista(v: Vista): void;
+    cambiarPresidente(activo: boolean): void;
+    conPresidente(): boolean;
+  };
+
   /**
-   * Estado de vista de un gráfico y contexto para su receta. Toda redibujada
-   * pasa por aquí, así la vista elegida por el visitante y los controles propios
-   * de la receta nunca se pisan entre sí.
+   * Estado de vista y de color por presidente de un gráfico. Toda redibujada
+   * pasa por aquí, así la vista elegida por el visitante, el interruptor de
+   * presidente y los controles propios de la receta nunca se pisan entre sí.
    */
   function crearContexto(
     target: HTMLElement,
     trazas: unknown[],
     layout: Record<string, unknown>,
     vistaInicial: Vista,
-  ): ChartContext & { cambiarVista(v: Vista): void } {
+    presidentes: Presidente[] | null,
+    presInicial = false,
+  ): ContextoInterno {
     let vista = vistaInicial;
+    let conPres = presInicial;
     let trazasActuales = trazas;
     let layoutActual = layout;
     const suscriptores: ((v: Vista) => void)[] = [];
     const dibujar = () => {
       if (!window.Plotly) return;
-      const v = aVista(trazasActuales, vista, layoutActual);
+      const base =
+        conPres && presidentes && vista === "barras"
+          ? colorearTrazasPorPresidente(trazasActuales, presidentes)
+          : trazasActuales;
+      const v = aVista(base, vista, layoutActual);
       window.Plotly.react(target, v.trazas, v.layout);
     };
     return {
       vista: () => vista,
+      conPresidente: () => conPres,
       render(nuevas, nuevoLayout) {
         trazasActuales = nuevas;
         if (nuevoLayout) layoutActual = nuevoLayout;
@@ -283,20 +373,61 @@ const chartElementId = `chart-${def.id}`;
       cambiarVista(v) {
         if (v === vista) return;
         vista = v;
+        if (v === "linea" && conPres) conPres = false;
         dibujar();
         suscriptores.forEach((fn) => fn(v));
+      },
+      cambiarPresidente(activo) {
+        if (activo === conPres) return;
+        conPres = activo;
+        dibujar();
       },
     };
   }
 
-  function bindControlVistas(control: HTMLElement, ctx: { cambiarVista(v: Vista): void }) {
+  function bindControlVistas(control: HTMLElement, ctx: ContextoInterno) {
     const input = control.querySelector<HTMLInputElement>(".pres-toggle__input");
     if (!input || input.dataset.bound === "true") return;
     input.dataset.bound = "true";
     input.addEventListener("change", () => ctx.cambiarVista(input.checked ? "barras" : "linea"));
   }
 
-  const activeContexts = new Map<string, ChartContext & { cambiarVista(v: Vista): void }>();
+  function bindAutoPresidente(
+    root: HTMLElement,
+    prefix: string,
+    ctx: ContextoInterno,
+    soloEnBarras: boolean,
+  ) {
+    const toggle = root.querySelector<HTMLElement>(`[data-${prefix}-presidente-toggle]`);
+    const input = toggle?.querySelector<HTMLInputElement>(".pres-toggle__input");
+    if (!toggle || !input || input.dataset.bound === "true") return;
+    input.dataset.bound = "true";
+    const legend = root.querySelector<HTMLElement>(`[data-${prefix}-presidente-legend]`);
+
+    if (soloEnBarras) {
+      toggle.style.display = ctx.vista() === "barras" ? "" : "none";
+    }
+    input.checked = ctx.conPresidente();
+    legend?.setAttribute("data-visible", ctx.conPresidente() ? "true" : "false");
+
+    input.addEventListener("change", () => {
+      const activo = input.checked;
+      legend?.setAttribute("data-visible", activo ? "true" : "false");
+      ctx.cambiarPresidente(activo);
+    });
+
+    if (soloEnBarras) {
+      ctx.alCambiarVista((vista) => {
+        toggle.style.display = vista === "barras" ? "" : "none";
+        if (vista === "linea") {
+          input.checked = false;
+          legend?.setAttribute("data-visible", "false");
+        }
+      });
+    }
+  }
+
+  const activeContexts = new Map<string, ContextoInterno>();
 
   async function renderChart(
     host: HTMLElement,
@@ -319,27 +450,70 @@ const chartElementId = `chart-${def.id}`;
 
     const vistas = def.vistas ?? [];
     const conVistas = vistas.includes("barras");
-    const vista = activeContexts.get(def.id)?.vista() ?? vistas[0] ?? "linea";
+    const tieneBarrasNativas = (result.traces as TrazaTemporal[]).some((t) => t.type === "bar");
+    const vistaPorDefecto: Vista = vistas[0] ?? (tieneBarrasNativas ? "barras" : "linea");
+    const prevCtx = activeContexts.get(def.id);
+    const vista = prevCtx?.vista() ?? vistaPorDefecto;
+
+    // Si el gráfico (en barras o al pasar a barras) tiene eje X temporal y no
+    // define ya su propio interruptor de presidente, lo habilitamos automáticamente.
+    const esKpi = host.classList.contains("plotly-chart--kpi");
+    const yaTieneTogglePresidente = (result.headerHtml ?? "").includes("-presidente-toggle");
+    const trazasColoreables = (result.traces as TrazaTemporal[]).filter(esTrazaColoreablePresidente);
+    const admiteAutoPresidente =
+      !esKpi &&
+      !yaTieneTogglePresidente &&
+      (conVistas || tieneBarrasNativas) &&
+      trazasColoreables.length > 0;
+
+    let presidentes: Presidente[] | null = null;
+    let autoHeaderHtml = "";
+    let autoFooterHtml = "";
+    const autoPrefix = `auto-${def.id}`;
+
+    if (admiteAutoPresidente) {
+      presidentes = await getPresidentesClient();
+      if (signal?.aborted) return;
+      const allYears = Array.from(
+        new Set(
+          trazasColoreables.flatMap((t) => extraerAniosX(t.x) ?? []),
+        ),
+      ).sort();
+      const leyenda = presidentesEnLeyenda(allYears, presidentes);
+      if (leyenda.length > 0) {
+        const ocultoInicial = conVistas && vista !== "barras";
+        autoHeaderHtml = presToggleHtml(autoPrefix, ocultoInicial);
+        autoFooterHtml = presLeyendaHtml(autoPrefix, leyenda);
+      }
+    }
+
+    const combinedHeaderHtml = `${result.headerHtml ?? ""}${autoHeaderHtml}`;
+    const combinedFooterHtml = `${result.footerHtml ?? ""}${autoFooterHtml}`;
 
     if (headerSlot && conVistas) {
       // Se reconstruye completa en cada ejecución para no duplicar el control.
       headerSlot.innerHTML =
-        `<div class="chart-controls">${result.headerHtml ?? ""}${controlVistasHtml(vista)}</div>`;
-    } else if (headerSlot && result.headerHtml) {
-      headerSlot.innerHTML = result.headerHtml;
+        `<div class="chart-controls">${combinedHeaderHtml}${controlVistasHtml(vista)}</div>`;
+    } else if (headerSlot && combinedHeaderHtml) {
+      headerSlot.innerHTML = `<div class="chart-controls">${combinedHeaderHtml}</div>`;
     }
-    if (footerSlot && result.footerHtml) footerSlot.innerHTML = result.footerHtml;
+    if (footerSlot && combinedFooterHtml) footerSlot.innerHTML = combinedFooterHtml;
     if (result.pregunta && root) {
       const preg = root.querySelector<HTMLElement>(".chart-card__question");
       if (preg) preg.textContent = result.pregunta;
     }
 
+    const conPresInicial = prevCtx?.conPresidente() && vista === "barras" ? true : false;
+    const trazasParaDibujar =
+      conPresInicial && presidentes && vista === "barras"
+        ? colorearTrazasPorPresidente(result.traces, presidentes)
+        : result.traces;
+
     // Al re-renderizar por cambio de tema se conserva la vista que eligió el
     // visitante (p. ej. "barras"), no la vista por defecto de la receta.
-    const vistaBase = vistas[0] ?? "linea";
-    const dibujo = vista !== vistaBase
-      ? aVista(result.traces, vista, result.layout)
-      : { trazas: result.traces, layout: result.layout };
+    const dibujo = vista !== vistaPorDefecto
+      ? aVista(trazasParaDibujar, vista, result.layout)
+      : { trazas: trazasParaDibujar, layout: result.layout };
     const spec = {
       traces: dibujo.trazas,
       layout: dibujo.layout,
@@ -353,10 +527,13 @@ const chartElementId = `chart-${def.id}`;
 
     const target = document.getElementById(elementId);
     if (!target) return;
-    const ctx = crearContexto(target, result.traces, result.layout, vista);
+    const ctx = crearContexto(target, result.traces, result.layout, vista, presidentes, conPresInicial);
     activeContexts.set(def.id, ctx);
     const control = headerSlot?.querySelector<HTMLElement>("[data-vistas-control]");
     if (control) bindControlVistas(control, ctx);
+    if (admiteAutoPresidente && autoHeaderHtml && root) {
+      bindAutoPresidente(root, autoPrefix, ctx, conVistas);
+    }
     result.onMount?.(target, ctx);
   }
 

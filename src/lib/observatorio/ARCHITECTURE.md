@@ -50,6 +50,7 @@ public/data/
   data_pib.json                   ← odc-data-pipeline → JSON. Contrato: PIBData
   data_externo.json               ← odc-data-pipeline → JSON. Contrato: ExternoData
   data_demografia.json            ← odc-data-pipeline → JSON. Contrato: DemografiaData
+  data_seguridad.json             ← odc-data-pipeline → JSON. Contrato: SeguridadData
   data_comparativo_col_<key>.json ← odc-data-pipeline → JSON. Contrato: ComparativoData (uzb, cog, prt, gha, che)
   data_salario_minimo.json        ← odc-data-pipeline → JSON. Contrato: SalarioMinimoData
   data_ingresos.json              ← odc-data-pipeline → JSON. Contrato: IngresosData
@@ -81,6 +82,7 @@ src/lib/observatorio/
     comercio.ts          ← Defs del dominio "comercio".
     externo.ts           ← Defs del dominio "sector externo / monetario".
     demografia.ts        ← Defs del dominio "demografía".
+    seguridad.ts         ← Defs del dominio "seguridad y conflicto".
     comparativo.ts       ← Fábrica makeComparativoSet para comparativos entre países.
     indicadores-clave.ts ← Fábrica makeIndicadorClaveChart: gráficos `kpi-*` de 150 px de la Home
                            con referencia dibujada y lectura sincronizada (excepción UI-07/UI-08, spec 008).
@@ -115,6 +117,7 @@ src/pages/observatorio/
   comercio.astro         ← Dashboard "Comercio y Sector Externo".
   pib.astro              ← Dashboard "PIB".
   demografia.astro       ← Dashboard "Demografía".
+  seguridad.astro        ← Dashboard "Seguridad y Conflicto".
   acerca.astro           ← Página estática.
 ```
 

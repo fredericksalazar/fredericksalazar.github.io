@@ -73,7 +73,8 @@ export type SemanticIndicador =
   | "subempleo"
   | "comercio"
   | "deficit"
-  | "superavit";
+  | "superavit"
+  | "seguridad";
 
 // ───────────────────────────── EMPLEO ─────────────────────────────
 
@@ -626,4 +627,87 @@ export interface ComparativoFutbol {
     oponente: { valor_millones: number; puesto_mundial: number };
   };
   fuente: { nombre: string; url: string }[];
+}
+
+// ───────────────────────────── SEGURIDAD ─────────────────────────────
+
+export interface SeguridadSerieFila {
+  periodo: string;
+  homicidios: number | null;
+  homicidios_delta: number | null;
+  homicidios_variacion: Variacion;
+  tasa_homicidios: number | null;
+  tasa_homicidios_delta: number | null;
+  tasa_homicidios_variacion: Variacion;
+  secuestros: number | null;
+  secuestros_delta: number | null;
+  secuestros_variacion: Variacion;
+  extorsion: number | null;
+  extorsion_delta: number | null;
+  extorsion_variacion: Variacion;
+  terrorismo: number | null;
+  terrorismo_delta: number | null;
+  terrorismo_variacion: Variacion;
+  combates_afectacion: number | null;
+  combates_afectacion_delta: number | null;
+  combates_afectacion_variacion: Variacion;
+  masacres_casos: number | null;
+  masacres_victimas: number | null;
+}
+
+export interface SeguridadIndicadores {
+  tasa_homicidios: Indicador;
+  homicidios: Indicador;
+  secuestros: Indicador;
+  extorsion: Indicador;
+  terrorismo: Indicador;
+  combates_afectacion: Indicador;
+}
+
+export interface SeguridadDeptoItem {
+  cod_depto: string;
+  nombre_depto: string;
+  homicidios: number | null;
+  tasa_homicidios: number | null;
+  secuestros: number | null;
+  extorsion: number | null;
+  terrorismo: number | null;
+  combates_afectacion: number | null;
+}
+
+export interface SeguridadMetadata {
+  ultima_actualizacion: string;
+  fuentes: {
+    mindefensa: Fuente;
+    cnmh_sievcac: Fuente;
+    banco_mundial: Fuente;
+    calculo_propio?: Fuente;
+  };
+  definiciones: Record<string, string | number>;
+  cobertura: {
+    primer_periodo: string;
+    ultimo_periodo: string;
+    total_registros: number;
+    granularidad: "mensual";
+  };
+  notas?: string;
+}
+
+export interface SeguridadData {
+  metadata: SeguridadMetadata;
+  indicadores: SeguridadIndicadores;
+  serie: SeguridadSerieFila[];
+  historico: {
+    tasa_homicidios: Record<string, number>;
+    homicidios: Record<string, number>;
+    secuestros: Record<string, number>;
+    extorsion: Record<string, number>;
+    terrorismo: Record<string, number>;
+    combates_afectacion: Record<string, number>;
+  };
+  departamentos: {
+    periodo_corte: string;
+    ventana: "ultimos_12_meses" | "anio_cerrado";
+    items: SeguridadDeptoItem[];
+  };
 }

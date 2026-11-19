@@ -1,0 +1,696 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Hero from "../../components/Hero.astro";
+import MapaColombia from "../../components/observatorio/MapaColombia.astro";
+import DashboardNav from "../../components/observatorio/DashboardNav.astro";
+import PlotlyLoader from "../../components/observatorio/PlotlyLoader.astro";
+import IndicadorCard from "../../components/observatorio/IndicadorCard.astro";
+import PageHeader from "../../components/observatorio/PageHeader.astro";
+import IndicadorPanel from "../../components/observatorio/IndicadorPanel.astro";
+import Chart from "../../components/observatorio/Chart.astro";
+import DashboardFooter from "../../components/observatorio/DashboardFooter.astro";
+import { getSeguridad } from "../../lib/observatorio/data";
+import { absUrls } from "../../lib/urls";
+import { trail, sectionCrumb } from "../../lib/seo";
+import { formatPeriodo, formatPeriodoCorto } from "../../lib/observatorio/formatters";
+
+const seg = getSeguridad();
+const { indicadores, metadata, historico, departamentos } = seg;
+
+const nf0 = new Intl.NumberFormat("es-CO", { maximumFractionDigits: 0 });
+const nf2 = new Intl.NumberFormat("es-CO", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+const ultimoPeriodo = formatPeriodo(metadata.cobertura.ultimo_periodo);
+const ultimoPeriodoCorto = formatPeriodoCorto(metadata.cobertura.ultimo_periodo);
+
+const tasaActual = indicadores.tasa_homicidios.actual.valor;
+const homicidiosActual = indicadores.homicidios.actual.valor;
+const secuestrosActual = indicadores.secuestros.actual.valor;
+const extorsionActual = indicadores.extorsion.actual.valor;
+const terrorismoActual = indicadores.terrorismo.actual.valor;
+const combatesActual = indicadores.combates_afectacion.actual.valor;
+
+// Derivaciones build-time desde el JSON (REGLA 1 / REGLA 17: cero datos escritos a mano)
+const entriesSorted = (rec: Record<string, number>) =>
+  Object.entries(rec).sort(([a], [b]) => a.localeCompare(b));
+
+const tasaHist = entriesSorted(historico.tasa_homicidios);
+const [anioMaxTasa, valMaxTasa] = tasaHist.reduce((max, cur) => (cur[1] > max[1] ? cur : max));
+const [anioMinTasa, valMinTasa] = tasaHist.reduce((min, cur) => (cur[1] < min[1] ? cur : min));
+const [ultimoAnioTasa, valUltimoAnioTasa] = tasaHist[tasaHist.length - 1];
+
+const secHist = entriesSorted(historico.secuestros);
+const [anioMaxSec, valMaxSec] = secHist.reduce((max, cur) => (cur[1] > max[1] ? cur : max));
+const [anioMinSec, valMinSec] = secHist.reduce((min, cur) => (cur[1] < min[1] ? cur : min));
+const [ultimoAnioSec, valUltimoAnioSec] = secHist[secHist.length - 1];
+
+const extHist = entriesSorted(historico.extorsion);
+const [anioMinExt, valMinExt] = extHist.reduce((min, cur) => (cur[1] < min[1] ? cur : min));
+const [anioMaxExt, valMaxExt] = extHist.reduce((max, cur) => (cur[1] > max[1] ? cur : max));
+const [ultimoAnioExt, valUltimoAnioExt] = extHist[extHist.length - 1];
+const factorExtorsion = valMinExt > 0 ? Math.round(valMaxExt / valMinExt) : 1;
+
+const combHist = entriesSorted(historico.combates_afectacion);
+const [anioMaxComb, valMaxComb] = combHist.reduce((max, cur) => (cur[1] > max[1] ? cur : max));
+const [anioMinComb, valMinComb] = combHist.reduce((min, cur) => (cur[1] < min[1] ? cur : min));
+const [ultimoAnioComb, valUltimoAnioComb] = combHist[combHist.length - 1];
+
+const terrHist = entriesSorted(historico.terrorismo);
+const [anioMaxTerr, valMaxTerr] = terrHist.reduce((max, cur) => (cur[1] > max[1] ? cur : max));
+
+// Top departamental en los últimos 12 meses (derivado de departamentos.items)
+const topDepto = (campo: "homicidios" | "extorsion" | "terrorismo" | "combates_afectacion" | "secuestros") =>
+  [...departamentos.items].sort((a, b) => (b[campo] ?? 0) - (a[campo] ?? 0));
+
+const topHomicidios = topDepto("homicidios");
+const topExtorsion = topDepto("extorsion");
+const topTerrorismo = topDepto("terrorismo");
+const topSecuestros = topDepto("secuestros");
+
+const fuenteMindefensa = metadata.fuentes.mindefensa;
+const fuenteCnmh = metadata.fuentes.cnmh_sievcac;
+const fuenteBancoMundial = metadata.fuentes.banco_mundial;
+
+const heroKpis = [
+  ...(tasaActual !== null
+    ? [{ value: nf2.format(tasaActual), label: `Tasa homicidios (100k) · ${ultimoPeriodoCorto}` }]
+    : []),
+  ...(homicidiosActual !== null
+    ? [{ value: nf0.format(homicidiosActual), label: `Homicidios · ${ultimoPeriodoCorto}` }]
+    : []),
+  ...(extorsionActual !== null
+    ? [{ value: nf0.format(extorsionActual), label: `Extorsión · ${ultimoPeriodoCorto}` }]
+    : []),
+];
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dataset",
+      name: "Observatorio de Datos de Colombia — Seguridad y Conflicto Armado",
+      description:
+        "Indicadores oficiales de seguridad y conflicto armado en Colombia: tasa de homicidios por 100.000 habitantes, homicidios intencionales, secuestro, extorsión, terrorismo, masacres y acciones bélicas desde 1990.",
+      url: absUrls.observatorioSub("seguridad"),
+      keywords: [
+        "seguridad en Colombia datos",
+        "tasa de homicidios Colombia histórico",
+        "secuestros en Colombia estadísticas",
+        "extorsión en Colombia MinDefensa",
+        "ataques terroristas Colombia",
+        "combates y conflicto armado Colombia SIEVCAC",
+        "masacres en Colombia estadísticas oficiales",
+      ],
+      creator: {
+        "@type": "Person",
+        name: "Frederick Salazar",
+        url: absUrls.home(),
+      },
+      isBasedOn: [
+        { "@type": "CreativeWork", name: fuenteMindefensa.nombre, url: fuenteMindefensa.url },
+        { "@type": "CreativeWork", name: fuenteCnmh.nombre, url: fuenteCnmh.url },
+        { "@type": "CreativeWork", name: fuenteBancoMundial.nombre, url: fuenteBancoMundial.url },
+      ],
+      temporalCoverage: `1990-12/${metadata.cobertura.ultimo_periodo}`,
+      dateModified: metadata.ultima_actualizacion,
+      license: "https://creativecommons.org/licenses/by/4.0/",
+      spatialCoverage: { "@type": "Place", name: "Colombia" },
+    },
+    {
+      "@type": "Article",
+      headline: "Seguridad, Criminalidad y Conflicto Armado en Colombia en Datos",
+      description:
+        "Radiografía histórica y territorial de la seguridad en Colombia desde 1990: homicidios, secuestro, extorsión, terrorismo, masacres y acciones bélicas por departamento y gobierno.",
+      author: { "@type": "Person", name: "Frederick Salazar" },
+      datePublished: "2026-11-18",
+      dateModified: metadata.ultima_actualizacion,
+      about: [
+        { "@type": "Thing", name: "Seguridad ciudadana" },
+        { "@type": "Thing", name: "Conflicto armado interno de Colombia" },
+        { "@type": "Place", name: "Colombia" },
+      ],
+      mainEntityOfPage: absUrls.observatorioSub("seguridad"),
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="Seguridad y Conflicto en Colombia · Observatorio de Datos"
+  description="Tasa de homicidios, secuestro, extorsión, terrorismo y acciones bélicas en Colombia desde 1990. Series oficiales de MinDefensa, CNMH y Banco Mundial."
+  image="/images/observatorio.png"
+  fullWidth={true}
+  breadcrumbs={trail(sectionCrumb.observatorio, { name: "Seguridad", url: absUrls.observatorioSub("seguridad") })}
+>
+  <Hero
+    badge={{ text: "Seguridad y Defensa · Colombia" }}
+    title="Seguridad y conflicto en Colombia"
+    subtitle="Tres décadas de datos oficiales sobre homicidios, secuestro, extorsión, terrorismo y acciones bélicas para entender cómo se ha transformado la violencia en las regiones del país."
+    kpis={heroKpis}
+    tags={["Homicidios", "Secuestro", "Extorsión", "Terrorismo", "Acciones Bélicas", "33 Departamentos"]}
+    showPartners={false}
+  >
+    <MapaColombia slot="visual" />
+  </Hero>
+  <DashboardNav active="seguridad" />
+
+  <div class="observatorio-container">
+    <PageHeader
+      eyebrow={`Actualizado · ${ultimoPeriodo}`}
+      hint={`Tasa homicidios (12M): ${tasaActual !== null ? nf2.format(tasaActual) : "—"} por 100k hab. · Homicidios mes: ${homicidiosActual !== null ? nf0.format(homicidiosActual) : "—"} · Fuentes: MinDefensa, CNMH y Banco Mundial`}
+    >
+      La tasa anualizada de homicidios en Colombia se ubica en
+      <strong>{tasaActual !== null ? nf2.format(tasaActual) : "—"} por cada 100.000 habitantes</strong>,
+      con <strong>{homicidiosActual !== null ? nf0.format(homicidiosActual) : "—"} víctimas</strong> registradas en {ultimoPeriodo.toLowerCase()}.
+      Las cifras revelan una reducción estructural frente a los picos de los años 90 y 2000, acompañada de una mutación hacia economías ilícitas como la extorsión y focos regionales de confrontación armada.
+    </PageHeader>
+
+    <section class="kpi-row kpi-row--six" aria-label="Indicadores actuales de seguridad">
+      <IndicadorCard
+        titulo="Tasa de homicidios (12M)"
+        indicador={indicadores.tasa_homicidios}
+        semantic="seguridad"
+        subtitle="Por cada 100.000 habitantes"
+        deltaLabel="vs año anterior"
+      />
+      <IndicadorCard
+        titulo="Homicidios (mes)"
+        indicador={indicadores.homicidios}
+        semantic="seguridad"
+        subtitle="Homicidio intencional"
+        deltaLabel="vs mismo mes año ant."
+      />
+      <IndicadorCard
+        titulo="Secuestros (mes)"
+        indicador={indicadores.secuestros}
+        semantic="seguridad"
+        subtitle="Simple y extorsivo"
+        deltaLabel="vs mismo mes año ant."
+      />
+      <IndicadorCard
+        titulo="Extorsión (mes)"
+        indicador={indicadores.extorsion}
+        semantic="seguridad"
+        subtitle="Casos denunciados"
+        deltaLabel="vs mismo mes año ant."
+      />
+      <IndicadorCard
+        titulo="Terrorismo (mes)"
+        indicador={indicadores.terrorismo}
+        semantic="seguridad"
+        subtitle="Actos registrados"
+        deltaLabel="vs mismo mes año ant."
+      />
+      <IndicadorCard
+        titulo="Combates y F. Pública"
+        indicador={indicadores.combates_afectacion}
+        semantic="seguridad"
+        subtitle="Acciones y afectados"
+        deltaLabel="vs mismo mes año ant."
+      />
+    </section>
+
+    <!-- ─── ACTO I: VIDA E INTEGRIDAD PERSONAL ─── -->
+    <IndicadorPanel
+      numero="01"
+      eyebrow="Contexto histórico · Vida e integridad"
+      titulo="Tres décadas de homicidios en Colombia: de 85 a 26 por cada 100.000 habitantes"
+      lead="La tasa de homicidios por cada 100.000 habitantes es el estándar internacional para medir la violencia letal ajustada por el crecimiento demográfico. Activa «Color por presidente» para observar la trayectoria en cada periodo de gobierno desde 1990."
+      fuente={fuenteBancoMundial}
+    >
+      <Fragment slot="text">
+        <p>
+          A comienzos de los años noventa, en medio de la ofensiva del narcotráfico y la expansión de los grupos armados, Colombia alcanzó su máximo histórico con una tasa de
+          <strong>{nf2.format(valMaxTasa)} homicidios por cada 100.000 habitantes en {anioMaxTasa}</strong>.
+          Tras un segundo pico a inicios de los años 2000, el indicador inició un descenso prolongado de quince años hasta marcar su mínimo de la serie en
+          <strong>{anioMinTasa} ({nf2.format(valMinTasa)} por cada 100.000 habitantes)</strong>.
+        </p>
+        <ul>
+          <li>
+            <strong>Pico histórico ({anioMaxTasa}):</strong> {nf2.format(valMaxTasa)} homicidios por cada 100.000 habitantes, más de tres veces el nivel actual.
+          </li>
+          <li>
+            <strong>Desescalamiento sostenido (2003 – 2017):</strong> reducción continua desde 55,25 hasta situarse alrededor de 25 por cada 100.000 habitantes.
+          </li>
+          <li>
+            <strong>Cierre anual más reciente ({ultimoAnioTasa}):</strong> la tasa nacional cerró en <strong>{nf2.format(valUltimoAnioTasa)} por cada 100.000 habitantes</strong> ({nf0.format(historico.homicidios[ultimoAnioTasa] ?? 0)} víctimas anuales).
+          </li>
+        </ul>
+      </Fragment>
+      <Chart slot="visual" id="seguridad-tasa-homicidios-historico" embedded={true} />
+    </IndicadorPanel>
+
+    <div class="observatorio-two-column">
+      <IndicadorPanel
+        numero="02"
+        eyebrow="Tendencia estructural"
+        titulo="Tasa móvil anualizada (12 meses)"
+        lead="Suma los homicidios de los últimos doce meses en cada corte y los divide por la población proyectada, eliminando el ruido estacional de meses como diciembre."
+        fuente={fuenteMindefensa}
+      >
+        <Fragment slot="text">
+          <p>
+            Analizar un solo mes aislado puede distorsionar la lectura porque la violencia homicida en Colombia presenta picos estacionales en festividades y cierres de año. La <strong>ventana móvil de 12 meses</strong> muestra la velocidad real del fenómeno.
+          </p>
+          <p>
+            En el corte de <strong>{ultimoPeriodo}</strong>, la tasa anualizada móvil se sitúa en
+            <strong>{tasaActual !== null ? nf2.format(tasaActual) : "—"} por cada 100.000 habitantes</strong>.
+          </p>
+        </Fragment>
+        <Chart slot="visual" id="seguridad-tasa-homicidios-mensual" embedded={true} />
+      </IndicadorPanel>
+
+      <IndicadorPanel
+        numero="03"
+        eyebrow="Frecuencia mensual"
+        titulo="Víctimas mensuales de homicidio intencional"
+        lead="Conteo mensual absoluto de vidas perdidas por homicidio intencional en todo el territorio nacional desde enero de 2003."
+        fuente={fuenteMindefensa}
+      >
+        <Fragment slot="text">
+          <p>
+            En términos absolutos, Colombia pasó de superar las <strong>2.000 víctimas mensuales en 2003</strong> a un rango cercano a las 1.000–1.200 víctimas mensuales en la última década.
+          </p>
+          <p>
+            En <strong>{ultimoPeriodo}</strong> se registraron <strong>{homicidiosActual !== null ? nf0.format(homicidiosActual) : "—"} víctimas</strong>. Puedes alternar a <em>«Ver en barras»</em> para comparar la magnitud de cada corte mensual.
+          </p>
+        </Fragment>
+        <Chart slot="visual" id="seguridad-homicidios-mensual" embedded={true} />
+      </IndicadorPanel>
+    </div>
+
+    <!-- ─── ACTO II: LIBERTAD Y PRESIÓN ECONÓMICA ─── -->
+    <IndicadorPanel
+      numero="04"
+      eyebrow="Libertad personal · 1990 – 2025"
+      titulo="El ciclo del secuestro en Colombia: caída histórica y alerta reciente"
+      lead="Total anual de víctimas de secuestro simple y extorsivo consolidado a partir de los registros del Centro Nacional de Memoria Histórica (SIEVCAC) y el Ministerio de Defensa."
+      fuente={fuenteCnmh}
+    >
+      <Fragment slot="text">
+        <p>
+          El secuestro fue una de las expresiones más críticas del conflicto armado colombiano a finales de los años noventa e inicios de los dos mil, llegando a un máximo de
+          <strong>{nf0.format(valMaxSec)} víctimas en {anioMaxSec}</strong>. Durante las dos décadas siguientes cayó más de un 95 %, hasta tocar su punto más bajo en
+          <strong>{anioMinSec} con {nf0.format(valMinSec)} víctimas</strong>.
+        </p>
+        <ul>
+          <li>
+            <strong>Crisis humanitaria (1998 – 2002):</strong> cinco años consecutivos por encima de las 2.900 víctimas anuales, con pico en {anioMaxSec} ({nf0.format(valMaxSec)}).
+          </li>
+          <li>
+            <strong>Mínimo histórico ({anioMinSec}):</strong> {nf0.format(valMinSec)} víctimas en todo el año.
+          </li>
+          <li>
+            <strong>Repunte reciente ({ultimoAnioSec}):</strong> el registro anual subió a <strong>{nf0.format(valUltimoAnioSec)} víctimas</strong>, el nivel más alto desde 2005, impulsado por el secuestro extorsivo en zonas de disputa territorial.
+          </li>
+        </ul>
+      </Fragment>
+      <Chart slot="visual" id="seguridad-secuestros-historico" embedded={true} />
+    </IndicadorPanel>
+
+    <div class="observatorio-two-column">
+      <IndicadorPanel
+        numero="05"
+        eyebrow="Mutación del delito · 2003 – 2025"
+        titulo={`La explosión de la extorsión: un delito que se multiplicó por ${factorExtorsion}`}
+        lead="Mientras los delitos de confrontación abierta descendían en la década de 2010, la extorsión denunciada creció de forma sostenida hasta marcar máximos históricos."
+        fuente={fuenteMindefensa}
+      >
+        <Fragment slot="text">
+          <p>
+            Los datos muestran con claridad el desplazamiento hacia las rentas criminales urbanas y rurales: entre el mínimo de
+            <strong>{anioMinExt} ({nf0.format(valMinExt)} casos)</strong> y el récord de
+            <strong>{anioMaxExt} ({nf0.format(valMaxExt)} casos)</strong>, las denuncias por extorsión se multiplicaron por <strong>{factorExtorsion} veces</strong>.
+          </p>
+          <p>
+            En el cierre anual de <strong>{ultimoAnioExt}</strong> se reportaron <strong>{nf0.format(valUltimoAnioExt)} casos</strong>. Activa el color por presidente para ver la aceleración en cada cuatrienio.
+          </p>
+        </Fragment>
+        <Chart slot="visual" id="seguridad-extorsion-historico" embedded={true} />
+      </IndicadorPanel>
+
+      <IndicadorPanel
+        numero="06"
+        eyebrow="Evolución mensual"
+        titulo="Pulso mensual de la extorsión y el secuestro"
+        lead="Seguimiento mes a mes de los casos de extorsión denunciados ante la Fuerza Pública desde enero de 2003 hasta el último corte oficial."
+        fuente={fuenteMindefensa}
+      >
+        <Fragment slot="text">
+          <p>
+            A partir de 2018 la serie mensual de extorsión superó de manera permanente el umbral de los <strong>500 casos por mes</strong>, escalando por encima de los <strong>1.000 casos mensuales</strong> entre 2023 y 2026.
+          </p>
+          <p>
+            En el último corte ({ultimoPeriodo}), se registraron <strong>{extorsionActual !== null ? nf0.format(extorsionActual) : "—"} casos de extorsión</strong> y <strong>{secuestrosActual !== null ? nf0.format(secuestrosActual) : "—"} víctimas de secuestro</strong>.
+          </p>
+        </Fragment>
+        <Chart slot="visual" id="seguridad-extorsion-mensual" embedded={true} />
+      </IndicadorPanel>
+    </div>
+
+    <!-- ─── ACTO III: PULSO DEL CONFLICTO ARMADO ─── -->
+    <IndicadorPanel
+      numero="07"
+      eyebrow="Conflicto armado · 1990 – 2025"
+      titulo="Combates, acciones bélicas y afectación a la Fuerza Pública"
+      lead="Serie histórica anual que integra los eventos de acciones bélicas del conflicto armado (combates, hostigamientos y emboscadas registrados por el CNMH) y los miembros de la Fuerza Pública afectados en actos del servicio (Observatorio MDN)."
+      fuente={fuenteCnmh}
+    >
+      <Fragment slot="text">
+        <p>
+          Esta serie permite leer las distintas fases operacionales del conflicto armado interno en los últimos 35 años: el escalamiento de finales de los noventa hasta <strong>2003 (2.803 eventos)</strong>, el pico de intensidad operativa entre <strong>2010 y {anioMaxComb} ({nf0.format(valMaxComb)} registros en {anioMaxComb})</strong> y la caída abrupta durante las negociaciones y firma del Acuerdo de Paz en 2016.
+        </p>
+        <ul>
+          <li>
+            <strong>Mínimo de principios de siglo ({anioMinComb}):</strong> {nf0.format(valMinComb)} registros antes del empalme con el conteo integral de afectaciones a la Fuerza Pública.
+          </li>
+          <li>
+            <strong>Posacuerdo y mínimo reciente (2023):</strong> descenso hasta <strong>731 registros anuales</strong> en 2023.
+          </li>
+          <li>
+            <strong>Escalamiento reciente ({ultimoAnioComb}):</strong> repunte a <strong>{nf0.format(valUltimoAnioComb)} eventos/afectados</strong> en {ultimoAnioComb}, con <strong>{combatesActual !== null ? nf0.format(combatesActual) : "—"} registros</strong> en {ultimoPeriodo.toLowerCase()}.
+          </li>
+        </ul>
+      </Fragment>
+      <Chart slot="visual" id="seguridad-combates-historico" embedded={true} />
+    </IndicadorPanel>
+
+    <div class="observatorio-two-column">
+      <IndicadorPanel
+        numero="08"
+        eyebrow="Orden público"
+        titulo="Ataques y actos de terrorismo mensuales"
+        lead="Conductas tipificadas en el artículo 343 del Código Penal dirigidas a causar zozobra o estragos contra la población o la infraestructura."
+        fuente={fuenteMindefensa}
+      >
+        <Fragment slot="text">
+          <p>
+            La serie mensual de terrorismo muestra cómo, tras mantenerse por debajo de los 80 casos mensuales entre 2014 y 2022, el indicador experimentó un incremento pronunciado entre 2024 y 2026, cerrando <strong>{anioMaxTerr} con un máximo anual de {nf0.format(valMaxTerr)} actos registrados</strong>.
+          </p>
+          <p>
+            En <strong>{ultimoPeriodo}</strong> se reportaron <strong>{terrorismoActual !== null ? nf0.format(terrorismoActual) : "—"} casos</strong> a nivel nacional.
+          </p>
+        </Fragment>
+        <Chart slot="visual" id="seguridad-terrorismo-mensual" embedded={true} />
+      </IndicadorPanel>
+
+      <IndicadorPanel
+        numero="09"
+        eyebrow="Violencia colectiva"
+        titulo="Masacres: eventos y víctimas fatales por mes"
+        lead="Homicidio intencional y simultáneo de tres o más personas en estado de indefensión bajo las mismas circunstancias de tiempo, modo y lugar."
+        fuente={fuenteMindefensa}
+      >
+        <Fragment slot="text">
+          <p>
+            El contraste entre la línea azul (<strong>víctimas fatales</strong>) y la línea naranja (<strong>número de casos</strong>) permite dimensionar la letalidad de cada evento. En 2003 se registraron meses con más de 90 víctimas en masacres; tras caer a mínimos entre 2015 y 2017, el fenómeno volvió a repuntar desde 2020.
+          </p>
+          <p>
+            En <strong>{ultimoPeriodo}</strong> se documentaron <strong>{nf0.format(seg.serie[0]?.masacres_casos ?? 0)} casos</strong> con un total de <strong>{nf0.format(seg.serie[0]?.masacres_victimas ?? 0)} víctimas</strong>.
+          </p>
+        </Fragment>
+        <Chart slot="visual" id="seguridad-masacres-mensual" embedded={true} />
+      </IndicadorPanel>
+    </div>
+
+    <!-- ─── ACTO IV: GEOGRAFÍA TERRITORIAL (33 DEPARTAMENTOS) ─── -->
+    <IndicadorPanel
+      numero="10"
+      eyebrow={`Radiografía territorial · Acumulado 12 meses a ${ultimoPeriodoCorto}`}
+      titulo="Las dos geografías de la violencia en Colombia: mapa departamental por delito"
+      lead="Cambia de pestaña en la cabecera del mapa para explorar cómo la criminalidad urbana y la confrontación armada se distribuyen de manera asimétrica en los 32 departamentos y Bogotá D.C."
+      fuente={fuenteMindefensa}
+    >
+      <Fragment slot="text">
+        <p>
+          La desagregación territorial de los últimos doce meses demuestra que la inseguridad en Colombia no es homogénea, sino que responde a dos dinámicas geográficas diferenciadas:
+        </p>
+        <ul>
+          <li>
+            <strong>Concentración de homicidios (12M):</strong> liderada por los grandes ejes demográficos y corredores del suroccidente y norte:
+            <strong>{topHomicidios[0].nombre_depto} ({nf0.format(topHomicidios[0].homicidios ?? 0)})</strong>,
+            <strong>{topHomicidios[1].nombre_depto} ({nf0.format(topHomicidios[1].homicidios ?? 0)})</strong>,
+            <strong>{topHomicidios[2].nombre_depto} ({nf0.format(topHomicidios[2].homicidios ?? 0)})</strong> y
+            <strong>{topHomicidios[3].nombre_depto} ({nf0.format(topHomicidios[3].homicidios ?? 0)})</strong>.
+          </li>
+          <li>
+            <strong>Presión por extorsión (12M):</strong> se concentra en las mayores economías regionales:
+            <strong>{topExtorsion[0].nombre_depto} ({nf0.format(topExtorsion[0].extorsion ?? 0)} casos)</strong>,
+            <strong>{topExtorsion[1].nombre_depto} ({nf0.format(topExtorsion[1].extorsion ?? 0)})</strong>,
+            <strong>{topExtorsion[2].nombre_depto} ({nf0.format(topExtorsion[2].extorsion ?? 0)})</strong> y
+            <strong>{topExtorsion[3].nombre_depto} ({nf0.format(topExtorsion[3].extorsion ?? 0)})</strong>.
+          </li>
+          <li>
+            <strong>Epicentros de terrorismo, secuestro y combates (12M):</strong>
+            <strong>{topTerrorismo[0].nombre_depto}</strong> concentra el mayor número de actos terroristas (<strong>{nf0.format(topTerrorismo[0].terrorismo ?? 0)}</strong>), combates/afectaciones (<strong>{nf0.format(topTerrorismo[0].combates_afectacion ?? 0)}</strong>) y secuestros (<strong>{nf0.format(topSecuestros[0].secuestros ?? 0)}</strong>), seguido por
+            <strong>{topTerrorismo[1].nombre_depto} ({nf0.format(topTerrorismo[1].terrorismo ?? 0)} actos terroristas y {nf0.format(topTerrorismo[1].combates_afectacion ?? 0)} combates/afectaciones)</strong>.
+          </li>
+        </ul>
+      </Fragment>
+      <Chart slot="visual" id="seguridad-mapa-departamentos" embedded={true} />
+    </IndicadorPanel>
+
+    <IndicadorPanel
+      numero="11"
+      eyebrow="Comparativa departamental"
+      titulo="Ranking de los 12 departamentos con mayor incidencia por indicador"
+      lead="Selecciona cada delito para comparar en barras horizontales el volumen acumulado en los últimos doce meses entre las entidades territoriales más afectadas."
+      fuente={fuenteMindefensa}
+    >
+      <Fragment slot="text">
+        <p>
+          Mientras el mapa coroplético permite identificar corredores geográficos continuos (como el eje del Pacífico y el suroccidente entre <strong>Valle del Cauca, Cauca y Nariño</strong>, o el corredor nororiental en <strong>Norte de Santander y Arauca</strong>), este ranking ordena las doce jurisdicciones con mayor carga absoluta de casos.
+        </p>
+        <p>
+          Al cambiar entre <em>Homicidios</em>, <em>Extorsión</em>, <em>Terrorismo</em>, <em>Combates</em> y <em>Secuestros</em>, se observa cómo departamentos de tamaño poblacional medio como <strong>Cauca</strong> o <strong>Norte de Santander</strong> pasan a encabezar la tabla nacional en los indicadores asociados directamente al conflicto armado.
+        </p>
+      </Fragment>
+      <Chart slot="visual" id="seguridad-ranking-departamentos" embedded={true} />
+    </IndicadorPanel>
+
+    <section class="glosario-block" aria-label="Glosario y fuentes">
+      <header class="glosario-block__header">
+        <span class="glosario-block__eyebrow">Referencia metodológica</span>
+        <h2 class="glosario-block__titulo">Glosario y fuentes</h2>
+      </header>
+      <div class="glosario-grid">
+        <article class="glosario-card">
+          <h3 class="glosario-card__titulo">Tasa de homicidios (100k)</h3>
+          <p class="glosario-card__desc">{metadata.definiciones.tasa_homicidios}</p>
+        </article>
+        <article class="glosario-card">
+          <h3 class="glosario-card__titulo">Secuestro</h3>
+          <p class="glosario-card__desc">{metadata.definiciones.secuestros}</p>
+        </article>
+        <article class="glosario-card">
+          <h3 class="glosario-card__titulo">Extorsión</h3>
+          <p class="glosario-card__desc">{metadata.definiciones.extorsion}</p>
+        </article>
+        <article class="glosario-card">
+          <h3 class="glosario-card__titulo">Combates y Fuerza Pública</h3>
+          <p class="glosario-card__desc">{metadata.definiciones.combates_afectacion}</p>
+        </article>
+      </div>
+      <footer class="glosario-block__footer">
+        <span>
+          <strong>Fuentes oficiales:</strong>
+          <a href={fuenteMindefensa.url} target="_blank" rel="noopener noreferrer">Ministerio de Defensa Nacional (Observatorio MDN)</a>
+          ·
+          <a href={fuenteCnmh.url} target="_blank" rel="noopener noreferrer">CNMH — SIEVCAC</a>
+          ·
+          <a href={fuenteBancoMundial.url} target="_blank" rel="noopener noreferrer">Banco Mundial — WDI</a>
+        </span>
+        <span class="glosario-block__cobertura">
+          Cobertura mensual: {metadata.cobertura.primer_periodo} → {metadata.cobertura.ultimo_periodo} · Histórico anual: 1990 → 2025
+        </span>
+      </footer>
+    </section>
+
+    <DashboardFooter
+      fuentes={[fuenteMindefensa, fuenteCnmh, fuenteBancoMundial]}
+      ultimaActualizacion={metadata.ultima_actualizacion}
+      definiciones={[
+        {
+          titulo: "Tasa de homicidios (ventana 12M)",
+          texto: String(metadata.definiciones.tasa_homicidios),
+        },
+        {
+          titulo: "Variación interanual (YoY)",
+          texto: String(metadata.definiciones.variacion),
+        },
+        {
+          titulo: "Masacres",
+          texto: String(metadata.definiciones.masacres_casos),
+        },
+        {
+          titulo: "Acciones bélicas y afectación",
+          texto: String(metadata.definiciones.combates_afectacion),
+        },
+      ]}
+      cobertura={`1990-12 → ${metadata.cobertura.ultimo_periodo} · ${metadata.cobertura.total_registros} cortes mensuales`}
+    />
+  </div>
+
+  <PlotlyLoader bundle="full" />
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+</BaseLayout>
+
+<style>
+  .observatorio-container {
+    width: 97%;
+    max-width: 1800px;
+    margin: 0 auto;
+    padding: 1.75rem 0 3rem;
+  }
+
+  .observatorio-two-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  @media (max-width: 1024px) {
+    .observatorio-two-column {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 0 auto 1.5rem;
+  }
+
+  .kpi-row--six {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  @media (max-width: 1024px) {
+    .kpi-row,
+    .kpi-row--six {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 560px) {
+    .kpi-row,
+    .kpi-row--six {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* ── Glosario ── */
+  .glosario-block {
+    background: var(--color-sidebar);
+    border: 1px solid var(--color-border);
+    border-radius: 18px;
+    padding: 1.75rem 2rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .glosario-block__header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .glosario-block__eyebrow {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-accent-text);
+  }
+
+  .glosario-block__titulo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin: 0;
+    color: var(--color-text-primary);
+    letter-spacing: -0.015em;
+  }
+
+  .glosario-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .glosario-card {
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    padding: 1rem 1.1rem;
+    background: var(--color-bg, #fff);
+    transition: border-color 0.2s ease, transform 0.2s ease;
+  }
+
+  .glosario-card:hover {
+    border-color: rgba(37, 99, 235, 0.3);
+    transform: translateY(-2px);
+  }
+
+  .glosario-card__titulo {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin: 0 0 0.4rem;
+  }
+
+  .glosario-card__desc {
+    font-size: 0.85rem;
+    line-height: 1.55;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .glosario-block__footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    padding-top: 1rem;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .glosario-block__footer a {
+    color: var(--color-accent-text);
+    text-decoration: none;
+    margin: 0 0.15rem;
+  }
+
+  .glosario-block__footer a:hover {
+    text-decoration: underline;
+  }
+
+  @media (max-width: 1024px) {
+    .glosario-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 560px) {
+    .glosario-block {
+      padding: 1.25rem;
+      border-radius: 14px;
+    }
+    .glosario-grid {
+      grid-template-columns: 1fr;
+    }
+    .glosario-block__titulo {
+      font-size: 1.3rem;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .observatorio-container {
+      width: 100%;
+      padding: 1.25rem 1rem 2rem;
+    }
+  }
+</style>

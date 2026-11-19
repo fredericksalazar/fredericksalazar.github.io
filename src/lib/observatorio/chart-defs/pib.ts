@@ -37,6 +37,7 @@ export const pibTotal: ChartDef = {
   datasets: ["pib"],
   height: 340,
   ariaLabel: "PIB total de Colombia",
+  vistas: ["linea", "barras"],
   build({ pib }) {
     const { x, y } = extractSerie(pib!.serie, "pib_total");
     return {

@@ -238,11 +238,11 @@ export const salarioMinimoVariacion: ChartDef = {
 export const poblacionHistorica: ChartDef = {
   id: "poblacion-historica",
   titulo: "Población histórica de Colombia",
-  pregunta: "Población total anual desde 1960.",
+  pregunta: "Población total anual desde 1960. Activa «Color por presidente» para ver quién gobernaba cada año.",
   fuenteTexto: "Banco Mundial — World Development Indicators · Presidentes: Registraduría Nacional",
   datasets: ["demografia"],
   height: 420,
-  ariaLabel: "Población total histórica de Colombia desde 1960",
+  ariaLabel: "Población total histórica de Colombia desde 1960 con opción de color por presidente",
   build({ demografia }) {
     return buildHistorico("poblacion-historica", {
       historico: demografia!.historico,
@@ -250,7 +250,6 @@ export const poblacionHistorica: ChartDef = {
       hoverSuffix: " hab.",
       hoverDecimals: 0,
       yaxisTickSuffix: "",
-      presidenteToggle: false,
     });
   },
 };
@@ -305,6 +304,86 @@ export const comercioHistorico: ChartDef = {
       historico: comercio!.historico,
       name: "Exportaciones",
       hoverSuffix: "% PIB",
+      referencias: { maximo: true, minimo: true, promedio: true },
+    });
+  },
+};
+
+export const seguridadTasaHomicidiosHistorico: ChartDef = {
+  id: "seguridad-tasa-homicidios-historico",
+  titulo: "Tasa histórica de homicidios en Colombia (1990–2025)",
+  pregunta: "Homicidios intencionales por cada 100.000 habitantes desde 1990. Activa «Color por presidente» para ver quién gobernó la mayor parte de cada año.",
+  fuenteTexto: "Banco Mundial (UNODC) y Ministerio de Defensa Nacional · Presidentes: Registraduría Nacional",
+  datasets: ["seguridad"],
+  height: 420,
+  ariaLabel: "Tasa histórica de homicidios por cada 100.000 habitantes en Colombia desde 1990 con opción de color por presidente",
+  build({ seguridad }) {
+    return buildHistorico("seguridad-tasa-homicidios-historico", {
+      historico: seguridad!.historico.tasa_homicidios,
+      name: "Tasa de homicidios",
+      hoverSuffix: " por 100k hab.",
+      hoverDecimals: 2,
+      yaxisTickSuffix: "",
+      referencias: { maximo: true, minimo: true, promedio: true },
+    });
+  },
+};
+
+export const seguridadSecuestrosHistorico: ChartDef = {
+  id: "seguridad-secuestros-historico",
+  titulo: "Secuestros históricos en Colombia (1990–2025)",
+  pregunta: "Total anual de víctimas de secuestro (simple y extorsivo) desde 1990. Activa «Color por presidente» para ver bajo qué gobierno ocurrió cada ciclo.",
+  fuenteTexto: "Ministerio de Defensa Nacional (Observatorio MDN) y CNMH (SIEVCAC) · Presidentes: Registraduría Nacional",
+  datasets: ["seguridad"],
+  height: 420,
+  ariaLabel: "Total anual de víctimas de secuestro en Colombia desde 1990 con opción de color por presidente",
+  build({ seguridad }) {
+    return buildHistorico("seguridad-secuestros-historico", {
+      historico: seguridad!.historico.secuestros,
+      name: "Secuestros",
+      hoverSuffix: " víctimas",
+      hoverThousands: true,
+      yaxisTickSuffix: "",
+      referencias: { maximo: true, minimo: true, promedio: true },
+    });
+  },
+};
+
+export const seguridadExtorsionHistorico: ChartDef = {
+  id: "seguridad-extorsion-historico",
+  titulo: "Extorsión anual en Colombia (2003–2025)",
+  pregunta: "Total anual de casos de extorsión denunciados desde 2003. Activa «Color por presidente» para ver la evolución por periodo de gobierno.",
+  fuenteTexto: "Ministerio de Defensa Nacional (Observatorio MDN) · Presidentes: Registraduría Nacional",
+  datasets: ["seguridad"],
+  height: 420,
+  ariaLabel: "Total anual de casos de extorsión en Colombia desde 2003 con opción de color por presidente",
+  build({ seguridad }) {
+    return buildHistorico("seguridad-extorsion-historico", {
+      historico: seguridad!.historico.extorsion,
+      name: "Extorsión",
+      hoverSuffix: " casos",
+      hoverThousands: true,
+      yaxisTickSuffix: "",
+      referencias: { maximo: true, minimo: true, promedio: true },
+    });
+  },
+};
+
+export const seguridadCombatesHistorico: ChartDef = {
+  id: "seguridad-combates-historico",
+  titulo: "Acciones bélicas y afectación a la Fuerza Pública (1990–2025)",
+  pregunta: "Eventos anuales de combates, hostigamientos y miembros de la Fuerza Pública afectados en actos del servicio. Activa «Color por presidente» para explorar cada ciclo del conflicto.",
+  fuenteTexto: "CNMH (SIEVCAC) y Ministerio de Defensa Nacional · Presidentes: Registraduría Nacional",
+  datasets: ["seguridad"],
+  height: 420,
+  ariaLabel: "Histórico anual de acciones bélicas, combates y afectación a la Fuerza Pública desde 1990 con opción de color por presidente",
+  build({ seguridad }) {
+    return buildHistorico("seguridad-combates-historico", {
+      historico: seguridad!.historico.combates_afectacion,
+      name: "Combates y afectación",
+      hoverSuffix: " eventos/afectados",
+      hoverThousands: true,
+      yaxisTickSuffix: "",
       referencias: { maximo: true, minimo: true, promedio: true },
     });
   },

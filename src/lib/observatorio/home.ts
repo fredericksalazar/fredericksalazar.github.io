@@ -107,6 +107,7 @@ export const DOMINIOS: DominioObservatorio[] = [
   { slug: "monetario", nombre: "Monetario", href: urls.observatorioSub("monetario") },
   { slug: "pib", nombre: "PIB", href: urls.observatorioSub("pib") },
   { slug: "demografia", nombre: "Demografía", href: urls.observatorioSub("demografia") },
+  { slug: "seguridad", nombre: "Seguridad", href: urls.observatorioSub("seguridad") },
   { slug: "informes", nombre: "Informes", href: urls.observatorioInformes() },
   { slug: "acerca", nombre: "Acerca", href: urls.observatorioSub("acerca") },
 ];
@@ -437,6 +438,13 @@ export const DATASETS_PUBLICADOS: {
     descripcion: "Salario mínimo legal, auxilio de transporte y su variación anual.",
     url: absUrls.calculadora("sueldo-vs-inflacion"),
     variables: ["Salario mínimo mensual legal vigente (SMMLV)", "Auxilio de transporte", "Variación anual del salario mínimo"],
+  },
+  {
+    clave: "seguridad",
+    nombre: "Seguridad y conflicto armado en Colombia",
+    descripcion: "Tasa de homicidios, secuestros, extorsión, terrorismo, masacres y acciones bélicas según MinDefensa, CNMH y Banco Mundial.",
+    url: absUrls.observatorioSub("seguridad"),
+    variables: ["Tasa de homicidios (por 100.000 hab.)", "Homicidios intencionales", "Secuestro simple y extorsivo", "Extorsión", "Actos de terrorismo", "Acciones bélicas y afectación a la Fuerza Pública"],
   },
 ];
 

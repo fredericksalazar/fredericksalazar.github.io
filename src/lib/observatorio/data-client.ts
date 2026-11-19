@@ -12,6 +12,7 @@ import type {
   PresCandidatosData,
   Pres2026MunicipiosData,
   ComparativoData,
+  SeguridadData,
 } from "./types";
 import type { Presidente } from "./presidentes";
 
@@ -48,6 +49,7 @@ export const loadDemografia = () => load<DemografiaData>("data_demografia");
 export const loadSalarioMinimo = () => load<SalarioMinimoData>("data_salario_minimo");
 export const loadIngresos = () => load<IngresosData>("data_ingresos");
 export const loadSalariosCargos = () => load<SalariosCargosData>("data_salarios_cargos");
+export const loadSeguridad = () => load<SeguridadData>("data_seguridad");
 export const loadPresidentes = () =>
   load<{ fuente: string; nota: string; presidentes: Presidente[] }>("presidentes")
     .then((d) => d.presidentes);
@@ -66,6 +68,8 @@ export const loadDemografiaAsc = () =>
   loadDemografia().then((d) => ({ ...d, serie: [...d.serie].reverse() }));
 export const loadSalarioMinimoAsc = () =>
   loadSalarioMinimo().then((d) => ({ ...d, serie: [...d.serie].reverse() }));
+export const loadSeguridadAsc = () =>
+  loadSeguridad().then((d) => ({ ...d, serie: [...d.serie].reverse() }));
 
 export const loadPres2026_1v = () => load<PresEleccionData>("data_pres_2026_1v");
 export const loadPres2026_2v = () => load<PresEleccionData>("data_pres_2026_2v");
@@ -81,7 +85,7 @@ export const loadComparativoColGha = () => load<ComparativoData>("data_comparati
 export const loadComparativoColChe = () => load<ComparativoData>("data_comparativo_col_che");
 
 export type DatasetName = "inflacion" | "pib" | "comercio" | "empleo" | "externo" | "demografia"
-  | "salario-minimo" | "ingresos" | "salarios-cargos"
+  | "salario-minimo" | "ingresos" | "salarios-cargos" | "seguridad"
   | "pres-2026-1v" | "pres-2026-2v" | "pres-2022-1v" | "pres-2022-2v" | "pres-candidatos"
   | "pres-2026-2v-municipios"
   | "comparativo-col-uzb" | "comparativo-col-cog" | "comparativo-col-prt" | "comparativo-col-gha" | "comparativo-col-che";
@@ -96,6 +100,7 @@ export interface LoadedDatasets {
   "salario-minimo"?: SalarioMinimoData;
   ingresos?: IngresosData;
   "salarios-cargos"?: SalariosCargosData;
+  seguridad?: SeguridadData;
   "pres-2026-1v"?: PresEleccionData;
   "pres-2026-2v"?: PresEleccionData;
   "pres-2022-1v"?: PresEleccionData;
@@ -119,6 +124,7 @@ const ASC_LOADERS = {
   "salario-minimo": loadSalarioMinimoAsc,
   ingresos: loadIngresos,
   "salarios-cargos": loadSalariosCargos,
+  seguridad: loadSeguridadAsc,
   "pres-2026-1v": loadPres2026_1v,
   "pres-2026-2v": loadPres2026_2v,
   "pres-2022-1v": loadPres2022_1v,

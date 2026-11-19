@@ -23,6 +23,7 @@ import type {
   PresEleccionData,
   PresCandidatosData,
   ComparativoData,
+  SeguridadData,
 } from "./types";
 
 function readPublicJSON<T>(name: string): T {
@@ -39,6 +40,7 @@ const dem = readPublicJSON<DemografiaData>("data_demografia");
 const smlv = readPublicJSON<SalarioMinimoData>("data_salario_minimo");
 const ing = readPublicJSON<IngresosData>("data_ingresos");
 const cargos = readPublicJSON<SalariosCargosData>("data_salarios_cargos");
+const seg = readPublicJSON<SeguridadData>("data_seguridad");
 
 export const getObservatorio = (): ObservatorioData => obs;
 export const getEmpleo = (): EmpleoData => emp;
@@ -49,6 +51,7 @@ export const getDemografia = (): DemografiaData => dem;
 export const getSalarioMinimo = (): SalarioMinimoData => smlv;
 export const getIngresos = (): IngresosData => ing;
 export const getSalariosCargos = (): SalariosCargosData => cargos;
+export const getSeguridad = (): SeguridadData => seg;
 
 const pres2026_1v = readPublicJSON<PresEleccionData>("data_pres_2026_1v");
 const pres2026_2v = readPublicJSON<PresEleccionData>("data_pres_2026_2v");

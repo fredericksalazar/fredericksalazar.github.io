@@ -174,7 +174,7 @@ Cada spec declara qué módulos toca. Entre paréntesis, el pilar de
 ### 5.4 Observatorio de Datos (P3)
 - **Rutas:** `/observatorio/` (Home: 8 indicadores clave),
   `inflacion` (inflación vs tasa), `monetario`, `pib`, `empleo`, `comercio`,
-  `demografia`, `acerca`.
+  `demografia`, `seguridad`, `acerca`.
 - **Documento del módulo (vinculante):**
   [`src/lib/observatorio/ARCHITECTURE.md`](../src/lib/observatorio/ARCHITECTURE.md)
   (REGLAS 1–19, recetas para agregar indicadores y datasets, checklist de PR).
@@ -266,6 +266,7 @@ Todos los contratos JSON se producen en el repositorio desacoplado **`odc-data-p
 | `data_externo.json` | `pipeline/processing/build_externo.py` (BanRep TRM + Banco Mundial) | **Cron** (`data_pipeline.yml`) |
 | `data_empleo.json` | `pipeline/processing/build_empleo.py` (DANE GEIH + Banco Mundial) | **Cron**, con guarda de no regresión (ARQ-18) |
 | `data_pib.json`, `data_comercio.json`, `data_demografia.json` | `pipeline/processing/build_<x>.py` (`master_tables` + DANE + Banco Mundial) | **Cron** / CLI (`--target <x>`) |
+| `data_seguridad.json` | `pipeline/processing/build_seguridad.py` (MinDefensa `datos.gov.co` + CNMH SIEVCAC + Banco Mundial) | **Cron** / CLI (`--target seguridad`) |
 | `data_comparativo_col_<key>.json` (`uzb`, `cog`, `prt`, `gha`, `che`) | `pipeline/processing/build_comparativo.py` + `data/metadata/comparativos_metadata.json` | **Cron** / CLI (`--target comparativo`) |
 | `data_salario_minimo.json` | `pipeline/processing/build_salario_minimo.py` (Wikipedia + IPC DANE) | **Cron** / CLI (`--target salario_minimo`) |
 | `data_ingresos.json`, `data_salarios_cargos.json` | `pipeline/processing/build_ingresos.py` (microdatos GEIH 5 pasos) | **Cron** / CLI (`--target ingresos`) |
