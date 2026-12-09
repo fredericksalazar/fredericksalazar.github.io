@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "ultima_actualizacion": "2026-11-02T18:59:38+00:00",
+    "ultima_actualizacion": "2026-12-09T15:53:39+00:00",
     "fuentes": {
       "empleo": {
         "nombre": "DANE — Departamento Administrativo Nacional de Estadística",
@@ -19,8 +19,8 @@
     },
     "cobertura": {
       "primer_periodo": "1991-12",
-      "ultimo_periodo": "2026-09",
-      "total_registros": 319,
+      "ultimo_periodo": "2026-10",
+      "total_registros": 320,
       "granularidad": "mensual"
     },
     "notas": "Datos mensuales provenientes de la GEIH (DANE). Datos anuales históricos del Banco Mundial (OIT). El pipeline prioriza DANE mensual y complementa años previos con Banco Mundial."
@@ -28,37 +28,37 @@
   "indicadores": {
     "tasa_desempleo": {
       "actual": {
-        "periodo": "2026-09",
-        "valor": 8.02,
-        "variacion": "bajo",
-        "delta": -0.15
+        "periodo": "2026-10",
+        "valor": 8.39,
+        "variacion": "subio",
+        "delta": 0.19
       },
       "unidad": "%"
     },
     "tgp": {
       "actual": {
-        "periodo": "2026-09",
-        "valor": 63.77,
+        "periodo": "2026-10",
+        "valor": 63.43,
         "variacion": "bajo",
-        "delta": -0.11
+        "delta": -1.58
       },
       "unidad": "%"
     },
     "to": {
       "actual": {
-        "periodo": "2026-09",
-        "valor": 58.66,
-        "variacion": "igual",
-        "delta": 0.0
+        "periodo": "2026-10",
+        "valor": 58.1,
+        "variacion": "bajo",
+        "delta": -1.58
       },
       "unidad": "%"
     },
     "subempleo": {
       "actual": {
-        "periodo": "2026-09",
-        "valor": 6.83,
-        "variacion": "subio",
-        "delta": 0.15
+        "periodo": "2026-10",
+        "valor": 6.9,
+        "variacion": "bajo",
+        "delta": -0.09
       },
       "unidad": "%"
     },
@@ -73,6 +73,24 @@
     }
   },
   "serie": [
+    {
+      "periodo": "2026-10",
+      "tasa_desempleo": 8.39,
+      "tasa_desempleo_delta": 0.19,
+      "tasa_desempleo_variacion": "subio",
+      "tgp": 63.43,
+      "tgp_delta": -1.58,
+      "tgp_variacion": "bajo",
+      "to": 58.1,
+      "to_delta": -1.58,
+      "to_variacion": "bajo",
+      "subempleo": 6.9,
+      "subempleo_delta": -0.09,
+      "subempleo_variacion": "bajo",
+      "informalidad": null,
+      "informalidad_delta": null,
+      "informalidad_variacion": null
+    },
     {
       "periodo": "2026-09",
       "tasa_desempleo": 8.02,

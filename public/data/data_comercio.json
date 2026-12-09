@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "ultima_actualizacion": "2026-11-10T13:30:23+00:00",
+    "ultima_actualizacion": "2026-12-09T15:53:40+00:00",
     "fuentes": {
       "comercio": {
         "nombre": "Banco Mundial — World Development Indicators",
@@ -1550,11 +1550,11 @@
       "otros": 4643688.9
     },
     "2026": {
-      "total": 42301754.8,
-      "agropecuarios": 11004607.01,
-      "combustibles": 17110243.79,
-      "manufacturas": 8103813.7,
-      "otros": 6083090.25
+      "total": 47420007.57,
+      "agropecuarios": 12414678.52,
+      "combustibles": 19288190.86,
+      "manufacturas": 9092026.77,
+      "otros": 6625111.37
     }
   },
   "matriz_importaciones": {
@@ -1776,11 +1776,11 @@
       "otros": 128585.43
     },
     "2026": {
-      "total": 53746367.11,
-      "agropecuarios": 7628999.58,
-      "combustibles": 6230216.35,
-      "manufacturas": 39809010.15,
-      "otros": 78141.0
+      "total": 61939126.69,
+      "agropecuarios": 8816245.51,
+      "combustibles": 7267353.81,
+      "manufacturas": 45772228.89,
+      "otros": 83298.45
     }
   },
   "productos_tradicionales": {
@@ -2023,11 +2023,11 @@
       "total_tradicionales": 23647196.06
     },
     "2026": {
-      "cafe": 3736875.24,
-      "carbon": 3890335.75,
-      "petroleo": 11531935.48,
-      "ferroniquel": 269862.08,
-      "total_tradicionales": 19429008.55
+      "cafe": 4305191.76,
+      "carbon": 4439536.43,
+      "petroleo": 12980448.45,
+      "ferroniquel": 302699.41,
+      "total_tradicionales": 22027.87
     }
   }
 }

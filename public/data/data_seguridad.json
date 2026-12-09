@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "ultima_actualizacion": "2026-11-19T02:46:13+00:00",
+    "ultima_actualizacion": "2026-12-09T15:53:53+00:00",
     "fuentes": {
       "mindefensa": {
         "nombre": "Ministerio de Defensa Nacional — Observatorio de Derechos Humanos y Defensa Nacional",
@@ -94,7 +94,7 @@
         "periodo": "2026-10",
         "valor": 71,
         "variacion": "bajo",
-        "delta": -30
+        "delta": -33
       },
       "unidad": "eventos/afectados"
     }
@@ -118,7 +118,7 @@
       "terrorismo_delta": 17,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 71,
-      "combates_afectacion_delta": -30,
+      "combates_afectacion_delta": -33,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 5,
       "masacres_victimas": 18
@@ -141,7 +141,7 @@
       "terrorismo_delta": 7,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 70,
-      "combates_afectacion_delta": -54,
+      "combates_afectacion_delta": -55,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 7,
       "masacres_victimas": 23
@@ -163,8 +163,8 @@
       "terrorismo": 130,
       "terrorismo_delta": -2,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 123,
-      "combates_afectacion_delta": -1,
+      "combates_afectacion": 124,
+      "combates_afectacion_delta": -4,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 10,
       "masacres_victimas": 30
@@ -186,8 +186,8 @@
       "terrorismo": 136,
       "terrorismo_delta": -30,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 84,
-      "combates_afectacion_delta": -32,
+      "combates_afectacion": 96,
+      "combates_afectacion_delta": -23,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 5,
       "masacres_victimas": 15
@@ -209,8 +209,8 @@
       "terrorismo": 80,
       "terrorismo_delta": -55,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 55,
-      "combates_afectacion_delta": -58,
+      "combates_afectacion": 86,
+      "combates_afectacion_delta": -29,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 7,
       "masacres_victimas": 23
@@ -232,8 +232,8 @@
       "terrorismo": 133,
       "terrorismo_delta": 39,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 116,
-      "combates_afectacion_delta": 5,
+      "combates_afectacion": 161,
+      "combates_afectacion_delta": 43,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 7,
       "masacres_victimas": 28
@@ -255,8 +255,8 @@
       "terrorismo": 182,
       "terrorismo_delta": 60,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 63,
-      "combates_afectacion_delta": -83,
+      "combates_afectacion": 102,
+      "combates_afectacion_delta": -51,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 12,
       "masacres_victimas": 63
@@ -278,8 +278,8 @@
       "terrorismo": 136,
       "terrorismo_delta": 39,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 85,
-      "combates_afectacion_delta": -59,
+      "combates_afectacion": 124,
+      "combates_afectacion_delta": -24,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 16,
       "masacres_victimas": 49
@@ -301,8 +301,8 @@
       "terrorismo": 121,
       "terrorismo_delta": 5,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 68,
-      "combates_afectacion_delta": -65,
+      "combates_afectacion": 113,
+      "combates_afectacion_delta": -20,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 6,
       "masacres_victimas": 18
@@ -347,8 +347,8 @@
       "terrorismo": 92,
       "terrorismo_delta": 38,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 98,
-      "combates_afectacion_delta": 6,
+      "combates_afectacion": 99,
+      "combates_afectacion_delta": 7,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 5,
       "masacres_victimas": 19
@@ -370,8 +370,8 @@
       "terrorismo": 129,
       "terrorismo_delta": 62,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 78,
-      "combates_afectacion_delta": -24,
+      "combates_afectacion": 79,
+      "combates_afectacion_delta": -23,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 8,
       "masacres_victimas": 26
@@ -393,8 +393,8 @@
       "terrorismo": 100,
       "terrorismo_delta": 0,
       "terrorismo_variacion": "igual",
-      "combates_afectacion": 101,
-      "combates_afectacion_delta": -14,
+      "combates_afectacion": 104,
+      "combates_afectacion_delta": -11,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 5,
       "masacres_victimas": 17
@@ -416,8 +416,8 @@
       "terrorismo": 105,
       "terrorismo_delta": -15,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 124,
-      "combates_afectacion_delta": 22,
+      "combates_afectacion": 125,
+      "combates_afectacion_delta": 23,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 7,
       "masacres_victimas": 21
@@ -439,8 +439,8 @@
       "terrorismo": 132,
       "terrorismo_delta": -1,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 124,
-      "combates_afectacion_delta": 81,
+      "combates_afectacion": 128,
+      "combates_afectacion_delta": 85,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 16,
       "masacres_victimas": 64
@@ -462,8 +462,8 @@
       "terrorismo": 166,
       "terrorismo_delta": 29,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 116,
-      "combates_afectacion_delta": 28,
+      "combates_afectacion": 119,
+      "combates_afectacion_delta": 31,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 9,
       "masacres_victimas": 29
@@ -485,8 +485,8 @@
       "terrorismo": 135,
       "terrorismo_delta": 28,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 113,
-      "combates_afectacion_delta": 31,
+      "combates_afectacion": 115,
+      "combates_afectacion_delta": 33,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 6,
       "masacres_victimas": 18
@@ -508,8 +508,8 @@
       "terrorismo": 94,
       "terrorismo_delta": -15,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 111,
-      "combates_afectacion_delta": 28,
+      "combates_afectacion": 118,
+      "combates_afectacion_delta": 35,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 8,
       "masacres_victimas": 25
@@ -531,8 +531,8 @@
       "terrorismo": 122,
       "terrorismo_delta": 17,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 146,
-      "combates_afectacion_delta": 76,
+      "combates_afectacion": 153,
+      "combates_afectacion_delta": 83,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 5,
       "masacres_victimas": 25
@@ -554,8 +554,8 @@
       "terrorismo": 97,
       "terrorismo_delta": 24,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 144,
-      "combates_afectacion_delta": 88,
+      "combates_afectacion": 148,
+      "combates_afectacion_delta": 92,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 5,
       "masacres_victimas": 20
@@ -647,7 +647,7 @@
       "terrorismo_delta": 17,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 102,
-      "combates_afectacion_delta": 67,
+      "combates_afectacion_delta": 66,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 8,
       "masacres_victimas": 31
@@ -670,7 +670,7 @@
       "terrorismo_delta": 38,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 115,
-      "combates_afectacion_delta": 84,
+      "combates_afectacion_delta": 82,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 15,
       "masacres_victimas": 47
@@ -693,7 +693,7 @@
       "terrorismo_delta": 35,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 102,
-      "combates_afectacion_delta": 7,
+      "combates_afectacion_delta": 5,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 8,
       "masacres_victimas": 27
@@ -716,7 +716,7 @@
       "terrorismo_delta": 13,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 43,
-      "combates_afectacion_delta": -73,
+      "combates_afectacion_delta": -77,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 4,
       "masacres_victimas": 15
@@ -739,7 +739,7 @@
       "terrorismo_delta": 35,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 88,
-      "combates_afectacion_delta": -22,
+      "combates_afectacion_delta": -23,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 5,
       "masacres_victimas": 22
@@ -877,7 +877,7 @@
       "terrorismo_delta": -2,
       "terrorismo_variacion": "bajo",
       "combates_afectacion": 61,
-      "combates_afectacion_delta": 21,
+      "combates_afectacion_delta": 20,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 6,
       "masacres_victimas": 18
@@ -922,8 +922,8 @@
       "terrorismo": 50,
       "terrorismo_delta": 19,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 35,
-      "combates_afectacion_delta": -14,
+      "combates_afectacion": 36,
+      "combates_afectacion_delta": -13,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 12,
       "masacres_victimas": 38
@@ -945,8 +945,8 @@
       "terrorismo": 62,
       "terrorismo_delta": 26,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 31,
-      "combates_afectacion_delta": -20,
+      "combates_afectacion": 33,
+      "combates_afectacion_delta": -18,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 8,
       "masacres_victimas": 27
@@ -968,8 +968,8 @@
       "terrorismo": 85,
       "terrorismo_delta": 63,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 95,
-      "combates_afectacion_delta": 20,
+      "combates_afectacion": 97,
+      "combates_afectacion_delta": 22,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 7,
       "masacres_victimas": 23
@@ -991,8 +991,8 @@
       "terrorismo": 120,
       "terrorismo_delta": 85,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 116,
-      "combates_afectacion_delta": 36,
+      "combates_afectacion": 120,
+      "combates_afectacion_delta": 40,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 11,
       "masacres_victimas": 35
@@ -1014,8 +1014,8 @@
       "terrorismo": 102,
       "terrorismo_delta": 26,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 110,
-      "combates_afectacion_delta": -101,
+      "combates_afectacion": 111,
+      "combates_afectacion_delta": -100,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 6,
       "masacres_victimas": 19
@@ -1152,8 +1152,8 @@
       "terrorismo": 59,
       "terrorismo_delta": -14,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 40,
-      "combates_afectacion_delta": -82,
+      "combates_afectacion": 41,
+      "combates_afectacion_delta": -81,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 12,
       "masacres_victimas": 39
@@ -1454,8 +1454,8 @@
       "combates_afectacion": 59,
       "combates_afectacion_delta": -21,
       "combates_afectacion_variacion": "bajo",
-      "masacres_casos": 2,
-      "masacres_victimas": 8
+      "masacres_casos": 1,
+      "masacres_victimas": 4
     },
     {
       "periodo": "2021-11",
@@ -1682,7 +1682,7 @@
       "terrorismo_delta": -54,
       "terrorismo_variacion": "bajo",
       "combates_afectacion": 118,
-      "combates_afectacion_delta": 43,
+      "combates_afectacion_delta": 44,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 2,
       "masacres_victimas": 9
@@ -1730,8 +1730,8 @@
       "combates_afectacion": 80,
       "combates_afectacion_delta": 18,
       "combates_afectacion_variacion": "subio",
-      "masacres_casos": 3,
-      "masacres_victimas": 13
+      "masacres_casos": 4,
+      "masacres_victimas": 17
     },
     {
       "periodo": "2020-11",
@@ -1799,8 +1799,8 @@
       "combates_afectacion": 83,
       "combates_afectacion_delta": 4,
       "combates_afectacion_variacion": "subio",
-      "masacres_casos": 4,
-      "masacres_victimas": 19
+      "masacres_casos": 5,
+      "masacres_victimas": 24
     },
     {
       "periodo": "2020-08",
@@ -1822,8 +1822,8 @@
       "combates_afectacion": 103,
       "combates_afectacion_delta": 23,
       "combates_afectacion_variacion": "subio",
-      "masacres_casos": 5,
-      "masacres_victimas": 30
+      "masacres_casos": 6,
+      "masacres_victimas": 35
     },
     {
       "periodo": "2020-07",
@@ -1845,8 +1845,8 @@
       "combates_afectacion": 81,
       "combates_afectacion_delta": -8,
       "combates_afectacion_variacion": "bajo",
-      "masacres_casos": 3,
-      "masacres_victimas": 16
+      "masacres_casos": 2,
+      "masacres_victimas": 8
     },
     {
       "periodo": "2020-06",
@@ -1868,8 +1868,8 @@
       "combates_afectacion": 69,
       "combates_afectacion_delta": -18,
       "combates_afectacion_variacion": "bajo",
-      "masacres_casos": 1,
-      "masacres_victimas": 4
+      "masacres_casos": 2,
+      "masacres_victimas": 8
     },
     {
       "periodo": "2020-05",
@@ -1937,8 +1937,8 @@
       "combates_afectacion": 72,
       "combates_afectacion_delta": -57,
       "combates_afectacion_variacion": "bajo",
-      "masacres_casos": 3,
-      "masacres_victimas": 18
+      "masacres_casos": 4,
+      "masacres_victimas": 23
     },
     {
       "periodo": "2020-02",
@@ -1957,8 +1957,8 @@
       "terrorismo": 88,
       "terrorismo_delta": 13,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 75,
-      "combates_afectacion_delta": -8,
+      "combates_afectacion": 74,
+      "combates_afectacion_delta": -9,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 2,
       "masacres_victimas": 8
@@ -1983,8 +1983,8 @@
       "combates_afectacion": 81,
       "combates_afectacion_delta": -1,
       "combates_afectacion_variacion": "bajo",
-      "masacres_casos": 3,
-      "masacres_victimas": 14
+      "masacres_casos": 2,
+      "masacres_victimas": 10
     },
     {
       "periodo": "2019-12",
@@ -2052,8 +2052,8 @@
       "combates_afectacion": 86,
       "combates_afectacion_delta": 33,
       "combates_afectacion_variacion": "subio",
-      "masacres_casos": 1,
-      "masacres_victimas": 5
+      "masacres_casos": 4,
+      "masacres_victimas": 18
     },
     {
       "periodo": "2019-09",
@@ -2075,8 +2075,8 @@
       "combates_afectacion": 79,
       "combates_afectacion_delta": 17,
       "combates_afectacion_variacion": "subio",
-      "masacres_casos": 1,
-      "masacres_victimas": 6
+      "masacres_casos": 2,
+      "masacres_victimas": 10
     },
     {
       "periodo": "2019-08",
@@ -2098,8 +2098,8 @@
       "combates_afectacion": 80,
       "combates_afectacion_delta": 1,
       "combates_afectacion_variacion": "subio",
-      "masacres_casos": 1,
-      "masacres_victimas": 4
+      "masacres_casos": 2,
+      "masacres_victimas": 8
     },
     {
       "periodo": "2019-07",
@@ -2144,8 +2144,8 @@
       "combates_afectacion": 87,
       "combates_afectacion_delta": 21,
       "combates_afectacion_variacion": "subio",
-      "masacres_casos": null,
-      "masacres_victimas": null
+      "masacres_casos": 1,
+      "masacres_victimas": 4
     },
     {
       "periodo": "2019-05",
@@ -2190,8 +2190,8 @@
       "combates_afectacion": 80,
       "combates_afectacion_delta": 10,
       "combates_afectacion_variacion": "subio",
-      "masacres_casos": null,
-      "masacres_victimas": null
+      "masacres_casos": 1,
+      "masacres_victimas": 4
     },
     {
       "periodo": "2019-03",
@@ -2282,8 +2282,8 @@
       "combates_afectacion": 67,
       "combates_afectacion_delta": -26,
       "combates_afectacion_variacion": "bajo",
-      "masacres_casos": 1,
-      "masacres_victimas": 4
+      "masacres_casos": 2,
+      "masacres_victimas": 10
     },
     {
       "periodo": "2018-11",
@@ -2305,8 +2305,8 @@
       "combates_afectacion": 80,
       "combates_afectacion_delta": -15,
       "combates_afectacion_variacion": "bajo",
-      "masacres_casos": null,
-      "masacres_victimas": null
+      "masacres_casos": 1,
+      "masacres_victimas": 4
     },
     {
       "periodo": "2018-10",
@@ -2604,8 +2604,8 @@
       "combates_afectacion": 117,
       "combates_afectacion_delta": 29,
       "combates_afectacion_variacion": "subio",
-      "masacres_casos": 3,
-      "masacres_victimas": 17
+      "masacres_casos": 1,
+      "masacres_victimas": 6
     },
     {
       "periodo": "2017-09",
@@ -2763,7 +2763,7 @@
       "terrorismo_delta": -25,
       "terrorismo_variacion": "bajo",
       "combates_afectacion": 166,
-      "combates_afectacion_delta": -2,
+      "combates_afectacion_delta": -3,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 1,
       "masacres_victimas": 5
@@ -2857,8 +2857,8 @@
       "combates_afectacion": 139,
       "combates_afectacion_delta": 20,
       "combates_afectacion_variacion": "subio",
-      "masacres_casos": 2,
-      "masacres_victimas": 14
+      "masacres_casos": 1,
+      "masacres_victimas": 10
     },
     {
       "periodo": "2016-10",
@@ -3038,8 +3038,8 @@
       "terrorismo": 114,
       "terrorismo_delta": 92,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 168,
-      "combates_afectacion_delta": -56,
+      "combates_afectacion": 169,
+      "combates_afectacion_delta": -55,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": null,
       "masacres_victimas": null
@@ -3154,10 +3154,10 @@
       "terrorismo_delta": -47,
       "terrorismo_variacion": "bajo",
       "combates_afectacion": 165,
-      "combates_afectacion_delta": -45,
+      "combates_afectacion_delta": -46,
       "combates_afectacion_variacion": "bajo",
-      "masacres_casos": 2,
-      "masacres_victimas": 9
+      "masacres_casos": 3,
+      "masacres_victimas": 14
     },
     {
       "periodo": "2015-09",
@@ -3177,7 +3177,7 @@
       "terrorismo_delta": -41,
       "terrorismo_variacion": "bajo",
       "combates_afectacion": 152,
-      "combates_afectacion_delta": -60,
+      "combates_afectacion_delta": -61,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": null,
       "masacres_victimas": null
@@ -3429,7 +3429,7 @@
       "terrorismo": 57,
       "terrorismo_delta": -20,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 210,
+      "combates_afectacion": 211,
       "combates_afectacion_delta": -266,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": null,
@@ -3452,8 +3452,8 @@
       "terrorismo": 49,
       "terrorismo_delta": 11,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 212,
-      "combates_afectacion_delta": -141,
+      "combates_afectacion": 213,
+      "combates_afectacion_delta": -140,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": null,
       "masacres_victimas": null
@@ -3593,8 +3593,8 @@
       "combates_afectacion": 319,
       "combates_afectacion_delta": -80,
       "combates_afectacion_variacion": "bajo",
-      "masacres_casos": 2,
-      "masacres_victimas": 11
+      "masacres_casos": 1,
+      "masacres_victimas": 5
     },
     {
       "periodo": "2014-02",
@@ -3639,8 +3639,8 @@
       "combates_afectacion": 190,
       "combates_afectacion_delta": -241,
       "combates_afectacion_variacion": "bajo",
-      "masacres_casos": null,
-      "masacres_victimas": null
+      "masacres_casos": 1,
+      "masacres_victimas": 4
     },
     {
       "periodo": "2013-12",
@@ -3705,8 +3705,8 @@
       "terrorismo": 77,
       "terrorismo_delta": 27,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 476,
-      "combates_afectacion_delta": 78,
+      "combates_afectacion": 477,
+      "combates_afectacion_delta": 79,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 1,
       "masacres_victimas": 4
@@ -3729,7 +3729,7 @@
       "terrorismo_delta": -11,
       "terrorismo_variacion": "bajo",
       "combates_afectacion": 353,
-      "combates_afectacion_delta": -95,
+      "combates_afectacion_delta": -94,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 1,
       "masacres_victimas": 4
@@ -4004,8 +4004,8 @@
       "terrorismo": 49,
       "terrorismo_delta": 18,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 448,
-      "combates_afectacion_delta": 142,
+      "combates_afectacion": 447,
+      "combates_afectacion_delta": 141,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": null,
       "masacres_victimas": null
@@ -4051,7 +4051,7 @@
       "terrorismo_delta": 27,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 511,
-      "combates_afectacion_delta": 252,
+      "combates_afectacion_delta": 251,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 2,
       "masacres_victimas": 9
@@ -4074,7 +4074,7 @@
       "terrorismo_delta": 25,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 401,
-      "combates_afectacion_delta": 97,
+      "combates_afectacion_delta": 98,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 4,
       "masacres_victimas": 20
@@ -4097,7 +4097,7 @@
       "terrorismo_delta": 29,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 473,
-      "combates_afectacion_delta": 141,
+      "combates_afectacion_delta": 140,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": null,
       "masacres_victimas": null
@@ -4281,7 +4281,7 @@
       "terrorismo_delta": 16,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 306,
-      "combates_afectacion_delta": 5,
+      "combates_afectacion_delta": 4,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 1,
       "masacres_victimas": 5
@@ -4326,8 +4326,8 @@
       "terrorismo": 29,
       "terrorismo_delta": 10,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 259,
-      "combates_afectacion_delta": -10,
+      "combates_afectacion": 260,
+      "combates_afectacion_delta": -9,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 3,
       "masacres_victimas": 15
@@ -4349,8 +4349,8 @@
       "terrorismo": 39,
       "terrorismo_delta": 9,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 304,
-      "combates_afectacion_delta": 12,
+      "combates_afectacion": 303,
+      "combates_afectacion_delta": 11,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 3,
       "masacres_victimas": 17
@@ -4372,7 +4372,7 @@
       "terrorismo": 29,
       "terrorismo_delta": -6,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 332,
+      "combates_afectacion": 333,
       "combates_afectacion_delta": -85,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 1,
@@ -4488,7 +4488,7 @@
       "terrorismo_delta": 0,
       "terrorismo_variacion": "igual",
       "combates_afectacion": 229,
-      "combates_afectacion_delta": 159,
+      "combates_afectacion_delta": 158,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": null,
       "masacres_victimas": null
@@ -4511,7 +4511,7 @@
       "terrorismo_delta": 7,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 392,
-      "combates_afectacion_delta": 310,
+      "combates_afectacion_delta": 309,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 6,
       "masacres_victimas": 28
@@ -4556,8 +4556,8 @@
       "terrorismo": 15,
       "terrorismo_delta": -3,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 301,
-      "combates_afectacion_delta": 152,
+      "combates_afectacion": 302,
+      "combates_afectacion_delta": 153,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 1,
       "masacres_victimas": 14
@@ -4626,7 +4626,7 @@
       "terrorismo_delta": 5,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 292,
-      "combates_afectacion_delta": 118,
+      "combates_afectacion_delta": 117,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 2,
       "masacres_victimas": 8
@@ -4648,8 +4648,8 @@
       "terrorismo": 35,
       "terrorismo_delta": 8,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 417,
-      "combates_afectacion_delta": 153,
+      "combates_afectacion": 418,
+      "combates_afectacion_delta": 154,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 1,
       "masacres_victimas": 6
@@ -4672,7 +4672,7 @@
       "terrorismo_delta": -1,
       "terrorismo_variacion": "bajo",
       "combates_afectacion": 282,
-      "combates_afectacion_delta": 95,
+      "combates_afectacion_delta": 94,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 3,
       "masacres_victimas": 16
@@ -4763,8 +4763,8 @@
       "terrorismo": 27,
       "terrorismo_delta": 5,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 70,
-      "combates_afectacion_delta": 47,
+      "combates_afectacion": 71,
+      "combates_afectacion_delta": 48,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 2,
       "masacres_victimas": 8
@@ -4786,8 +4786,8 @@
       "terrorismo": 17,
       "terrorismo_delta": 0,
       "terrorismo_variacion": "igual",
-      "combates_afectacion": 82,
-      "combates_afectacion_delta": 61,
+      "combates_afectacion": 83,
+      "combates_afectacion_delta": 62,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 3,
       "masacres_victimas": 15
@@ -4833,7 +4833,7 @@
       "terrorismo_delta": -9,
       "terrorismo_variacion": "bajo",
       "combates_afectacion": 149,
-      "combates_afectacion_delta": 110,
+      "combates_afectacion_delta": 109,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 1,
       "masacres_victimas": 4
@@ -4856,7 +4856,7 @@
       "terrorismo_delta": -17,
       "terrorismo_variacion": "bajo",
       "combates_afectacion": 177,
-      "combates_afectacion_delta": 153,
+      "combates_afectacion_delta": 152,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 2,
       "masacres_victimas": 17
@@ -4879,7 +4879,7 @@
       "terrorismo_delta": 6,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 174,
-      "combates_afectacion_delta": 137,
+      "combates_afectacion_delta": 136,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": null,
       "masacres_victimas": null
@@ -4901,8 +4901,8 @@
       "terrorismo": 25,
       "terrorismo_delta": -15,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 174,
-      "combates_afectacion_delta": 145,
+      "combates_afectacion": 175,
+      "combates_afectacion_delta": 146,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": null,
       "masacres_victimas": null
@@ -4947,8 +4947,8 @@
       "terrorismo": 26,
       "terrorismo_delta": -6,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 187,
-      "combates_afectacion_delta": 145,
+      "combates_afectacion": 188,
+      "combates_afectacion_delta": 146,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 4,
       "masacres_victimas": 19
@@ -5040,7 +5040,7 @@
       "terrorismo_delta": 3,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 23,
-      "combates_afectacion_delta": -17,
+      "combates_afectacion_delta": -18,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 4,
       "masacres_victimas": 29
@@ -5108,8 +5108,8 @@
       "terrorismo": 27,
       "terrorismo_delta": 1,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 39,
-      "combates_afectacion_delta": -9,
+      "combates_afectacion": 40,
+      "combates_afectacion_delta": -8,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 2,
       "masacres_victimas": 8
@@ -5131,8 +5131,8 @@
       "terrorismo": 33,
       "terrorismo_delta": 10,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 24,
-      "combates_afectacion_delta": -18,
+      "combates_afectacion": 25,
+      "combates_afectacion_delta": -17,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 4,
       "masacres_victimas": 27
@@ -5154,7 +5154,7 @@
       "terrorismo": 18,
       "terrorismo_delta": -6,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 37,
+      "combates_afectacion": 38,
       "combates_afectacion_delta": -9,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 5,
@@ -5224,7 +5224,7 @@
       "terrorismo_delta": 16,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 42,
-      "combates_afectacion_delta": -12,
+      "combates_afectacion_delta": -13,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 2,
       "masacres_victimas": 12
@@ -5249,8 +5249,8 @@
       "combates_afectacion": 46,
       "combates_afectacion_delta": -19,
       "combates_afectacion_variacion": "bajo",
-      "masacres_casos": 5,
-      "masacres_victimas": 24
+      "masacres_casos": 6,
+      "masacres_victimas": 30
     },
     {
       "periodo": "2008-02",
@@ -5293,7 +5293,7 @@
       "terrorismo_delta": 10,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 39,
-      "combates_afectacion_delta": 2,
+      "combates_afectacion_delta": 1,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 4,
       "masacres_victimas": 19
@@ -5315,8 +5315,8 @@
       "terrorismo": 19,
       "terrorismo_delta": -6,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 40,
-      "combates_afectacion_delta": -18,
+      "combates_afectacion": 41,
+      "combates_afectacion_delta": -17,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 4,
       "masacres_victimas": 21
@@ -5410,8 +5410,8 @@
       "combates_afectacion": 42,
       "combates_afectacion_delta": -65,
       "combates_afectacion_variacion": "bajo",
-      "masacres_casos": 7,
-      "masacres_victimas": 38
+      "masacres_casos": 8,
+      "masacres_victimas": 43
     },
     {
       "periodo": "2007-07",
@@ -5430,8 +5430,8 @@
       "terrorismo": 24,
       "terrorismo_delta": -7,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 46,
-      "combates_afectacion_delta": -24,
+      "combates_afectacion": 47,
+      "combates_afectacion_delta": -23,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 4,
       "masacres_victimas": 20
@@ -5456,8 +5456,8 @@
       "combates_afectacion": 46,
       "combates_afectacion_delta": -13,
       "combates_afectacion_variacion": "bajo",
-      "masacres_casos": 11,
-      "masacres_victimas": 47
+      "masacres_casos": 10,
+      "masacres_victimas": 42
     },
     {
       "periodo": "2007-05",
@@ -5499,7 +5499,7 @@
       "terrorismo": 16,
       "terrorismo_delta": -36,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 54,
+      "combates_afectacion": 55,
       "combates_afectacion_delta": -2,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 3,
@@ -5568,8 +5568,8 @@
       "terrorismo": 16,
       "terrorismo_delta": -22,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 37,
-      "combates_afectacion_delta": -21,
+      "combates_afectacion": 38,
+      "combates_afectacion_delta": -20,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 4,
       "masacres_victimas": 19
@@ -5638,7 +5638,7 @@
       "terrorismo_delta": -17,
       "terrorismo_variacion": "bajo",
       "combates_afectacion": 64,
-      "combates_afectacion_delta": -32,
+      "combates_afectacion_delta": -31,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 3,
       "masacres_victimas": 15
@@ -5686,8 +5686,8 @@
       "combates_afectacion": 107,
       "combates_afectacion_delta": 5,
       "combates_afectacion_variacion": "subio",
-      "masacres_casos": 9,
-      "masacres_victimas": 47
+      "masacres_casos": 10,
+      "masacres_victimas": 51
     },
     {
       "periodo": "2006-07",
@@ -5707,7 +5707,7 @@
       "terrorismo_delta": -17,
       "terrorismo_variacion": "bajo",
       "combates_afectacion": 70,
-      "combates_afectacion_delta": -17,
+      "combates_afectacion_delta": -18,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 9,
       "masacres_victimas": 51
@@ -5775,11 +5775,11 @@
       "terrorismo": 52,
       "terrorismo_delta": 21,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 56,
-      "combates_afectacion_delta": -46,
+      "combates_afectacion": 57,
+      "combates_afectacion_delta": -45,
       "combates_afectacion_variacion": "bajo",
-      "masacres_casos": 7,
-      "masacres_victimas": 38
+      "masacres_casos": 5,
+      "masacres_victimas": 30
     },
     {
       "periodo": "2006-03",
@@ -5799,7 +5799,7 @@
       "terrorismo_delta": 21,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 113,
-      "combates_afectacion_delta": 2,
+      "combates_afectacion_delta": 4,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 4,
       "masacres_victimas": 20
@@ -5845,7 +5845,7 @@
       "terrorismo_delta": 2,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 58,
-      "combates_afectacion_delta": -14,
+      "combates_afectacion_delta": -13,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 4,
       "masacres_victimas": 20
@@ -5891,10 +5891,10 @@
       "terrorismo_delta": 16,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 39,
-      "combates_afectacion_delta": -38,
+      "combates_afectacion_delta": -39,
       "combates_afectacion_variacion": "bajo",
-      "masacres_casos": 7,
-      "masacres_victimas": 31
+      "masacres_casos": 8,
+      "masacres_victimas": 51
     },
     {
       "periodo": "2005-10",
@@ -5913,8 +5913,8 @@
       "terrorismo": 54,
       "terrorismo_delta": 15,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 96,
-      "combates_afectacion_delta": 19,
+      "combates_afectacion": 95,
+      "combates_afectacion_delta": 18,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 5,
       "masacres_victimas": 30
@@ -5937,10 +5937,10 @@
       "terrorismo_delta": 2,
       "terrorismo_variacion": "subio",
       "combates_afectacion": 104,
-      "combates_afectacion_delta": 6,
+      "combates_afectacion_delta": 5,
       "combates_afectacion_variacion": "subio",
-      "masacres_casos": 10,
-      "masacres_victimas": 55
+      "masacres_casos": 8,
+      "masacres_victimas": 46
     },
     {
       "periodo": "2005-08",
@@ -5982,8 +5982,8 @@
       "terrorismo": 48,
       "terrorismo_delta": 12,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 87,
-      "combates_afectacion_delta": -9,
+      "combates_afectacion": 88,
+      "combates_afectacion_delta": -8,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 7,
       "masacres_victimas": 56
@@ -6074,8 +6074,8 @@
       "terrorismo": 47,
       "terrorismo_delta": 1,
       "terrorismo_variacion": "subio",
-      "combates_afectacion": 111,
-      "combates_afectacion_delta": -1,
+      "combates_afectacion": 109,
+      "combates_afectacion_delta": -3,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 3,
       "masacres_victimas": 16
@@ -6098,7 +6098,7 @@
       "terrorismo_delta": 0,
       "terrorismo_variacion": "igual",
       "combates_afectacion": 114,
-      "combates_afectacion_delta": 18,
+      "combates_afectacion_delta": 17,
       "combates_afectacion_variacion": "subio",
       "masacres_casos": 5,
       "masacres_victimas": 26
@@ -6120,8 +6120,8 @@
       "terrorismo": 36,
       "terrorismo_delta": -23,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 72,
-      "combates_afectacion_delta": -24,
+      "combates_afectacion": 71,
+      "combates_afectacion_delta": -26,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 15,
       "masacres_victimas": 77
@@ -6144,7 +6144,7 @@
       "terrorismo_delta": -26,
       "terrorismo_variacion": "bajo",
       "combates_afectacion": 77,
-      "combates_afectacion_delta": -38,
+      "combates_afectacion_delta": -37,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 8,
       "masacres_victimas": 51
@@ -6166,8 +6166,8 @@
       "terrorismo": 23,
       "terrorismo_delta": -18,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 77,
-      "combates_afectacion_delta": -46,
+      "combates_afectacion": 78,
+      "combates_afectacion_delta": -44,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 7,
       "masacres_victimas": 46
@@ -6212,11 +6212,11 @@
       "terrorismo": 34,
       "terrorismo_delta": -41,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 98,
-      "combates_afectacion_delta": -123,
+      "combates_afectacion": 99,
+      "combates_afectacion_delta": -122,
       "combates_afectacion_variacion": "bajo",
-      "masacres_casos": 9,
-      "masacres_victimas": 46
+      "masacres_casos": 10,
+      "masacres_victimas": 57
     },
     {
       "periodo": "2004-08",
@@ -6236,7 +6236,7 @@
       "terrorismo_delta": -55,
       "terrorismo_variacion": "bajo",
       "combates_afectacion": 83,
-      "combates_afectacion_delta": -195,
+      "combates_afectacion_delta": -194,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 11,
       "masacres_victimas": 85
@@ -6373,8 +6373,8 @@
       "terrorismo": 38,
       "terrorismo_delta": -70,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 96,
-      "combates_afectacion_delta": -175,
+      "combates_afectacion": 97,
+      "combates_afectacion_delta": -174,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 8,
       "masacres_victimas": 43
@@ -6396,8 +6396,8 @@
       "terrorismo": 59,
       "terrorismo_delta": -24,
       "terrorismo_variacion": "bajo",
-      "combates_afectacion": 96,
-      "combates_afectacion_delta": -88,
+      "combates_afectacion": 97,
+      "combates_afectacion_delta": -89,
       "combates_afectacion_variacion": "bajo",
       "masacres_casos": 13,
       "masacres_victimas": 65
@@ -6419,7 +6419,7 @@
       "terrorismo": 52,
       "terrorismo_delta": null,
       "terrorismo_variacion": null,
-      "combates_afectacion": 115,
+      "combates_afectacion": 114,
       "combates_afectacion_delta": null,
       "combates_afectacion_variacion": null,
       "masacres_casos": 10,
@@ -6442,11 +6442,11 @@
       "terrorismo": 41,
       "terrorismo_delta": null,
       "terrorismo_variacion": null,
-      "combates_afectacion": 123,
+      "combates_afectacion": 122,
       "combates_afectacion_delta": null,
       "combates_afectacion_variacion": null,
-      "masacres_casos": 18,
-      "masacres_victimas": 82
+      "masacres_casos": 17,
+      "masacres_victimas": 78
     },
     {
       "periodo": "2003-10",
@@ -6491,8 +6491,8 @@
       "combates_afectacion": 221,
       "combates_afectacion_delta": null,
       "combates_afectacion_variacion": null,
-      "masacres_casos": 13,
-      "masacres_victimas": 89
+      "masacres_casos": 12,
+      "masacres_victimas": 84
     },
     {
       "periodo": "2003-08",
@@ -6511,7 +6511,7 @@
       "terrorismo": 87,
       "terrorismo_delta": null,
       "terrorismo_variacion": null,
-      "combates_afectacion": 278,
+      "combates_afectacion": 277,
       "combates_afectacion_delta": null,
       "combates_afectacion_variacion": null,
       "masacres_casos": 15,
@@ -6561,7 +6561,7 @@
       "combates_afectacion_delta": null,
       "combates_afectacion_variacion": null,
       "masacres_casos": 15,
-      "masacres_victimas": 65
+      "masacres_victimas": 68
     },
     {
       "periodo": "2003-05",
@@ -6629,8 +6629,8 @@
       "combates_afectacion": 316,
       "combates_afectacion_delta": null,
       "combates_afectacion_variacion": null,
-      "masacres_casos": 21,
-      "masacres_victimas": 119
+      "masacres_casos": 22,
+      "masacres_victimas": 124
     },
     {
       "periodo": "2003-02",
@@ -6652,8 +6652,8 @@
       "combates_afectacion": 271,
       "combates_afectacion_delta": null,
       "combates_afectacion_variacion": null,
-      "masacres_casos": 17,
-      "masacres_victimas": 80
+      "masacres_casos": 18,
+      "masacres_victimas": 84
     },
     {
       "periodo": "2003-01",
@@ -6672,7 +6672,7 @@
       "terrorismo": 83,
       "terrorismo_delta": null,
       "terrorismo_variacion": null,
-      "combates_afectacion": 184,
+      "combates_afectacion": 186,
       "combates_afectacion_delta": null,
       "combates_afectacion_variacion": null,
       "masacres_casos": 25,
@@ -6744,19 +6744,19 @@
       "2025": 14038
     },
     "secuestros": {
-      "1990": 764,
-      "1991": 1014,
-      "1992": 333,
-      "1993": 253,
-      "1994": 306,
-      "1995": 334,
-      "1996": 1007,
-      "1997": 1700,
-      "1998": 2973,
-      "1999": 3214,
-      "2000": 3755,
-      "2001": 4089,
-      "2002": 4039,
+      "1990": 772,
+      "1991": 1021,
+      "1992": 339,
+      "1993": 255,
+      "1994": 309,
+      "1995": 344,
+      "1996": 1030,
+      "1997": 1712,
+      "1998": 3024,
+      "1999": 3229,
+      "2000": 3788,
+      "2001": 4135,
+      "2002": 4162,
       "2003": 2121,
       "2004": 1440,
       "2005": 800,
@@ -6833,41 +6833,41 @@
     },
     "combates_afectacion": {
       "1990": 772,
-      "1991": 794,
+      "1991": 793,
       "1992": 1222,
-      "1993": 1006,
+      "1993": 1007,
       "1994": 1080,
       "1995": 942,
-      "1996": 1001,
-      "1997": 1158,
-      "1998": 908,
-      "1999": 1042,
-      "2000": 1286,
-      "2001": 1961,
-      "2002": 2578,
-      "2003": 2803,
-      "2004": 1111,
-      "2005": 1081,
-      "2006": 909,
-      "2007": 669,
-      "2008": 405,
-      "2009": 1773,
-      "2010": 3619,
-      "2011": 3378,
-      "2012": 4768,
-      "2013": 4897,
-      "2014": 2866,
+      "1996": 1000,
+      "1997": 1159,
+      "1998": 909,
+      "1999": 1045,
+      "2000": 1290,
+      "2001": 1963,
+      "2002": 2580,
+      "2003": 2802,
+      "2004": 1115,
+      "2005": 1078,
+      "2006": 910,
+      "2007": 673,
+      "2008": 408,
+      "2009": 1777,
+      "2010": 3621,
+      "2011": 3379,
+      "2012": 4767,
+      "2013": 4898,
+      "2014": 2868,
       "2015": 2464,
-      "2016": 1516,
+      "2016": 1517,
       "2017": 1820,
       "2018": 1136,
       "2019": 1065,
-      "2020": 911,
+      "2020": 910,
       "2021": 1416,
       "2022": 1224,
-      "2023": 731,
+      "2023": 742,
       "2024": 963,
-      "2025": 1385
+      "2025": 1418
     }
   },
   "departamentos": {
@@ -6882,7 +6882,7 @@
         "secuestros": 65,
         "extorsion": 2230,
         "terrorismo": 73,
-        "combates_afectacion": 73
+        "combates_afectacion": 105
       },
       {
         "cod_depto": "08",
@@ -6912,7 +6912,7 @@
         "secuestros": 2,
         "extorsion": 558,
         "terrorismo": 48,
-        "combates_afectacion": 56
+        "combates_afectacion": 70
       },
       {
         "cod_depto": "15",
@@ -6942,7 +6942,7 @@
         "secuestros": 10,
         "extorsion": 132,
         "terrorismo": 45,
-        "combates_afectacion": 28
+        "combates_afectacion": 32
       },
       {
         "cod_depto": "19",
@@ -6952,7 +6952,7 @@
         "secuestros": 90,
         "extorsion": 447,
         "terrorismo": 482,
-        "combates_afectacion": 198
+        "combates_afectacion": 244
       },
       {
         "cod_depto": "20",
@@ -6962,7 +6962,7 @@
         "secuestros": 8,
         "extorsion": 407,
         "terrorismo": 33,
-        "combates_afectacion": 68
+        "combates_afectacion": 71
       },
       {
         "cod_depto": "23",
@@ -6972,7 +6972,7 @@
         "secuestros": 0,
         "extorsion": 96,
         "terrorismo": 0,
-        "combates_afectacion": 2
+        "combates_afectacion": 4
       },
       {
         "cod_depto": "25",
@@ -6992,7 +6992,7 @@
         "secuestros": 23,
         "extorsion": 210,
         "terrorismo": 71,
-        "combates_afectacion": 64
+        "combates_afectacion": 79
       },
       {
         "cod_depto": "41",
@@ -7002,7 +7002,7 @@
         "secuestros": 11,
         "extorsion": 326,
         "terrorismo": 75,
-        "combates_afectacion": 47
+        "combates_afectacion": 49
       },
       {
         "cod_depto": "44",
@@ -7012,7 +7012,7 @@
         "secuestros": 9,
         "extorsion": 312,
         "terrorismo": 26,
-        "combates_afectacion": 23
+        "combates_afectacion": 28
       },
       {
         "cod_depto": "47",
@@ -7022,7 +7022,7 @@
         "secuestros": 33,
         "extorsion": 318,
         "terrorismo": 20,
-        "combates_afectacion": 7
+        "combates_afectacion": 13
       },
       {
         "cod_depto": "50",
@@ -7032,7 +7032,7 @@
         "secuestros": 19,
         "extorsion": 718,
         "terrorismo": 15,
-        "combates_afectacion": 29
+        "combates_afectacion": 30
       },
       {
         "cod_depto": "52",
@@ -7042,7 +7042,7 @@
         "secuestros": 27,
         "extorsion": 249,
         "terrorismo": 61,
-        "combates_afectacion": 20
+        "combates_afectacion": 32
       },
       {
         "cod_depto": "54",
@@ -7052,7 +7052,7 @@
         "secuestros": 59,
         "extorsion": 519,
         "terrorismo": 197,
-        "combates_afectacion": 133
+        "combates_afectacion": 161
       },
       {
         "cod_depto": "63",
@@ -7082,7 +7082,7 @@
         "secuestros": 0,
         "extorsion": 366,
         "terrorismo": 12,
-        "combates_afectacion": 12
+        "combates_afectacion": 13
       },
       {
         "cod_depto": "70",
@@ -7102,7 +7102,7 @@
         "secuestros": 8,
         "extorsion": 490,
         "terrorismo": 21,
-        "combates_afectacion": 8
+        "combates_afectacion": 11
       },
       {
         "cod_depto": "76",
@@ -7112,7 +7112,7 @@
         "secuestros": 32,
         "extorsion": 1168,
         "terrorismo": 102,
-        "combates_afectacion": 97
+        "combates_afectacion": 116
       },
       {
         "cod_depto": "81",
@@ -7122,7 +7122,7 @@
         "secuestros": 22,
         "extorsion": 82,
         "terrorismo": 72,
-        "combates_afectacion": 36
+        "combates_afectacion": 47
       },
       {
         "cod_depto": "85",
@@ -7132,7 +7132,7 @@
         "secuestros": 3,
         "extorsion": 120,
         "terrorismo": 35,
-        "combates_afectacion": 4
+        "combates_afectacion": 6
       },
       {
         "cod_depto": "86",
@@ -7182,7 +7182,7 @@
         "secuestros": 1,
         "extorsion": 36,
         "terrorismo": 41,
-        "combates_afectacion": 28
+        "combates_afectacion": 35
       },
       {
         "cod_depto": "97",
@@ -7192,7 +7192,7 @@
         "secuestros": 0,
         "extorsion": 0,
         "terrorismo": 0,
-        "combates_afectacion": 0
+        "combates_afectacion": 1
       },
       {
         "cod_depto": "99",

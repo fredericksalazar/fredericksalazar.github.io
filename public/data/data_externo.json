@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "ultima_actualizacion": "2026-11-10T13:30:23+00:00",
+    "ultima_actualizacion": "2026-12-09T15:53:40+00:00",
     "fuentes": {
       "banrep_trm": {
         "nombre": "Banco de la Republica — TRM",
@@ -73,10 +73,10 @@
     },
     "deuda_externa": {
       "actual": {
-        "periodo": "2024-12",
-        "valor": 47.98,
-        "variacion": "bajo",
-        "delta": -5.49
+        "periodo": "2025-12",
+        "valor": 55.96,
+        "variacion": "subio",
+        "delta": 2.49
       },
       "unidad": "% PIB"
     }
@@ -294,9 +294,9 @@
       "ied": 2.53,
       "ied_delta": -0.72,
       "ied_variacion": "bajo",
-      "deuda_externa": null,
-      "deuda_externa_delta": null,
-      "deuda_externa_variacion": null
+      "deuda_externa": 55.96,
+      "deuda_externa_delta": 2.49,
+      "deuda_externa_variacion": "subio"
     },
     {
       "periodo": "2025-11",
@@ -510,8 +510,8 @@
       "ied": 3.25,
       "ied_delta": -1.33,
       "ied_variacion": "bajo",
-      "deuda_externa": 47.98,
-      "deuda_externa_delta": -5.49,
+      "deuda_externa": 53.47,
+      "deuda_externa_delta": -7.67,
       "deuda_externa_variacion": "bajo"
     },
     {
@@ -726,8 +726,8 @@
       "ied": 4.58,
       "ied_delta": -0.39,
       "ied_variacion": "bajo",
-      "deuda_externa": 53.47,
-      "deuda_externa_delta": 0.09,
+      "deuda_externa": 61.14,
+      "deuda_externa_delta": 0.67,
       "deuda_externa_variacion": "subio"
     },
     {
@@ -942,8 +942,8 @@
       "ied": 4.97,
       "ied_delta": 1.97,
       "ied_variacion": "subio",
-      "deuda_externa": 53.38,
-      "deuda_externa_delta": -0.7,
+      "deuda_externa": 60.47,
+      "deuda_externa_delta": -1.38,
       "deuda_externa_variacion": "bajo"
     },
     {
@@ -1158,8 +1158,8 @@
       "ied": 3.0,
       "ied_delta": 0.24,
       "ied_variacion": "subio",
-      "deuda_externa": 54.08,
-      "deuda_externa_delta": -3.57,
+      "deuda_externa": 61.85,
+      "deuda_externa_delta": -5.21,
       "deuda_externa_variacion": "bajo"
     },
     {
@@ -1374,8 +1374,8 @@
       "ied": 2.76,
       "ied_delta": -1.57,
       "ied_variacion": "bajo",
-      "deuda_externa": 57.65,
-      "deuda_externa_delta": 14.6,
+      "deuda_externa": 67.06,
+      "deuda_externa_delta": 16.79,
       "deuda_externa_variacion": "subio"
     },
     {
@@ -1590,8 +1590,8 @@
       "ied": 4.33,
       "ied_delta": 0.95,
       "ied_variacion": "subio",
-      "deuda_externa": 43.05,
-      "deuda_externa_delta": 3.13,
+      "deuda_externa": 50.27,
+      "deuda_externa_delta": 3.22,
       "deuda_externa_variacion": "subio"
     },
     {
@@ -1806,8 +1806,8 @@
       "ied": 3.38,
       "ied_delta": -1.01,
       "ied_variacion": "bajo",
-      "deuda_externa": 39.92,
-      "deuda_externa_delta": -0.56,
+      "deuda_externa": 47.05,
+      "deuda_externa_delta": -0.71,
       "deuda_externa_variacion": "bajo"
     },
     {
@@ -2022,8 +2022,8 @@
       "ied": 4.39,
       "ied_delta": -0.51,
       "ied_variacion": "bajo",
-      "deuda_externa": 40.48,
-      "deuda_externa_delta": -2.28,
+      "deuda_externa": 47.76,
+      "deuda_externa_delta": -1.78,
       "deuda_externa_variacion": "bajo"
     },
     {
@@ -2238,8 +2238,8 @@
       "ied": 4.9,
       "ied_delta": 0.94,
       "ied_variacion": "subio",
-      "deuda_externa": 42.76,
-      "deuda_externa_delta": 4.12,
+      "deuda_externa": 49.54,
+      "deuda_externa_delta": 6.95,
       "deuda_externa_variacion": "subio"
     },
     {
@@ -2454,8 +2454,8 @@
       "ied": 3.96,
       "ied_delta": -0.28,
       "ied_variacion": "bajo",
-      "deuda_externa": 38.64,
-      "deuda_externa_delta": 11.19,
+      "deuda_externa": 42.59,
+      "deuda_externa_delta": 11.89,
       "deuda_externa_variacion": "subio"
     },
     {
@@ -2670,8 +2670,8 @@
       "ied": 4.24,
       "ied_delta": 0.0,
       "ied_variacion": "igual",
-      "deuda_externa": 27.45,
-      "deuda_externa_delta": 3.2,
+      "deuda_externa": 30.7,
+      "deuda_externa_delta": 5.07,
       "deuda_externa_variacion": "subio"
     },
     {
@@ -2886,8 +2886,8 @@
       "ied": 4.24,
       "ied_delta": 0.18,
       "ied_variacion": "subio",
-      "deuda_externa": 24.25,
-      "deuda_externa_delta": 2.87,
+      "deuda_externa": 25.63,
+      "deuda_externa_delta": 3.44,
       "deuda_externa_variacion": "subio"
     },
     {
@@ -3102,8 +3102,8 @@
       "ied": 4.06,
       "ied_delta": -0.31,
       "ied_variacion": "bajo",
-      "deuda_externa": 21.38,
-      "deuda_externa_delta": -1.36,
+      "deuda_externa": 22.19,
+      "deuda_externa_delta": -1.22,
       "deuda_externa_variacion": "bajo"
     },
     {
@@ -3318,8 +3318,8 @@
       "ied": 4.37,
       "ied_delta": 2.13,
       "ied_variacion": "subio",
-      "deuda_externa": 22.74,
-      "deuda_externa_delta": 0.25,
+      "deuda_externa": 23.41,
+      "deuda_externa_delta": 0.41,
       "deuda_externa_variacion": "subio"
     },
     {
@@ -3534,8 +3534,8 @@
       "ied": 2.24,
       "ied_delta": -1.22,
       "ied_variacion": "bajo",
-      "deuda_externa": 22.49,
-      "deuda_externa_delta": -0.6,
+      "deuda_externa": 23.0,
+      "deuda_externa_delta": -0.33,
       "deuda_externa_variacion": "bajo"
     },
     {
@@ -3750,8 +3750,8 @@
       "ied": 3.46,
       "ied_delta": -0.9,
       "ied_variacion": "bajo",
-      "deuda_externa": 23.09,
-      "deuda_externa_delta": 3.69,
+      "deuda_externa": 23.33,
+      "deuda_externa_delta": 3.63,
       "deuda_externa_variacion": "subio"
     },
     {
@@ -3966,8 +3966,8 @@
       "ied": 4.36,
       "ied_delta": 0.05,
       "ied_variacion": "subio",
-      "deuda_externa": 19.4,
-      "deuda_externa_delta": -2.09,
+      "deuda_externa": 19.7,
+      "deuda_externa_delta": -2.73,
       "deuda_externa_variacion": "bajo"
     },
     {
@@ -4182,8 +4182,8 @@
       "ied": 4.31,
       "ied_delta": 0.14,
       "ied_variacion": "subio",
-      "deuda_externa": 21.49,
-      "deuda_externa_delta": -2.38,
+      "deuda_externa": 22.43,
+      "deuda_externa_delta": -2.11,
       "deuda_externa_variacion": "bajo"
     },
     {
@@ -4398,8 +4398,8 @@
       "ied": 4.17,
       "ied_delta": -2.86,
       "ied_variacion": "bajo",
-      "deuda_externa": 23.87,
-      "deuda_externa_delta": -1.88,
+      "deuda_externa": 24.54,
+      "deuda_externa_delta": -1.58,
       "deuda_externa_variacion": "bajo"
     },
     {
@@ -4614,8 +4614,8 @@
       "ied": 7.03,
       "ied_delta": 4.37,
       "ied_variacion": "subio",
-      "deuda_externa": 25.75,
-      "deuda_externa_delta": -6.91,
+      "deuda_externa": 26.12,
+      "deuda_externa_delta": -6.88,
       "deuda_externa_variacion": "bajo"
     },
     {
@@ -4830,8 +4830,8 @@
       "ied": 2.66,
       "ied_delta": 0.84,
       "ied_variacion": "subio",
-      "deuda_externa": 32.66,
-      "deuda_externa_delta": -6.78,
+      "deuda_externa": 33.0,
+      "deuda_externa_delta": -6.47,
       "deuda_externa_variacion": "bajo"
     },
     {
@@ -5046,8 +5046,8 @@
       "ied": 1.82,
       "ied_delta": -0.36,
       "ied_variacion": "bajo",
-      "deuda_externa": 39.44,
-      "deuda_externa_delta": 5.15,
+      "deuda_externa": 39.47,
+      "deuda_externa_delta": 5.16,
       "deuda_externa_variacion": "subio"
     },
     {
@@ -5262,8 +5262,8 @@
       "ied": 2.18,
       "ied_delta": -0.41,
       "ied_variacion": "bajo",
-      "deuda_externa": 34.29,
-      "deuda_externa_delta": -3.0,
+      "deuda_externa": 34.31,
+      "deuda_externa_delta": -2.98,
       "deuda_externa_variacion": "bajo"
     },
     {
@@ -6269,29 +6269,30 @@
       "1999": 40.43,
       "2000": 34.37,
       "2001": 37.29,
-      "2002": 34.29,
-      "2003": 39.44,
-      "2004": 32.66,
-      "2005": 25.75,
-      "2006": 23.87,
-      "2007": 21.49,
-      "2008": 19.4,
-      "2009": 23.09,
-      "2010": 22.49,
-      "2011": 22.74,
-      "2012": 21.38,
-      "2013": 24.25,
-      "2014": 27.45,
-      "2015": 38.64,
-      "2016": 42.76,
-      "2017": 40.48,
-      "2018": 39.92,
-      "2019": 43.05,
-      "2020": 57.65,
-      "2021": 54.08,
-      "2022": 53.38,
-      "2023": 53.47,
-      "2024": 47.98
+      "2002": 34.31,
+      "2003": 39.47,
+      "2004": 33.0,
+      "2005": 26.12,
+      "2006": 24.54,
+      "2007": 22.43,
+      "2008": 19.7,
+      "2009": 23.33,
+      "2010": 23.0,
+      "2011": 23.41,
+      "2012": 22.19,
+      "2013": 25.63,
+      "2014": 30.7,
+      "2015": 42.59,
+      "2016": 49.54,
+      "2017": 47.76,
+      "2018": 47.05,
+      "2019": 50.27,
+      "2020": 67.06,
+      "2021": 61.85,
+      "2022": 60.47,
+      "2023": 61.14,
+      "2024": 53.47,
+      "2025": 55.96
     }
   }
 }

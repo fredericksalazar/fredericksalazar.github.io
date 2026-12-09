@@ -13,7 +13,7 @@
       "primer_anio": 1960,
       "ultimo_anio": 2025
     },
-    "ultima_actualizacion": "2026-10-18",
+    "ultima_actualizacion": "2026-12-09",
     "nota": "Cada indicador usa el último año con dato disponible en ambos países; el año se indica en cada fila. Placeholders del CSV (0 y -100) tratados como nulos."
   },
   "indicadores": {
@@ -82,9 +82,9 @@
       "mejor": "mayor"
     },
     "deuda_externa": {
-      "anio": 2024,
-      "colombia": 47.98,
-      "oponente": 57.89,
+      "anio": 2025,
+      "colombia": 55.96,
+      "oponente": 59.87,
       "unidad": "% del PIB",
       "label": "Deuda externa",
       "mejor": "menor"
@@ -2588,118 +2588,123 @@
       },
       {
         "anio": 2002,
-        "colombia": 34.29,
+        "colombia": 34.31,
         "oponente": 53.12
       },
       {
         "anio": 2003,
-        "colombia": 39.44,
+        "colombia": 39.47,
         "oponente": 52.58
       },
       {
         "anio": 2004,
-        "colombia": 32.66,
+        "colombia": 33.0,
         "oponente": 43.33
       },
       {
         "anio": 2005,
-        "colombia": 25.75,
+        "colombia": 26.12,
         "oponente": 32.42
       },
       {
         "anio": 2006,
-        "colombia": 23.87,
+        "colombia": 24.54,
         "oponente": 26.08
       },
       {
         "anio": 2007,
-        "colombia": 21.49,
+        "colombia": 22.43,
         "oponente": 20.92
       },
       {
         "anio": 2008,
-        "colombia": 19.4,
+        "colombia": 19.7,
         "oponente": 17.18
       },
       {
         "anio": 2009,
-        "colombia": 23.09,
+        "colombia": 23.33,
         "oponente": 21.66
       },
       {
         "anio": 2010,
-        "colombia": 22.49,
+        "colombia": 23.0,
         "oponente": 14.38
       },
       {
         "anio": 2011,
-        "colombia": 22.74,
+        "colombia": 23.41,
         "oponente": 12.19
       },
       {
         "anio": 2012,
-        "colombia": 21.38,
+        "colombia": 22.19,
         "oponente": 11.35
       },
       {
         "anio": 2013,
-        "colombia": 24.25,
+        "colombia": 25.63,
         "oponente": 12.48
       },
       {
         "anio": 2014,
-        "colombia": 27.45,
+        "colombia": 30.7,
         "oponente": 13.38
       },
       {
         "anio": 2015,
-        "colombia": 38.64,
+        "colombia": 42.59,
         "oponente": 13.91
       },
       {
         "anio": 2016,
-        "colombia": 42.76,
+        "colombia": 49.54,
         "oponente": 15.67
       },
       {
         "anio": 2017,
-        "colombia": 40.48,
+        "colombia": 47.76,
         "oponente": 23.11
       },
       {
         "anio": 2018,
-        "colombia": 39.92,
+        "colombia": 47.05,
         "oponente": 29.78
       },
       {
         "anio": 2019,
-        "colombia": 43.05,
+        "colombia": 50.27,
         "oponente": 35.57
       },
       {
         "anio": 2020,
-        "colombia": 57.65,
+        "colombia": 67.06,
         "oponente": 52.98
       },
       {
         "anio": 2021,
-        "colombia": 54.08,
+        "colombia": 61.85,
         "oponente": 55.28
       },
       {
         "anio": 2022,
-        "colombia": 53.38,
+        "colombia": 60.47,
         "oponente": 56.84
       },
       {
         "anio": 2023,
-        "colombia": 53.47,
+        "colombia": 61.14,
         "oponente": 57.26
       },
       {
         "anio": 2024,
-        "colombia": 47.98,
-        "oponente": 57.89
+        "colombia": 53.47,
+        "oponente": 58.17
+      },
+      {
+        "anio": 2025,
+        "colombia": 55.96,
+        "oponente": 59.87
       }
     ],
     "ied": [
