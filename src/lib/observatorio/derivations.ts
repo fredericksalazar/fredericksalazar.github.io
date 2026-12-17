@@ -6,6 +6,7 @@ import type {
   ComercioSerieFila,
   ExternoData,
   ObservatorioData,
+  SalarioMinimoData,
 } from "./types";
 
 export const yearOf = (periodo: string): string => periodo.slice(0, 4);
@@ -190,6 +191,70 @@ export function trmInflacionJoin(
     trm: data.map((r) => r.trm),
     inflacion: data.map((r) => mapInfl.get(r.periodo) ?? null),
   };
+}
+
+export interface SalarioMinimoInflacionPunto {
+  anio: string;
+  anioInflacionRef: string;
+  periodoInflacionRef: string;
+  variacionSmlv: number;
+  inflacionCausada: number;
+  brechaRealPp: number;
+}
+
+/**
+ * Cruza por año de vigencia del salario mínimo (por defecto desde 2003) el
+ * incremento porcentual decretado/acordado en `T` con la inflación anual
+ * causada de referencia de `T - 1`:
+ *  1) cierre de diciembre (`${T-1}-12`) en `inflacion.serie` cuando existe;
+ *  2) último corte mensual publicado de `T - 1` en `inflacion.serie` (año en curso);
+ *  3) serie anual `inflacion.historico[T - 1]` para años previos a `inflacion.serie`.
+ */
+export function salarioMinimoInflacionJoin(
+  smlv: SalarioMinimoData,
+  inflacion: ObservatorioData,
+  desdeAnio = 2003,
+): SalarioMinimoInflacionPunto[] {
+  const serieInflAsc = [...inflacion.serie]
+    .filter((r): r is SerieFila & { inflacion_anual: number } => typeof r.inflacion_anual === "number")
+    .sort((a, b) => a.periodo.localeCompare(b.periodo));
+
+  const resolverInflacionRef = (anioRef: number): { valor: number; etiqueta: string } | null => {
+    const pref = String(anioRef);
+    const dic = serieInflAsc.find((r) => r.periodo === `${pref}-12`);
+    if (dic) return { valor: dic.inflacion_anual, etiqueta: `dic ${pref}` };
+
+    const mesesAnio = serieInflAsc.filter((r) => r.periodo.startsWith(`${pref}-`));
+    if (mesesAnio.length > 0) {
+      const ultimo = mesesAnio[mesesAnio.length - 1];
+      const mesIdx = mesOf(ultimo.periodo) - 1;
+      const mesCorto = (MESES_ES[mesIdx] ?? ultimo.periodo.slice(5, 7)).slice(0, 3);
+      return { valor: ultimo.inflacion_anual, etiqueta: `${mesCorto} ${pref}` };
+    }
+
+    const hist = inflacion.historico[pref];
+    if (typeof hist === "number") return { valor: hist, etiqueta: pref };
+    return null;
+  };
+
+  return [...smlv.serie]
+    .filter((r) => r.variacion_pct !== null && parseInt(yearOf(r.periodo), 10) >= desdeAnio)
+    .sort((a, b) => a.periodo.localeCompare(b.periodo))
+    .flatMap((row) => {
+      const anioNum = parseInt(yearOf(row.periodo), 10);
+      const anioRef = anioNum - 1;
+      const ref = resolverInflacionRef(anioRef);
+      if (!ref || row.variacion_pct === null) return [];
+      const brechaRealPp = Math.round((row.variacion_pct - ref.valor + Number.EPSILON) * 100) / 100;
+      return [{
+        anio: String(anioNum),
+        anioInflacionRef: String(anioRef),
+        periodoInflacionRef: ref.etiqueta,
+        variacionSmlv: row.variacion_pct,
+        inflacionCausada: ref.valor,
+        brechaRealPp,
+      }];
+    });
 }
 
 // ───────────────────── Referencias objetivas (Home) ─────────────────────

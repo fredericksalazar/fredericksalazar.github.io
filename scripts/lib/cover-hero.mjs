@@ -9,7 +9,7 @@
  * máxima compatibilidad con los scrapers de redes sociales (ARQ-10).
  *
  * Usado por: build-inflacion-cover-hero.mjs, build-pib-cover-hero.mjs,
- * build-observatorio-home-cover.mjs.
+ * build-observatorio-home-cover.mjs, build-salario-minimo-cover-hero.mjs.
  */
 
 import { readFile, mkdir } from "node:fs/promises";

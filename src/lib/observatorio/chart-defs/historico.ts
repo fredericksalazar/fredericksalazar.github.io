@@ -1,5 +1,5 @@
 import { COLORS, baseLayout, lineasReferencia, META_BANREP } from "../charts";
-import { recordByYear } from "../derivations";
+import { recordByYear, salarioMinimoInflacionJoin } from "../derivations";
 import {
   getPresidentesClient,
   colorsForYears,
@@ -232,6 +232,117 @@ export const salarioMinimoVariacion: ChartDef = {
       footerHtml: presLeyendaHtml("smv", leyenda),
       onMount: (target, ctx) => bindColorPresidente({ target, ctx, prefix: "smv", traza, soloEnBarras: true }),
     };
+  },
+};
+
+export const salarioMinimoVsInflacion: ChartDef = {
+  id: "salario-minimo-vs-inflacion",
+  titulo: "Salario mínimo vs. inflación causada (2003–2027)",
+  pregunta: "Incremento anual del salario mínimo frente a la inflación causada del año anterior desde 2003. La distancia entre ambas series muestra cuántos puntos ganó (o cedió) el ajuste frente al costo de vida previo.",
+  fuenteTexto: "MinTrabajo (decretos y concertación) · DANE — IPC anual (2002–2003: Banco Mundial WDI) · Registraduría",
+  datasets: ["salario-minimo", "inflacion"],
+  height: 420,
+  ariaLabel: "Comparación anual entre el incremento porcentual del salario mínimo en Colombia y la inflación causada del año anterior desde 2003 hasta 2027",
+  vistas: ["linea", "barras"],
+  async build({ "salario-minimo": smlv, inflacion }) {
+    const presidentes = await getPresidentesClient();
+    const puntos = salarioMinimoInflacionJoin(smlv!, inflacion!, 2003);
+
+    const anios = puntos.map((p) => p.anio);
+    const smValores = puntos.map((p) => p.variacionSmlv);
+    const infValores = puntos.map((p) => p.inflacionCausada);
+
+    const fmtPp = (v: number) => `${v >= 0 ? "+" : ""}${v.toLocaleString("es-CO", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} pp`;
+    const customSm = puntos.map((p) => {
+      const pres = presidenteForYear(parseInt(p.anio, 10), presidentes);
+      return [
+        fmtPp(p.brechaRealPp),
+        p.periodoInflacionRef,
+        pres?.nombre ?? "Sin datos",
+        pres?.partido ?? "—",
+      ];
+    });
+    const customInf = puntos.map((p) => [p.periodoInflacionRef]);
+
+    const { shapes, annotations } = lineasReferencia(smValores, {
+      maximo: false,
+      minimo: false,
+      promedio: true,
+      sufijo: "%",
+      decimales: 1,
+      extra: [META_BANREP],
+    });
+
+    const traces = [
+      {
+        type: "scatter",
+        mode: "lines+markers",
+        name: "Incremento SMMLV",
+        x: anios,
+        y: smValores,
+        line: { color: COLORS.brand, width: 2.2 },
+        marker: { color: COLORS.brand, size: 6 },
+        fill: "tozeroy",
+        fillcolor: "rgba(37, 99, 235, 0.06)",
+        customdata: customSm,
+        hovertemplate:
+          "<b>Vigencia %{x}</b><br>" +
+          "Incremento SMMLV: <b>%{y:.2f}%</b><br>" +
+          "Brecha vs. inflación (%{customdata[1]}): <b>%{customdata[0]}</b><br>" +
+          "Presidente: %{customdata[2]}<br>" +
+          "<span style='color:" + COLORS.textMuted + "'>%{customdata[3]}</span><extra></extra>",
+      },
+      {
+        type: "scatter",
+        mode: "lines+markers",
+        name: "Inflación causada (año previo)",
+        x: anios,
+        y: infValores,
+        line: { color: COLORS.inflacion, width: 2.2, dash: "dash" },
+        marker: { color: COLORS.inflacion, size: 5 },
+        customdata: customInf,
+        hovertemplate:
+          "<b>Vigencia %{x}</b><br>" +
+          "Inflación causada (%{customdata[0]}): <b>%{y:.2f}%</b><extra></extra>",
+      },
+    ];
+
+    const layout = baseLayout({
+      margin: { l: 48, r: 24, t: 36, b: 40 },
+      showlegend: true,
+      legend: {
+        orientation: "h",
+        yanchor: "bottom",
+        y: 1.03,
+        xanchor: "left",
+        x: 0,
+        font: { size: 11 },
+        bgcolor: "rgba(0,0,0,0)",
+      },
+      hovermode: "x unified",
+      xaxis: {
+        type: "category",
+        tickmode: "array",
+        tickvals: anios.filter((a, i) => i === 0 || i === anios.length - 1 || (parseInt(a, 10) - 2003) % 4 === 0),
+        showgrid: false,
+        showline: true,
+        linecolor: COLORS.border,
+        tickfont: { size: 11, color: COLORS.textMuted },
+        automargin: true,
+      },
+      yaxis: {
+        showgrid: true,
+        gridcolor: COLORS.grid,
+        zeroline: false,
+        tickfont: { size: 11, color: COLORS.textMuted },
+        ticksuffix: "%",
+        automargin: true,
+      },
+      ...(shapes.length ? { shapes } : {}),
+      ...(annotations.length ? { annotations } : {}),
+    });
+
+    return { traces, layout };
   },
 };
 

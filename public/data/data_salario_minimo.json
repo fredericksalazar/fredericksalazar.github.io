@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "ultima_actualizacion": "2026-06-11T01:00:29+00:00",
+    "ultima_actualizacion": "2026-12-16T15:00:00-05:00",
     "fuentes": {
       "salario_minimo": {
         "nombre": "Ministerio del Trabajo — decretos anuales de salario mínimo (compilación Wikipedia)",
@@ -20,8 +20,8 @@
     },
     "cobertura": {
       "primer_periodo": "1984-12",
-      "ultimo_periodo": "2026-12",
-      "total_registros": 43,
+      "ultimo_periodo": "2027-12",
+      "total_registros": 44,
       "granularidad": "anual"
     },
     "notas": "El salario mínimo en Colombia se fija por decreto para periodos de un año. Valores nominales en pesos corrientes; el auxilio de transporte aplica a quienes devengan hasta dos SMMLV."
@@ -29,33 +29,42 @@
   "indicadores": {
     "salario_minimo": {
       "actual": {
-        "periodo": "2026-12",
-        "valor": 1750905,
+        "periodo": "2027-12",
+        "valor": 1927746,
         "variacion": "subio",
-        "delta": 327405
+        "delta": 176841
       },
       "unidad": "COP"
     },
     "auxilio_transporte": {
       "actual": {
-        "periodo": "2026-12",
-        "valor": 249095,
-        "variacion": "sin-dato",
-        "delta": null
+        "periodo": "2027-12",
+        "valor": 294254,
+        "variacion": "subio",
+        "delta": 45159
       },
       "unidad": "COP"
     },
     "variacion_anual": {
       "actual": {
-        "periodo": "2026-12",
-        "valor": 23.0,
-        "variacion": "subio",
-        "delta": null
+        "periodo": "2027-12",
+        "valor": 10.1,
+        "variacion": "bajo",
+        "delta": -12.9
       },
       "unidad": "%"
     }
   },
   "serie": [
+    {
+      "periodo": "2027-12",
+      "salario_minimo": 1927746,
+      "salario_minimo_delta": 176841,
+      "salario_minimo_variacion": "subio",
+      "variacion_pct": 10.1,
+      "auxilio_transporte": 294254,
+      "total_con_auxilio": 2222000
+    },
     {
       "periodo": "2026-12",
       "salario_minimo": 1750905,
@@ -487,7 +496,8 @@
     "2023": 1160000,
     "2024": 1300000,
     "2025": 1423500,
-    "2026": 1750905
+    "2026": 1750905,
+    "2027": 1927746
   },
   "historico_auxilio": {
     "1989": 3063,
@@ -527,6 +537,7 @@
     "2023": 162000,
     "2024": 162000,
     "2025": 200000,
-    "2026": 249095
+    "2026": 249095,
+    "2027": 294254
   }
 }

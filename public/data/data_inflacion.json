@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "ultima_actualizacion": "2026-11-10T13:30:21+00:00",
+    "ultima_actualizacion": "2026-12-16T15:00:00-05:00",
     "fuentes": {
       "inflacion": {
         "nombre": "DANE — Departamento Administrativo Nacional de Estadística",
@@ -20,49 +20,64 @@
     },
     "cobertura": {
       "primer_periodo": "2004-01",
-      "ultimo_periodo": "2026-10",
-      "total_registros": 274
+      "ultimo_periodo": "2026-11",
+      "total_registros": 275
     }
   },
   "indicadores": {
     "inflacion_anual": {
       "actual": {
-        "periodo": "2026-10",
-        "valor": 6.3,
+        "periodo": "2026-11",
+        "valor": 6.62,
         "variacion": "subio",
-        "delta": 0.02
+        "delta": 0.32
       },
       "unidad": "%"
     },
     "inflacion_mensual": {
       "actual": {
-        "periodo": "2026-10",
-        "valor": 0.2,
-        "variacion": "bajo",
-        "delta": -0.17
+        "periodo": "2026-11",
+        "valor": 0.37,
+        "variacion": "subio",
+        "delta": 0.17
       },
       "unidad": "%"
     },
     "tasa_interes": {
       "actual": {
-        "periodo": "2026-10",
+        "periodo": "2026-11",
         "valor": 12.25,
-        "variacion": "subio",
-        "delta": 0.25
+        "variacion": "igual",
+        "delta": 0.0
       },
       "unidad": "%"
     },
     "spread": {
       "actual": {
-        "periodo": "2026-10",
-        "valor": 5.95,
-        "variacion": "subio",
-        "delta": 0.23
+        "periodo": "2026-11",
+        "valor": 5.63,
+        "variacion": "bajo",
+        "delta": -0.32
       },
       "unidad": "pp"
     }
   },
   "serie": [
+    {
+      "periodo": "2026-11",
+      "inflacion_anual": 6.62,
+      "inflacion_anual_delta": 0.32,
+      "inflacion_anual_variacion": "subio",
+      "inflacion_mensual": 0.37,
+      "inflacion_mensual_delta": 0.17,
+      "inflacion_mensual_variacion": "subio",
+      "tasa_interes": 12.25,
+      "tasa_interes_delta": 0.0,
+      "tasa_interes_variacion": "igual",
+      "spread": 5.63,
+      "spread_delta": -0.32,
+      "spread_variacion": "bajo"
+    },
     {
       "periodo": "2026-10",
       "inflacion_anual": 6.3,

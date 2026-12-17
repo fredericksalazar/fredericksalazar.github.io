@@ -1,0 +1,96 @@
+---
+titulo: "Salario mínimo en Colombia 2027: sube 10,1% a $1.927.746 tras acuerdo histórico y así se compara con la inflación desde 2003"
+tituloSeo: "Salario mínimo Colombia 2027: sube 10,1% a $1.927.746"
+fecha: 2026-12-16
+descripcion: "Salario mínimo en Colombia 2027 sube 10,1% a $1.927.746 ($2.222.000 con auxilio). Análisis del acuerdo y evolución frente a la inflación desde 2003."
+etiquetas: ["Salario mínimo", "Inflación", "Colombia", "Economía", "Mercado laboral", "Observatorio de Datos"]
+autor: "Frederick Salazar"
+imagen: "/images/blog/salario-minimo-colombia-2027-cover.png"
+draft: false
+tipo: "analisis"
+destacado: true
+resumen: "El 15 de diciembre de 2026 se acordó un aumento del 10,1% en el salario mínimo de Colombia para 2027: básico de $1.927.746 y auxilio de $294.254 ($2.222.000 total). Resumimos el pacto y su evolución frente a la inflación desde Álvaro Uribe hasta hoy."
+---
+
+import Chart from "../../components/observatorio/Chart.astro";
+import PlotlyLoader from "../../components/observatorio/PlotlyLoader.astro";
+import FaqSchema from "../../components/blog/FaqSchema.astro";
+import Callout from "../../components/Callout.astro";
+import { urls } from "../../lib/urls";
+
+<PlotlyLoader />
+
+<FaqSchema items={[
+  { q: "¿En cuánto quedó el salario mínimo en Colombia para 2027?", a: "El SMMLV de 2027 quedó en $1.927.746 (+10,1%). Sumando el auxilio de transporte de $294.254 (+18,13%), el total mensual es de $2.222.000." },
+  { q: "¿El salario mínimo de 2027 fue por decreto o por acuerdo?", a: "Por acuerdo tripartito el 15 de diciembre de 2026 entre Gobierno, gremios y sindicatos, tras tres años seguidos por decreto (2024–2026)." },
+  { q: "¿Cuánto ganó el salario mínimo de 2027 frente a la inflación?", a: "Con un IPC anual a noviembre de 2026 de 6,62% y PTF de 0,15%, el 10,1% supera en 3,48 puntos la inflación de referencia." },
+  { q: "¿Cuánto ha subido el salario mínimo desde Álvaro Uribe hasta 2027?", a: "Entre 2002 ($309.000) y 2027 ($1.927.746) creció 523,9% nominal (6,24×), superando la inflación acumulada (248,6%) con una ganancia real del 79,0%." },
+]} />
+
+El **15 de diciembre de 2026** el Gobierno, los gremios y las centrales obreras pactaron un **aumento del 10,1% en el salario mínimo para 2027**, rompiendo tres años seguidos de decretos unilaterales (2024–2026). Desde el 1 de enero, el básico pasa de $1.750.905 a **$1.927.746** y el auxilio de transporte sube 18,13% hasta **$294.254**, sumando **$2.222.000 mensuales**. En este resumen del <a href={urls.observatorio()}>Observatorio de Datos de Colombia</a> analizamos el acuerdo y **25 años de evolución desde Álvaro Uribe (2003–2027)** frente a la inflación.
+
+## Las cifras del acuerdo para 2027
+
+| Concepto | 2026 | 2027 | Diferencia | Variación |
+|---|---|---|---|---|
+| **Salario mínimo básico (SMMLV)** | $1.750.905 | **$1.927.746** | +$176.841 | **+10,10%** |
+| **Auxilio de transporte** | $249.095 | **$294.254** | +$45.159 | **+18,13%** |
+| **Total con auxilio** | $2.000.000 | **$2.222.000** | +$222.000 | **+11,10%** |
+| **Salario integral (13 SMMLV)** | $22.761.765 | **$25.060.698** | +$2.298.933 | **+10,10%** |
+
+- **Sobre el piso técnico:** Con el IPC anual DANE de **6,62%** a noviembre de 2026 y una productividad (PTF) de **0,15%**, la fórmula base sugería **6,77%**. El 10,10% deja **+3,48 puntos** sobre la inflación causada.
+- **Alivio al auxilio:** El +18,13% apoya a quienes ganan hasta dos SMMLV (**$3.855.492**) sin elevar en igual proporción la carga prestacional.
+- **Consenso poco común:** Entre 2003 y 2027 Colombia suma **9 acuerdos y 16 decretos**.
+
+<Callout type="tip" title="¿Ganas más del mínimo? Mide tu poder de compra">
+  El aumento del 10,1% solo obliga a quien gana el mínimo. Comprueba si tu salario le ha ganado al costo de vida con nuestra <a href={urls.calculadora("sueldo-vs-inflacion")}><strong>Calculadora de sueldo vs. inflación</strong></a>.
+</Callout>
+
+## Evolución nominal y porcentual desde Álvaro Uribe (2003–2027)
+
+En agosto de 2002, al iniciar el gobierno de **Álvaro Uribe**, el salario mínimo era de **$309.000**. Desde su primer ajuste (2003: $332.000) hasta 2027 ($1.927.746) se multiplicó por **6,24 veces (+523,9%)** en 25 vigencias: tardó 19 años en llegar al millón (2022) y solo cinco más en rozar los dos millones.
+
+<Chart id="salario-minimo-historico" />
+
+En porcentaje, tras dos décadas de alzas de **un solo dígito** (2003–2021, entre 3,50% y 7,83%), desde 2022 regresaron los **dos dígitos** en cinco de seis años, con pico de **23,00% en 2026** y moderación a **10,10% en 2027**. Activa *«Ver en barras»* y *«Color por presidente»* para ver cada ciclo.
+
+<Chart id="salario-minimo-variacion" />
+
+## Salario mínimo vs. inflación: balance por gobierno
+
+Por mandato constitucional (Sentencia C-815 de 1999), el reajuste de cada año *T* toma como piso la **inflación causada en *T − 1***. Al cruzar ambas curvas desde 2003:
+
+<Chart id="salario-minimo-vs-inflacion" />
+
+- **24 de 25 vigencias superaron la inflación previa:** la única excepción fue 2009 (7,67% vs. 7,68% de 2008).
+- **Ganancia real acumulada del 79,0%:** frente a un alza nominal del **523,9%**, la inflación acumulada fue de **248,6%** (3,49×), dejando **1,79 veces** el poder de compra de 2002. En años de rebote inflacionario como **2022** (IPC saltó a 13,12%) o **2026** (hacia 6,62%, según nuestros <a href={urls.blogPost("inflacion-tasas-interes-colombia-octubre-2026")}>informes de inflación</a>), parte de esa ventaja se absorbe *ex post*.
+
+| Gobierno | Vigencias | SMMLV inicial → final | Alza nominal | Prom. SMMLV / IPC | Ganancia real* | Acuerdos / Decretos |
+|---|---|---|---|---|---|---|
+| **Álvaro Uribe** | 2003–2010 | $309.000 → $515.000 | +66,67% | 6,60% / 5,46% | **+9,03%** | 2 / 6 |
+| **Juan M. Santos** | 2011–2018 | $515.000 → $781.242 | +51,70% | 5,35% / 3,94% | **+11,44%** | 3 / 5 |
+| **Iván Duque** | 2019–2022 | $781.242 → $1.000.000 | +28,00% | 6,39% / 3,56% | **+11,35%** | 2 / 2 |
+| **Gustavo Petro** | 2023–2026 | $1.000.000 → $1.750.905 | +75,09% | 15,14% / 8,17% | **+28,11%** | 1 / 3 |
+| **A. de la Espriella** | 2027 (1.ª) | $1.750.905 → $1.927.746 | +10,10% | 10,10% / 6,62% | **+3,26%** | 1 / 0 |
+
+*\*Ganancia real acumulada encadenando variaciones anuales frente a la inflación de referencia.*
+
+En términos reales, **Santos** (+11,44%) y **Duque** (+11,35%) superaron a **Uribe** (+9,03%) gracias a inflaciones más bajas; **Petro** (+28,11%) combinó alta inflación con el salto de 23% en 2026; y **De la Espriella** modera el alza nominal (+10,10%) manteniendo brecha positiva (+3,48 pp).
+
+## Calcula tu caso en las herramientas del Observatorio
+
+Según la **GEIH del DANE**, el **56,5% de los ocupados en Colombia gana hasta 1 SMMLV** y el **85,5% hasta 2**. Aterriza estos datos a tu bolsillo en nuestras <a href={urls.calculadoras()}>calculadoras ciudadanas</a>:
+
+<Callout type="nota" title="1. Calculadora de sueldo vs. inflación">
+  Convierte un sueldo de cualquier año a pesos de hoy y compáralo frente al nuevo SMMLV de 2027 ($1.927.746) en <a href={urls.calculadora("sueldo-vs-inflacion")}><strong>Sueldo vs. inflación</strong></a>.
+</Callout>
+
+<Callout type="tip" title="2. ¿Ganas bien? Compárate con Colombia">
+  Descubre tu percentil salarial nacional y la clase social de tu hogar según el DANE en <a href={urls.calculadora("cuanto-ganas")}><strong>¿Ganas bien? Compárate con Colombia</strong></a>.
+</Callout>
+
+## Conclusión y fuentes
+
+El acuerdo del **10,1% para 2027 ($1.927.746 básico; $2.222.000 con auxilio)** devuelve el consenso salarial y deja como reto elevar la productividad (0,15%) mientras la inflación (6,62%) converge hacia la meta del 3%. Sigue el detalle en los dashboards de <a href={urls.observatorioSub("empleo")}>empleo</a> e <a href={urls.observatorioSub("inflacion")}>inflación</a>.
+
+**Fuentes:** [Ministerio del Trabajo](https://www.mintrabajo.gov.co/) (acuerdo reportado por [El Espectador](https://www.elespectador.com/economia/elsalario-minimo-tendra-un-incremento-de-101-en-2027/)), IPC y GEIH del [DANE](https://www.dane.gov.co/index.php/estadisticas-por-tema/precios-y-costos/indice-de-precios-al-consumidor-ipc) y [Banco Mundial](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CO). Cada vigencia *T* se cruza con la inflación causada de *T − 1* (diciembre 2004–2025; noviembre 2026 [6,62%] para 2027; histórico anual para 2002–2003).

@@ -93,6 +93,8 @@ export const TAG_DESCRIPTIONS: Record<string, string> = {
   'data-mart': 'Data Marts: diseño y rol dentro de la arquitectura de datos.',
   'gobierno-de-datos':
     'Gobierno de datos: políticas, roles y procesos para gestionar el dato como activo.',
+  'salario-minimo':
+    'Salario mínimo en Colombia: evolución nominal, poder adquisitivo frente a la inflación y concertación salarial.',
 };
 
 export function descriptionFor(slug: string): string | null {

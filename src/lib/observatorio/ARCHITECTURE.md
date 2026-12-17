@@ -88,7 +88,8 @@ src/lib/observatorio/
                            con referencia dibujada y lectura sincronizada (excepción UI-07/UI-08, spec 008).
     elecciones.ts        ← Defs de elecciones presidenciales.
     historico.ts         ← Barras históricas anuales: `buildHistorico` (interruptor de
-                           color-presidente.ts, apagado al cargar; `referencias` = Máx/Mín/Prom).
+                           color-presidente.ts, apagado al cargar; `referencias` = Máx/Mín/Prom)
+                           y comparativo anual `salario-minimo-vs-inflacion`.
 
 src/components/observatorio/
   Chart.astro            ← Componente genérico ÚNICO. Recibe un id de chart-def

@@ -125,6 +125,14 @@
       "inicio": "2022-08-07",
       "fin": "2026-08-07",
       "color": "#a21caf"
+    },
+    {
+      "id": "de-la-espriella",
+      "nombre": "Abelardo de la Espriella",
+      "partido": "Defensores de la Patria",
+      "inicio": "2026-08-07",
+      "fin": "2030-08-07",
+      "color": "#2563eb"
     }
   ]
 }
