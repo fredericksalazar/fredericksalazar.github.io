@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "ultima_actualizacion": "2026-10-18T00:43:25+00:00",
+    "ultima_actualizacion": "2026-12-17T14:55:45+00:00",
     "fuentes": {
       "pib": {
         "nombre": "Banco Mundial — World Development Indicators",
@@ -30,27 +30,27 @@
     "pib_total": {
       "actual": {
         "periodo": "2025-12",
-        "valor": 457.41,
+        "valor": 457.1,
         "variacion": "subio",
-        "delta": 36.91
+        "delta": 36.6
       },
       "unidad": "miles de millones USD"
     },
     "crecimiento_pib": {
       "actual": {
         "periodo": "2025-12",
-        "valor": 2.64,
+        "valor": 2.57,
         "variacion": "subio",
-        "delta": 1.15
+        "delta": 1.08
       },
       "unidad": "%"
     },
     "pib_percapita": {
       "actual": {
         "periodo": "2025-12",
-        "valor": 8561.62,
+        "valor": 8555.73,
         "variacion": "subio",
-        "delta": 610.53
+        "delta": 604.64
       },
       "unidad": "USD"
     },
@@ -85,14 +85,14 @@
   "serie": [
     {
       "periodo": "2025-12",
-      "pib_total": 457.41,
-      "pib_total_delta": 36.91,
+      "pib_total": 457.1,
+      "pib_total_delta": 36.6,
       "pib_total_variacion": "subio",
-      "crecimiento_pib": 2.64,
-      "crecimiento_pib_delta": 1.15,
+      "crecimiento_pib": 2.57,
+      "crecimiento_pib_delta": 1.08,
       "crecimiento_pib_variacion": "subio",
-      "pib_percapita": 8561.62,
-      "pib_percapita_delta": 610.53,
+      "pib_percapita": 8555.73,
+      "pib_percapita_delta": 604.64,
       "pib_percapita_variacion": "subio",
       "poblacion": 53425635.0,
       "poblacion_delta": 539272.0,
@@ -1536,6 +1536,6 @@
     "2022": 345.63,
     "2023": 366.9,
     "2024": 420.5,
-    "2025": 457.41
+    "2025": 457.1
   }
 }

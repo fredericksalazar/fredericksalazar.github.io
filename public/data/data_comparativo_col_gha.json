@@ -13,13 +13,13 @@
       "primer_anio": 1960,
       "ultimo_anio": 2025
     },
-    "ultima_actualizacion": "2026-12-09",
+    "ultima_actualizacion": "2026-12-17",
     "nota": "Cada indicador usa el último año con dato disponible en ambos países; el año se indica en cada fila. Placeholders del CSV (0 y -100) tratados como nulos."
   },
   "indicadores": {
     "pib_percapita": {
       "anio": 2025,
-      "colombia": 8562,
+      "colombia": 8556,
       "oponente": 3257,
       "unidad": "USD",
       "label": "PIB per cápita",
@@ -27,7 +27,7 @@
     },
     "pib_total": {
       "anio": 2025,
-      "colombia": 457410,
+      "colombia": 457095,
       "oponente": 114210,
       "unidad": "millones USD",
       "label": "PIB total",
@@ -76,14 +76,14 @@
     "apertura": {
       "anio": 2024,
       "colombia": 36.32,
-      "oponente": 68.97,
+      "oponente": 70.07,
       "unidad": "% del PIB",
       "label": "Apertura comercial",
       "mejor": "mayor"
     },
     "deuda_externa": {
       "anio": 2025,
-      "colombia": 55.96,
+      "colombia": 56.0,
       "oponente": 34.0,
       "unidad": "% del PIB",
       "label": "Deuda externa",
@@ -427,7 +427,7 @@
       },
       {
         "anio": 2025,
-        "colombia": 8562,
+        "colombia": 8556,
         "oponente": 3257
       }
     ],
@@ -759,7 +759,7 @@
       },
       {
         "anio": 2025,
-        "colombia": 457410,
+        "colombia": 457095,
         "oponente": 114210
       }
     ],
@@ -2412,16 +2412,16 @@
       {
         "anio": 2023,
         "colombia": 40.13,
-        "oponente": 64.39
+        "oponente": 64.1
       },
       {
         "anio": 2024,
         "colombia": 36.32,
-        "oponente": 68.97
+        "oponente": 70.07
       },
       {
         "anio": 2025,
-        "colombia": 35.37,
+        "colombia": 35.4,
         "oponente": null
       }
     ],
@@ -2703,7 +2703,7 @@
       },
       {
         "anio": 2025,
-        "colombia": 55.96,
+        "colombia": 56.0,
         "oponente": 34.0
       }
     ],

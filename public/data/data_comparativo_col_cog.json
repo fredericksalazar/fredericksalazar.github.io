@@ -13,22 +13,22 @@
       "primer_anio": 1960,
       "ultimo_anio": 2025
     },
-    "ultima_actualizacion": "2026-12-09",
+    "ultima_actualizacion": "2026-12-17",
     "nota": "Cada indicador usa el último año con dato disponible en ambos países; el año se indica en cada fila. Placeholders del CSV (0 y -100) tratados como nulos."
   },
   "indicadores": {
     "pib_percapita": {
       "anio": 2025,
-      "colombia": 8562,
-      "oponente": 806.78,
+      "colombia": 8556,
+      "oponente": 822.76,
       "unidad": "USD",
       "label": "PIB per cápita",
       "mejor": "mayor"
     },
     "pib_total": {
       "anio": 2025,
-      "colombia": 457410,
-      "oponente": 91031,
+      "colombia": 457095,
+      "oponente": 92834,
       "unidad": "millones USD",
       "label": "PIB total",
       "mejor": "mayor"
@@ -75,16 +75,16 @@
     },
     "apertura": {
       "anio": 2025,
-      "colombia": 35.37,
-      "oponente": 87.33,
+      "colombia": 35.4,
+      "oponente": 84.28,
       "unidad": "% del PIB",
       "label": "Apertura comercial",
       "mejor": "mayor"
     },
     "deuda_externa": {
       "anio": 2025,
-      "colombia": 55.96,
-      "oponente": 16.86,
+      "colombia": 56.0,
+      "oponente": 16.53,
       "unidad": "% del PIB",
       "label": "Deuda externa",
       "mejor": "menor"
@@ -408,12 +408,12 @@
       {
         "anio": 2021,
         "colombia": 6223,
-        "oponente": 595.74
+        "oponente": 595.99
       },
       {
         "anio": 2022,
         "colombia": 6680,
-        "oponente": 687.74
+        "oponente": 687.84
       },
       {
         "anio": 2023,
@@ -423,12 +423,12 @@
       {
         "anio": 2024,
         "colombia": 7951,
-        "oponente": 692.89
+        "oponente": 702.11
       },
       {
         "anio": 2025,
-        "colombia": 8562,
-        "oponente": 806.78
+        "colombia": 8556,
+        "oponente": 822.76
       }
     ],
     "pib_total": [
@@ -740,12 +740,12 @@
       {
         "anio": 2021,
         "colombia": 318525,
-        "oponente": 59067
+        "oponente": 59091
       },
       {
         "anio": 2022,
         "colombia": 345632,
-        "oponente": 70422
+        "oponente": 70433
       },
       {
         "anio": 2023,
@@ -755,12 +755,12 @@
       {
         "anio": 2024,
         "colombia": 420504,
-        "oponente": 75716
+        "oponente": 76724
       },
       {
         "anio": 2025,
-        "colombia": 457410,
-        "oponente": 91031
+        "colombia": 457095,
+        "oponente": 92834
       }
     ],
     "poblacion": [
@@ -2407,12 +2407,12 @@
       {
         "anio": 2024,
         "colombia": 36.32,
-        "oponente": 94.25
+        "oponente": 93.65
       },
       {
         "anio": 2025,
-        "colombia": 35.37,
-        "oponente": 87.33
+        "colombia": 35.4,
+        "oponente": 84.28
       }
     ],
     "deuda_externa": [
@@ -2674,7 +2674,7 @@
       {
         "anio": 2021,
         "colombia": 61.85,
-        "oponente": 17.78
+        "oponente": 17.77
       },
       {
         "anio": 2022,
@@ -2689,12 +2689,12 @@
       {
         "anio": 2024,
         "colombia": 53.47,
-        "oponente": 16.57
+        "oponente": 16.35
       },
       {
         "anio": 2025,
-        "colombia": 55.96,
-        "oponente": 16.86
+        "colombia": 56.0,
+        "oponente": 16.53
       }
     ],
     "ied": [

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "ultima_actualizacion": "2026-12-16T15:00:00-05:00",
+    "ultima_actualizacion": "2026-12-17T13:37:38+00:00",
     "fuentes": {
       "salario_minimo": {
         "nombre": "Ministerio del Trabajo — decretos anuales de salario mínimo (compilación Wikipedia)",
@@ -40,8 +40,8 @@
       "actual": {
         "periodo": "2027-12",
         "valor": 294254,
-        "variacion": "subio",
-        "delta": 45159
+        "variacion": "sin-dato",
+        "delta": null
       },
       "unidad": "COP"
     },
@@ -49,8 +49,8 @@
       "actual": {
         "periodo": "2027-12",
         "valor": 10.1,
-        "variacion": "bajo",
-        "delta": -12.9
+        "variacion": "subio",
+        "delta": null
       },
       "unidad": "%"
     }

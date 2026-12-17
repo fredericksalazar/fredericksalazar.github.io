@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "ultima_actualizacion": "2026-12-09T15:53:40+00:00",
+    "ultima_actualizacion": "2026-12-17T14:55:46+00:00",
     "fuentes": {
       "comercio": {
         "nombre": "Banco Mundial — World Development Indicators",
@@ -30,9 +30,9 @@
     "exportaciones": {
       "actual": {
         "periodo": "2025-12",
-        "valor": 14.98,
+        "valor": 15.01,
         "variacion": "bajo",
-        "delta": -1.1
+        "delta": -1.07
       },
       "unidad": "% PIB"
     },
@@ -48,18 +48,18 @@
     "balanza_comercial": {
       "actual": {
         "periodo": "2025-12",
-        "valor": -2.41,
+        "valor": -2.42,
         "variacion": "bajo",
-        "delta": -0.72
+        "delta": -0.74
       },
       "unidad": "% PIB"
     },
     "apertura": {
       "actual": {
         "periodo": "2025-12",
-        "valor": 35.36,
+        "valor": 35.39,
         "variacion": "bajo",
-        "delta": -0.96
+        "delta": -0.93
       },
       "unidad": "% PIB"
     },
@@ -76,17 +76,17 @@
   "serie": [
     {
       "periodo": "2025-12",
-      "exportaciones": 14.98,
-      "exportaciones_delta": -1.1,
+      "exportaciones": 15.01,
+      "exportaciones_delta": -1.07,
       "exportaciones_variacion": "bajo",
       "importaciones": 20.38,
       "importaciones_delta": 0.14,
       "importaciones_variacion": "subio",
-      "balanza_comercial": -2.41,
-      "balanza_comercial_delta": -0.72,
+      "balanza_comercial": -2.42,
+      "balanza_comercial_delta": -0.74,
       "balanza_comercial_variacion": "bajo",
-      "apertura": 35.36,
-      "apertura_delta": -0.96,
+      "apertura": 35.39,
+      "apertura_delta": -0.93,
       "apertura_variacion": "bajo",
       "ied": 2.53,
       "ied_delta": -0.72,
@@ -100,8 +100,8 @@
       "importaciones": 20.24,
       "importaciones_delta": -2.09,
       "importaciones_variacion": "bajo",
-      "balanza_comercial": -1.69,
-      "balanza_comercial_delta": 0.58,
+      "balanza_comercial": -1.68,
+      "balanza_comercial_delta": 0.59,
       "balanza_comercial_variacion": "subio",
       "apertura": 36.32,
       "apertura_delta": -3.82,
@@ -1329,7 +1329,7 @@
     "2022": 20.39,
     "2023": 17.81,
     "2024": 16.08,
-    "2025": 14.98
+    "2025": 15.01
   },
   "matriz_exportaciones": {
     "1995": {
@@ -1789,6 +1789,7 @@
       "carbon": 555430.33,
       "petroleo": 1412943.13,
       "ferroniquel": 125155.61,
+      "no_tradicionales": 3557257.01,
       "total_tradicionales": 3352376.66
     },
     "1993": {
@@ -1796,13 +1797,15 @@
       "carbon": 564414.2,
       "petroleo": 1323259.64,
       "ferroniquel": 101897.99,
-      "total_tradicionales": 3129440.05
+      "no_tradicionales": 3994006.52,
+      "total_tradicionales": 3129440.04
     },
     "1994": {
       "cafe": 1990133.86,
       "carbon": 549833.33,
       "petroleo": 1312722.93,
       "ferroniquel": 118782.7,
+      "no_tradicionales": 4566055.25,
       "total_tradicionales": 3971472.8
     },
     "1995": {
@@ -1810,6 +1813,7 @@
       "carbon": 592538.82,
       "petroleo": 2184679.91,
       "ferroniquel": 184786.03,
+      "no_tradicionales": 5407165.42,
       "total_tradicionales": 4793899.06
     },
     "1996": {
@@ -1817,6 +1821,7 @@
       "carbon": 848553.53,
       "petroleo": 2947002.48,
       "ferroniquel": 172073.56,
+      "no_tradicionales": 5101504.04,
       "total_tradicionales": 5546060.18
     },
     "1997": {
@@ -1824,6 +1829,7 @@
       "carbon": 887899.24,
       "petroleo": 2707140.51,
       "ferroniquel": 160551.43,
+      "no_tradicionales": 5532269.47,
       "total_tradicionales": 6016759.35
     },
     "1998": {
@@ -1831,13 +1837,15 @@
       "carbon": 935696.79,
       "petroleo": 2328850.89,
       "ferroniquel": 119650.85,
-      "total_tradicionales": 5277300.73
+      "no_tradicionales": 5588324.72,
+      "total_tradicionales": 5277300.74
     },
     "1999": {
       "cafe": 1347202.65,
       "carbon": 856553.34,
       "petroleo": 3754744.28,
       "ferroniquel": 154109.41,
+      "no_tradicionales": 5504430.92,
       "total_tradicionales": 6112609.66
     },
     "2000": {
@@ -1845,6 +1853,7 @@
       "carbon": 892881.72,
       "petroleo": 4775488.0,
       "ferroniquel": 211403.69,
+      "no_tradicionales": 6211276.2,
       "total_tradicionales": 6947124.64
     },
     "2001": {
@@ -1852,6 +1861,7 @@
       "carbon": 1197013.28,
       "petroleo": 3285064.23,
       "ferroniquel": 235229.63,
+      "no_tradicionales": 6848747.34,
       "total_tradicionales": 5481149.0
     },
     "2002": {
@@ -1859,13 +1869,15 @@
       "carbon": 990515.24,
       "petroleo": 3275204.7,
       "ferroniquel": 271529.13,
-      "total_tradicionales": 5309450.59
+      "no_tradicionales": 6665938.1,
+      "total_tradicionales": 5309450.6
     },
     "2003": {
       "cafe": 809331.13,
       "carbon": 1422026.19,
       "petroleo": 3383239.51,
       "ferroniquel": 416228.25,
+      "no_tradicionales": 7097699.16,
       "total_tradicionales": 6030825.03
     },
     "2004": {
@@ -1873,6 +1885,7 @@
       "carbon": 1859074.17,
       "petroleo": 4227421.4,
       "ferroniquel": 636665.52,
+      "no_tradicionales": 9108924.2,
       "total_tradicionales": 7679403.63
     },
     "2005": {
@@ -1880,6 +1893,7 @@
       "carbon": 2554323.85,
       "petroleo": 5559383.23,
       "ferroniquel": 737157.62,
+      "no_tradicionales": 10823088.4,
       "total_tradicionales": 10322998.23
     },
     "2006": {
@@ -1887,6 +1901,7 @@
       "carbon": 2926419.6,
       "petroleo": 6333126.59,
       "ferroniquel": 1106849.6,
+      "no_tradicionales": 12674028.05,
       "total_tradicionales": 11837942.05
     },
     "2007": {
@@ -1894,6 +1909,7 @@
       "carbon": 3603883.57,
       "petroleo": 7322933.37,
       "ferroniquel": 1713558.02,
+      "no_tradicionales": 15909441.77,
       "total_tradicionales": 14369797.15
     },
     "2008": {
@@ -1901,6 +1917,7 @@
       "carbon": 4512608.56,
       "petroleo": 12210501.6,
       "ferroniquel": 778213.97,
+      "no_tradicionales": 17430084.62,
       "total_tradicionales": 19356290.68
     },
     "2009": {
@@ -1908,6 +1925,7 @@
       "carbon": 5416385.32,
       "petroleo": 10267501.95,
       "ferroniquel": 725933.99,
+      "no_tradicionales": 14893807.93,
       "total_tradicionales": 17952518.78
     },
     "2010": {
@@ -1915,6 +1933,7 @@
       "carbon": 6015184.47,
       "petroleo": 16501625.0,
       "ferroniquel": 967337.83,
+      "no_tradicionales": 14345632.14,
       "total_tradicionales": 25367704.26
     },
     "2011": {
@@ -1922,6 +1941,7 @@
       "carbon": 8396865.72,
       "petroleo": 28420664.79,
       "ferroniquel": 826621.46,
+      "no_tradicionales": 16662422.02,
       "total_tradicionales": 40252517.11
     },
     "2012": {
@@ -1929,6 +1949,7 @@
       "carbon": 7805189.98,
       "petroleo": 31558933.1,
       "ferroniquel": 881168.76,
+      "no_tradicionales": 17969876.98,
       "total_tradicionales": 42155288.95
     },
     "2013": {
@@ -1936,6 +1957,7 @@
       "carbon": 6687897.46,
       "petroleo": 32485854.63,
       "ferroniquel": 680123.59,
+      "no_tradicionales": 17088589.3,
       "total_tradicionales": 41737781.71
     },
     "2014": {
@@ -1943,6 +1965,7 @@
       "carbon": 6810062.51,
       "petroleo": 28988175.78,
       "ferroniquel": 640594.92,
+      "no_tradicionales": 15944673.69,
       "total_tradicionales": 38912080.87
     },
     "2015": {
@@ -1950,6 +1973,7 @@
       "carbon": 4560025.74,
       "petroleo": 14566129.51,
       "ferroniquel": 429753.19,
+      "no_tradicionales": 13935081.64,
       "total_tradicionales": 22082440.02
     },
     "2016": {
@@ -1957,6 +1981,7 @@
       "carbon": 4638881.18,
       "petroleo": 10795579.3,
       "ferroniquel": 327764.77,
+      "no_tradicionales": 13588423.59,
       "total_tradicionales": 18179917.38
     },
     "2017": {
@@ -1964,6 +1989,7 @@
       "carbon": 7389996.47,
       "petroleo": 13308015.22,
       "ferroniquel": 360543.77,
+      "no_tradicionales": 14449524.53,
       "total_tradicionales": 23572335.79
     },
     "2018": {
@@ -1971,6 +1997,7 @@
       "carbon": 7447913.06,
       "petroleo": 16842686.91,
       "ferroniquel": 558456.76,
+      "no_tradicionales": 14788209.82,
       "total_tradicionales": 27116567.57
     },
     "2019": {
@@ -1978,6 +2005,7 @@
       "carbon": 5668328.99,
       "petroleo": 15961953.42,
       "ferroniquel": 545023.75,
+      "no_tradicionales": 15032187.44,
       "total_tradicionales": 24456980.41
     },
     "2020": {
@@ -1985,6 +2013,7 @@
       "carbon": 4165865.47,
       "petroleo": 8754767.27,
       "ferroniquel": 435437.5,
+      "no_tradicionales": 15253142.22,
       "total_tradicionales": 15802668.44
     },
     "2021": {
@@ -1992,6 +2021,7 @@
       "carbon": 5652258.12,
       "petroleo": 13514410.6,
       "ferroniquel": 528447.6,
+      "no_tradicionales": 18603034.53,
       "total_tradicionales": 22786954.54
     },
     "2022": {
@@ -1999,6 +2029,7 @@
       "carbon": 12288826.9,
       "petroleo": 18724034.02,
       "ferroniquel": 908437.53,
+      "no_tradicionales": 21026518.57,
       "total_tradicionales": 35883618.08
     },
     "2023": {
@@ -2006,6 +2037,7 @@
       "carbon": 9163264.55,
       "petroleo": 15836355.21,
       "ferroniquel": 637336.62,
+      "no_tradicionales": 21340220.42,
       "total_tradicionales": 28428905.9
     },
     "2024": {
@@ -2013,6 +2045,7 @@
       "carbon": 7106629.87,
       "petroleo": 15032659.71,
       "ferroniquel": 542146.64,
+      "no_tradicionales": 23481676.07,
       "total_tradicionales": 26074845.1
     },
     "2025": {
@@ -2020,6 +2053,7 @@
       "carbon": 4901591.39,
       "petroleo": 12481905.21,
       "ferroniquel": 475477.42,
+      "no_tradicionales": 26554302.46,
       "total_tradicionales": 23647196.06
     },
     "2026": {
@@ -2027,7 +2061,8 @@
       "carbon": 4439536.43,
       "petroleo": 12980448.45,
       "ferroniquel": 302699.41,
-      "total_tradicionales": 22027.87
+      "no_tradicionales": 25392131.53,
+      "total_tradicionales": 22027876.04
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "ultima_actualizacion": "2026-12-09T15:53:40+00:00",
+    "ultima_actualizacion": "2026-12-17T14:55:46+00:00",
     "fuentes": {
       "banrep_trm": {
         "nombre": "Banco de la Republica — TRM",
@@ -29,18 +29,18 @@
     },
     "cobertura": {
       "primer_periodo": "1960-12",
-      "ultimo_periodo": "2026-11",
-      "total_registros": 330,
+      "ultimo_periodo": "2026-12",
+      "total_registros": 331,
       "granularidad": "mensual"
     }
   },
   "indicadores": {
     "trm": {
       "actual": {
-        "periodo": "2026-11",
-        "valor": 3221.74,
+        "periodo": "2026-12",
+        "valor": 3502.64,
         "variacion": "subio",
-        "delta": 22.83
+        "delta": 146.88
       },
       "unidad": "COP/USD"
     },
@@ -56,9 +56,9 @@
     "cuenta_corriente": {
       "actual": {
         "periodo": "2025-12",
-        "valor": -2.41,
+        "valor": -2.42,
         "variacion": "bajo",
-        "delta": -0.72
+        "delta": -0.74
       },
       "unidad": "% PIB"
     },
@@ -74,18 +74,36 @@
     "deuda_externa": {
       "actual": {
         "periodo": "2025-12",
-        "valor": 55.96,
+        "valor": 56.0,
         "variacion": "subio",
-        "delta": 2.49
+        "delta": 2.53
       },
       "unidad": "% PIB"
     }
   },
   "serie": [
     {
+      "periodo": "2026-12",
+      "trm": 3502.64,
+      "trm_delta": 146.88,
+      "trm_variacion": "subio",
+      "reservas_netas": null,
+      "reservas_netas_delta": null,
+      "reservas_netas_variacion": null,
+      "cuenta_corriente": null,
+      "cuenta_corriente_delta": null,
+      "cuenta_corriente_variacion": null,
+      "ied": null,
+      "ied_delta": null,
+      "ied_variacion": null,
+      "deuda_externa": null,
+      "deuda_externa_delta": null,
+      "deuda_externa_variacion": null
+    },
+    {
       "periodo": "2026-11",
-      "trm": 3221.74,
-      "trm_delta": 22.83,
+      "trm": 3355.76,
+      "trm_delta": 156.85,
       "trm_variacion": "subio",
       "reservas_netas": null,
       "reservas_netas_delta": null,
@@ -288,14 +306,14 @@
       "reservas_netas": 65.81,
       "reservas_netas_delta": 3.91,
       "reservas_netas_variacion": "subio",
-      "cuenta_corriente": -2.41,
-      "cuenta_corriente_delta": -0.72,
+      "cuenta_corriente": -2.42,
+      "cuenta_corriente_delta": -0.74,
       "cuenta_corriente_variacion": "bajo",
       "ied": 2.53,
       "ied_delta": -0.72,
       "ied_variacion": "bajo",
-      "deuda_externa": 55.96,
-      "deuda_externa_delta": 2.49,
+      "deuda_externa": 56.0,
+      "deuda_externa_delta": 2.53,
       "deuda_externa_variacion": "subio"
     },
     {
@@ -504,8 +522,8 @@
       "reservas_netas": 61.9,
       "reservas_netas_delta": 2.86,
       "reservas_netas_variacion": "subio",
-      "cuenta_corriente": -1.69,
-      "cuenta_corriente_delta": 0.58,
+      "cuenta_corriente": -1.68,
+      "cuenta_corriente_delta": 0.59,
       "cuenta_corriente_variacion": "subio",
       "ied": 3.25,
       "ied_delta": -1.33,
@@ -6048,7 +6066,7 @@
       "2023": 4327.55,
       "2024": 4071.18,
       "2025": 4053.02,
-      "2026": 3448.09
+      "2026": 3463.8
     },
     "reservas_netas": {
       "1960": 0.17,
@@ -6175,8 +6193,8 @@
       "2021": -5.64,
       "2022": -6.04,
       "2023": -2.27,
-      "2024": -1.69,
-      "2025": -2.41
+      "2024": -1.68,
+      "2025": -2.42
     },
     "ied": {
       "1970": 0.6,
@@ -6292,7 +6310,7 @@
       "2022": 60.47,
       "2023": 61.14,
       "2024": 53.47,
-      "2025": 55.96
+      "2025": 56.0
     }
   }
 }

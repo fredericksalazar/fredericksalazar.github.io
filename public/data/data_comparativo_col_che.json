@@ -13,21 +13,21 @@
       "primer_anio": 1960,
       "ultimo_anio": 2025
     },
-    "ultima_actualizacion": "2026-12-09",
+    "ultima_actualizacion": "2026-12-17",
     "nota": "Cada indicador usa el último año con dato disponible en ambos países; el año se indica en cada fila. Placeholders del CSV (0 y -100) tratados como nulos. El Banco Mundial sólo publica la deuda externa (% del INB) para países de ingreso bajo y medio, por lo que esa fila se omite para este rival."
   },
   "indicadores": {
     "pib_percapita": {
       "anio": 2025,
-      "colombia": 8562,
-      "oponente": 114769,
+      "colombia": 8556,
+      "oponente": 114829,
       "unidad": "USD",
       "label": "PIB per cápita",
       "mejor": "mayor"
     },
     "pib_total": {
       "anio": 2025,
-      "colombia": 457410,
+      "colombia": 457095,
       "oponente": 1043530,
       "unidad": "millones USD",
       "label": "PIB total",
@@ -75,7 +75,7 @@
     },
     "apertura": {
       "anio": 2025,
-      "colombia": 35.37,
+      "colombia": 35.4,
       "oponente": 147.16,
       "unidad": "% del PIB",
       "label": "Apertura comercial",
@@ -423,12 +423,12 @@
       {
         "anio": 2024,
         "colombia": 7951,
-        "oponente": 107702
+        "oponente": 107689
       },
       {
         "anio": 2025,
-        "colombia": 8562,
-        "oponente": 114769
+        "colombia": 8556,
+        "oponente": 114829
       }
     ],
     "pib_total": [
@@ -759,7 +759,7 @@
       },
       {
         "anio": 2025,
-        "colombia": 457410,
+        "colombia": 457095,
         "oponente": 1043530
       }
     ],
@@ -2426,7 +2426,7 @@
       },
       {
         "anio": 2025,
-        "colombia": 35.37,
+        "colombia": 35.4,
         "oponente": 147.16
       }
     ],
@@ -2708,7 +2708,7 @@
       },
       {
         "anio": 2025,
-        "colombia": 55.96,
+        "colombia": 56.0,
         "oponente": null
       }
     ],

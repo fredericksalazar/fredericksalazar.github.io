@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "ultima_actualizacion": "2026-12-09T15:53:39+00:00",
+    "ultima_actualizacion": "2026-12-17T13:37:38+00:00",
     "fuentes": {
       "empleo": {
         "nombre": "DANE — Departamento Administrativo Nacional de Estadística",
@@ -64,10 +64,10 @@
     },
     "informalidad": {
       "actual": {
-        "periodo": null,
-        "valor": null,
-        "variacion": null,
-        "delta": null
+        "periodo": "2026-10",
+        "valor": 54.34,
+        "variacion": "bajo",
+        "delta": -1.73
       },
       "unidad": "%"
     }
@@ -87,9 +87,9 @@
       "subempleo": 6.9,
       "subempleo_delta": -0.09,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 54.34,
+      "informalidad_delta": -1.73,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2026-09",
@@ -105,9 +105,9 @@
       "subempleo": 6.83,
       "subempleo_delta": 0.15,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 54.16,
+      "informalidad_delta": -0.39,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2026-08",
@@ -123,9 +123,9 @@
       "subempleo": 6.87,
       "subempleo_delta": -0.68,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 54.92,
+      "informalidad_delta": -0.78,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2026-07",
@@ -141,9 +141,9 @@
       "subempleo": 6.71,
       "subempleo_delta": -0.96,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 54.47,
+      "informalidad_delta": -0.31,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2026-06",
@@ -159,9 +159,9 @@
       "subempleo": 7.06,
       "subempleo_delta": -0.61,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.08,
+      "informalidad_delta": 0.01,
+      "informalidad_variacion": "subio"
     },
     {
       "periodo": "2026-05",
@@ -177,9 +177,9 @@
       "subempleo": 7.27,
       "subempleo_delta": -0.2,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 54.28,
+      "informalidad_delta": -0.8,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2026-04",
@@ -195,9 +195,9 @@
       "subempleo": 7.16,
       "subempleo_delta": -0.11,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 54.19,
+      "informalidad_delta": -0.78,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2026-03",
@@ -213,9 +213,9 @@
       "subempleo": 6.18,
       "subempleo_delta": -1.12,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.62,
+      "informalidad_delta": -2.11,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2026-02",
@@ -231,9 +231,9 @@
       "subempleo": 7.08,
       "subempleo_delta": -0.13,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.34,
+      "informalidad_delta": -2.28,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2026-01",
@@ -249,9 +249,9 @@
       "subempleo": 7.08,
       "subempleo_delta": -0.61,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.01,
+      "informalidad_delta": -1.12,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2025-12",
@@ -267,9 +267,9 @@
       "subempleo": 6.35,
       "subempleo_delta": -0.62,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.55,
+      "informalidad_delta": -1.2,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2025-11",
@@ -285,9 +285,9 @@
       "subempleo": 7.43,
       "subempleo_delta": -0.05,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.43,
+      "informalidad_delta": 0.21,
+      "informalidad_variacion": "subio"
     },
     {
       "periodo": "2025-10",
@@ -303,9 +303,9 @@
       "subempleo": 6.99,
       "subempleo_delta": -1.15,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 56.07,
+      "informalidad_delta": 0.79,
+      "informalidad_variacion": "subio"
     },
     {
       "periodo": "2025-09",
@@ -321,9 +321,9 @@
       "subempleo": 6.68,
       "subempleo_delta": -1.21,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 54.55,
+      "informalidad_delta": -0.98,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2025-08",
@@ -339,9 +339,9 @@
       "subempleo": 7.55,
       "subempleo_delta": 0.17,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.7,
+      "informalidad_delta": -0.26,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2025-07",
@@ -357,9 +357,9 @@
       "subempleo": 7.67,
       "subempleo_delta": -0.05,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 54.78,
+      "informalidad_delta": -1.23,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2025-06",
@@ -375,9 +375,9 @@
       "subempleo": 7.67,
       "subempleo_delta": -0.31,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.07,
+      "informalidad_delta": -0.9,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2025-05",
@@ -393,9 +393,9 @@
       "subempleo": 7.47,
       "subempleo_delta": -0.79,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.08,
+      "informalidad_delta": -0.55,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2025-04",
@@ -411,9 +411,9 @@
       "subempleo": 7.27,
       "subempleo_delta": -1.09,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 54.97,
+      "informalidad_delta": -0.78,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2025-03",
@@ -429,9 +429,9 @@
       "subempleo": 7.3,
       "subempleo_delta": -0.83,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 57.73,
+      "informalidad_delta": 1.61,
+      "informalidad_variacion": "subio"
     },
     {
       "periodo": "2025-02",
@@ -447,9 +447,9 @@
       "subempleo": 7.21,
       "subempleo_delta": -0.96,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 57.62,
+      "informalidad_delta": 0.66,
+      "informalidad_variacion": "subio"
     },
     {
       "periodo": "2025-01",
@@ -465,9 +465,9 @@
       "subempleo": 7.69,
       "subempleo_delta": 0.27,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 56.13,
+      "informalidad_delta": 0.45,
+      "informalidad_variacion": "subio"
     },
     {
       "periodo": "2024-12",
@@ -483,9 +483,9 @@
       "subempleo": 6.97,
       "subempleo_delta": -0.18,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 56.75,
+      "informalidad_delta": 0.51,
+      "informalidad_variacion": "subio"
     },
     {
       "periodo": "2024-11",
@@ -501,9 +501,9 @@
       "subempleo": 7.48,
       "subempleo_delta": -0.61,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.22,
+      "informalidad_delta": 0.06,
+      "informalidad_variacion": "subio"
     },
     {
       "periodo": "2024-10",
@@ -519,9 +519,9 @@
       "subempleo": 8.14,
       "subempleo_delta": 0.08,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.28,
+      "informalidad_delta": 0.13,
+      "informalidad_variacion": "subio"
     },
     {
       "periodo": "2024-09",
@@ -537,9 +537,9 @@
       "subempleo": 7.89,
       "subempleo_delta": -0.54,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.53,
+      "informalidad_delta": -0.55,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2024-08",
@@ -555,9 +555,9 @@
       "subempleo": 7.38,
       "subempleo_delta": -1.22,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.96,
+      "informalidad_delta": 0.09,
+      "informalidad_variacion": "subio"
     },
     {
       "periodo": "2024-07",
@@ -573,9 +573,9 @@
       "subempleo": 7.72,
       "subempleo_delta": -0.35,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 56.01,
+      "informalidad_delta": -0.33,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2024-06",
@@ -591,9 +591,9 @@
       "subempleo": 7.98,
       "subempleo_delta": -0.42,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.97,
+      "informalidad_delta": 0.27,
+      "informalidad_variacion": "subio"
     },
     {
       "periodo": "2024-05",
@@ -609,9 +609,9 @@
       "subempleo": 8.26,
       "subempleo_delta": 0.32,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.63,
+      "informalidad_delta": -0.09,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2024-04",
@@ -627,9 +627,9 @@
       "subempleo": 8.36,
       "subempleo_delta": 0.3,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.75,
+      "informalidad_delta": -0.04,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2024-03",
@@ -645,9 +645,9 @@
       "subempleo": 8.13,
       "subempleo_delta": -0.37,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 56.12,
+      "informalidad_delta": -2.27,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2024-02",
@@ -663,9 +663,9 @@
       "subempleo": 8.17,
       "subempleo_delta": -0.23,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 56.96,
+      "informalidad_delta": -1.3,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2024-01",
@@ -681,9 +681,9 @@
       "subempleo": 7.42,
       "subempleo_delta": -0.32,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.68,
+      "informalidad_delta": -2.16,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2023-12",
@@ -699,9 +699,9 @@
       "subempleo": 7.15,
       "subempleo_delta": -0.55,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 56.24,
+      "informalidad_delta": -1.13,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2023-11",
@@ -717,9 +717,9 @@
       "subempleo": 8.09,
       "subempleo_delta": 0.04,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.16,
+      "informalidad_delta": -2.6,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2023-10",
@@ -735,9 +735,9 @@
       "subempleo": 8.06,
       "subempleo_delta": 0.02,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.15,
+      "informalidad_delta": -2.43,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2023-09",
@@ -753,9 +753,9 @@
       "subempleo": 8.43,
       "subempleo_delta": -0.31,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 56.08,
+      "informalidad_delta": -2.56,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2023-08",
@@ -771,9 +771,9 @@
       "subempleo": 8.6,
       "subempleo_delta": -0.14,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.87,
+      "informalidad_delta": -1.46,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2023-07",
@@ -789,9 +789,9 @@
       "subempleo": 8.07,
       "subempleo_delta": -0.17,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 56.34,
+      "informalidad_delta": -1.78,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2023-06",
@@ -807,9 +807,9 @@
       "subempleo": 8.4,
       "subempleo_delta": -0.03,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.7,
+      "informalidad_delta": -2.55,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2023-05",
@@ -825,9 +825,9 @@
       "subempleo": 7.94,
       "subempleo_delta": -0.04,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.72,
+      "informalidad_delta": -1.32,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2023-04",
@@ -843,9 +843,9 @@
       "subempleo": 8.06,
       "subempleo_delta": -0.34,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 55.79,
+      "informalidad_delta": -2.15,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2023-03",
@@ -861,9 +861,9 @@
       "subempleo": 8.5,
       "subempleo_delta": 0.08,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 58.39,
+      "informalidad_delta": -0.72,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2023-02",
@@ -879,9 +879,9 @@
       "subempleo": 8.4,
       "subempleo_delta": -0.44,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 58.26,
+      "informalidad_delta": -1.06,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2023-01",
@@ -897,9 +897,9 @@
       "subempleo": 7.74,
       "subempleo_delta": 0.43,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 57.84,
+      "informalidad_delta": 0.99,
+      "informalidad_variacion": "subio"
     },
     {
       "periodo": "2022-12",
@@ -915,9 +915,9 @@
       "subempleo": 7.7,
       "subempleo_delta": 0.1,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 57.37,
+      "informalidad_delta": -1.46,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2022-11",
@@ -933,9 +933,9 @@
       "subempleo": 8.05,
       "subempleo_delta": 0.61,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 57.76,
+      "informalidad_delta": -0.62,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2022-10",
@@ -951,9 +951,9 @@
       "subempleo": 8.04,
       "subempleo_delta": 0.27,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 57.58,
+      "informalidad_delta": -1.36,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2022-09",
@@ -969,9 +969,9 @@
       "subempleo": 8.74,
       "subempleo_delta": 1.53,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 58.64,
+      "informalidad_delta": 0.16,
+      "informalidad_variacion": "subio"
     },
     {
       "periodo": "2022-08",
@@ -987,9 +987,9 @@
       "subempleo": 8.74,
       "subempleo_delta": 0.92,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 57.33,
+      "informalidad_delta": -3.01,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2022-07",
@@ -1005,9 +1005,9 @@
       "subempleo": 8.24,
       "subempleo_delta": 0.61,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 58.12,
+      "informalidad_delta": -0.79,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2022-06",
@@ -1023,9 +1023,9 @@
       "subempleo": 8.43,
       "subempleo_delta": 0.52,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 58.25,
+      "informalidad_delta": -1.45,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2022-05",
@@ -1041,9 +1041,9 @@
       "subempleo": 7.98,
       "subempleo_delta": 0.06,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 57.04,
+      "informalidad_delta": -1.76,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2022-04",
@@ -1059,9 +1059,9 @@
       "subempleo": 8.4,
       "subempleo_delta": 0.72,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 57.94,
+      "informalidad_delta": -1.25,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2022-03",
@@ -1077,9 +1077,9 @@
       "subempleo": 8.42,
       "subempleo_delta": 1.4,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 59.11,
+      "informalidad_delta": -1.49,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2022-02",
@@ -1095,9 +1095,9 @@
       "subempleo": 8.84,
       "subempleo_delta": 1.4,
       "subempleo_variacion": "subio",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 59.32,
+      "informalidad_delta": -2.25,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2022-01",
@@ -1113,9 +1113,9 @@
       "subempleo": 7.31,
       "subempleo_delta": -0.64,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
-      "informalidad_delta": null,
-      "informalidad_variacion": null
+      "informalidad": 56.85,
+      "informalidad_delta": -2.89,
+      "informalidad_variacion": "bajo"
     },
     {
       "periodo": "2021-12",
@@ -1131,7 +1131,7 @@
       "subempleo": 7.6,
       "subempleo_delta": -2.25,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
+      "informalidad": 58.83,
       "informalidad_delta": null,
       "informalidad_variacion": null
     },
@@ -1149,7 +1149,7 @@
       "subempleo": 7.44,
       "subempleo_delta": -2.48,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
+      "informalidad": 58.38,
       "informalidad_delta": null,
       "informalidad_variacion": null
     },
@@ -1167,7 +1167,7 @@
       "subempleo": 7.77,
       "subempleo_delta": -2.43,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
+      "informalidad": 58.94,
       "informalidad_delta": null,
       "informalidad_variacion": null
     },
@@ -1185,7 +1185,7 @@
       "subempleo": 7.21,
       "subempleo_delta": -2.28,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
+      "informalidad": 58.48,
       "informalidad_delta": null,
       "informalidad_variacion": null
     },
@@ -1203,7 +1203,7 @@
       "subempleo": 7.82,
       "subempleo_delta": -1.51,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
+      "informalidad": 60.34,
       "informalidad_delta": null,
       "informalidad_variacion": null
     },
@@ -1221,7 +1221,7 @@
       "subempleo": 7.63,
       "subempleo_delta": 7.63,
       "subempleo_variacion": "subio",
-      "informalidad": null,
+      "informalidad": 58.91,
       "informalidad_delta": null,
       "informalidad_variacion": null
     },
@@ -1239,7 +1239,7 @@
       "subempleo": 7.91,
       "subempleo_delta": 7.91,
       "subempleo_variacion": "subio",
-      "informalidad": null,
+      "informalidad": 59.7,
       "informalidad_delta": null,
       "informalidad_variacion": null
     },
@@ -1257,7 +1257,7 @@
       "subempleo": 7.92,
       "subempleo_delta": 7.92,
       "subempleo_variacion": "subio",
-      "informalidad": null,
+      "informalidad": 58.8,
       "informalidad_delta": null,
       "informalidad_variacion": null
     },
@@ -1275,7 +1275,7 @@
       "subempleo": 7.68,
       "subempleo_delta": 7.68,
       "subempleo_variacion": "subio",
-      "informalidad": null,
+      "informalidad": 59.19,
       "informalidad_delta": null,
       "informalidad_variacion": null
     },
@@ -1293,7 +1293,7 @@
       "subempleo": 7.02,
       "subempleo_delta": 7.02,
       "subempleo_variacion": "subio",
-      "informalidad": null,
+      "informalidad": 60.6,
       "informalidad_delta": null,
       "informalidad_variacion": null
     },
@@ -1311,7 +1311,7 @@
       "subempleo": 7.44,
       "subempleo_delta": -3.15,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
+      "informalidad": 61.57,
       "informalidad_delta": null,
       "informalidad_variacion": null
     },
@@ -1329,7 +1329,7 @@
       "subempleo": 7.95,
       "subempleo_delta": -2.84,
       "subempleo_variacion": "bajo",
-      "informalidad": null,
+      "informalidad": 59.74,
       "informalidad_delta": null,
       "informalidad_variacion": null
     },

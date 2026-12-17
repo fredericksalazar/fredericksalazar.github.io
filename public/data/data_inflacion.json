@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "ultima_actualizacion": "2026-12-16T15:00:00-05:00",
+    "ultima_actualizacion": "2026-12-17T13:37:38+00:00",
     "fuentes": {
       "inflacion": {
         "nombre": "DANE — Departamento Administrativo Nacional de Estadística",
@@ -20,17 +20,17 @@
     },
     "cobertura": {
       "primer_periodo": "2004-01",
-      "ultimo_periodo": "2026-11",
-      "total_registros": 275
+      "ultimo_periodo": "2026-12",
+      "total_registros": 276
     }
   },
   "indicadores": {
     "inflacion_anual": {
       "actual": {
         "periodo": "2026-11",
-        "valor": 6.62,
+        "valor": 6.61,
         "variacion": "subio",
-        "delta": 0.32
+        "delta": 0.31
       },
       "unidad": "%"
     },
@@ -45,7 +45,7 @@
     },
     "tasa_interes": {
       "actual": {
-        "periodo": "2026-11",
+        "periodo": "2026-12",
         "valor": 12.25,
         "variacion": "igual",
         "delta": 0.0
@@ -55,18 +55,33 @@
     "spread": {
       "actual": {
         "periodo": "2026-11",
-        "valor": 5.63,
+        "valor": 5.64,
         "variacion": "bajo",
-        "delta": -0.32
+        "delta": -0.31
       },
       "unidad": "pp"
     }
   },
   "serie": [
     {
+      "periodo": "2026-12",
+      "inflacion_anual": null,
+      "inflacion_anual_delta": null,
+      "inflacion_anual_variacion": null,
+      "inflacion_mensual": null,
+      "inflacion_mensual_delta": null,
+      "inflacion_mensual_variacion": null,
+      "tasa_interes": 12.25,
+      "tasa_interes_delta": 0.0,
+      "tasa_interes_variacion": "igual",
+      "spread": null,
+      "spread_delta": null,
+      "spread_variacion": null
+    },
+    {
       "periodo": "2026-11",
-      "inflacion_anual": 6.62,
-      "inflacion_anual_delta": 0.32,
+      "inflacion_anual": 6.61,
+      "inflacion_anual_delta": 0.31,
       "inflacion_anual_variacion": "subio",
       "inflacion_mensual": 0.37,
       "inflacion_mensual_delta": 0.17,
@@ -74,8 +89,8 @@
       "tasa_interes": 12.25,
       "tasa_interes_delta": 0.0,
       "tasa_interes_variacion": "igual",
-      "spread": 5.63,
-      "spread_delta": -0.32,
+      "spread": 5.64,
+      "spread_delta": -0.31,
       "spread_variacion": "bajo"
     },
     {
@@ -762,10 +777,10 @@
       "inflacion_mensual_delta": 0.52,
       "inflacion_mensual_variacion": "subio",
       "tasa_interes": 12.0484,
-      "tasa_interes_delta": 0.629,
+      "tasa_interes_delta": 0.5645,
       "tasa_interes_variacion": "subio",
       "spread": -1.2016,
-      "spread_delta": 0.499,
+      "spread_delta": 0.4345,
       "spread_variacion": "subio"
     },
     {
@@ -776,11 +791,11 @@
       "inflacion_mensual": 1.26,
       "inflacion_mensual_delta": 0.49,
       "inflacion_mensual_variacion": "subio",
-      "tasa_interes": 11.4194,
-      "tasa_interes_delta": 0.4194,
+      "tasa_interes": 11.4839,
+      "tasa_interes_delta": 0.4839,
       "tasa_interes_variacion": "subio",
-      "spread": -1.7006,
-      "spread_delta": -0.1706,
+      "spread": -1.6361,
+      "spread_delta": -0.1061,
       "spread_variacion": "bajo"
     },
     {
@@ -867,10 +882,10 @@
       "inflacion_mensual_delta": -0.33,
       "inflacion_mensual_variacion": "bajo",
       "tasa_interes": 6.0,
-      "tasa_interes_delta": 0.0323,
-      "tasa_interes_variacion": "subio",
+      "tasa_interes_delta": 0.0,
+      "tasa_interes_variacion": "igual",
       "spread": -3.68,
-      "spread_delta": -0.5877,
+      "spread_delta": -0.62,
       "spread_variacion": "bajo"
     },
     {
@@ -881,11 +896,11 @@
       "inflacion_mensual": 0.84,
       "inflacion_mensual_delta": -0.41,
       "inflacion_mensual_variacion": "bajo",
-      "tasa_interes": 5.9677,
-      "tasa_interes_delta": 0.9677,
+      "tasa_interes": 6.0,
+      "tasa_interes_delta": 1.0,
       "tasa_interes_variacion": "subio",
-      "spread": -3.0923,
-      "spread_delta": 1.1377,
+      "spread": -3.06,
+      "spread_delta": 1.17,
       "spread_variacion": "subio"
     },
     {
@@ -942,10 +957,10 @@
       "inflacion_mensual_delta": 0.94,
       "inflacion_mensual_variacion": "subio",
       "tasa_interes": 3.0323,
-      "tasa_interes_delta": 0.3387,
+      "tasa_interes_delta": 0.3065,
       "tasa_interes_variacion": "subio",
       "spread": -3.9077,
-      "spread_delta": -0.9813,
+      "spread_delta": -1.0135,
       "spread_variacion": "bajo"
     },
     {
@@ -956,11 +971,11 @@
       "inflacion_mensual": 0.73,
       "inflacion_mensual_delta": 0.23,
       "inflacion_mensual_variacion": "subio",
-      "tasa_interes": 2.6936,
-      "tasa_interes_delta": 0.2103,
+      "tasa_interes": 2.7258,
+      "tasa_interes_delta": 0.2425,
       "tasa_interes_variacion": "subio",
-      "spread": -2.9264,
-      "spread_delta": -0.1597,
+      "spread": -2.8942,
+      "spread_delta": -0.1275,
       "spread_variacion": "bajo"
     },
     {
@@ -1182,10 +1197,10 @@
       "inflacion_mensual_delta": 0.33,
       "inflacion_mensual_variacion": "subio",
       "tasa_interes": 1.975,
-      "tasa_interes_delta": -0.2911,
+      "tasa_interes_delta": -0.275,
       "tasa_interes_variacion": "bajo",
       "spread": 0.005,
-      "spread_delta": -0.3911,
+      "spread_delta": -0.375,
       "spread_variacion": "bajo"
     },
     {
@@ -1196,11 +1211,11 @@
       "inflacion_mensual": -0.01,
       "inflacion_mensual_delta": -0.01,
       "inflacion_mensual_variacion": "bajo",
-      "tasa_interes": 2.2661,
-      "tasa_interes_delta": -0.2339,
+      "tasa_interes": 2.25,
+      "tasa_interes_delta": -0.25,
       "tasa_interes_variacion": "bajo",
-      "spread": 0.3961,
-      "spread_delta": -0.1339,
+      "spread": 0.38,
+      "spread_delta": -0.15,
       "spread_variacion": "bajo"
     },
     {
