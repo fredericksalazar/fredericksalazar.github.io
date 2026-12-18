@@ -13,7 +13,7 @@
       "primer_anio": 1960,
       "ultimo_anio": 2025
     },
-    "ultima_actualizacion": "2026-12-17",
+    "ultima_actualizacion": "2026-12-18",
     "nota": "Cada indicador usa el último año con dato disponible en ambos países; el año se indica en cada fila. Placeholders del CSV (0 y -100) tratados como nulos. El Banco Mundial sólo publica la deuda externa (% del INB) para países de ingreso bajo y medio, por lo que esa fila se omite para este rival."
   },
   "indicadores": {
@@ -36,7 +36,7 @@
     "poblacion": {
       "anio": 2025,
       "colombia": 53425635,
-      "oponente": 10804871,
+      "oponente": 11405627,
       "unidad": "habitantes",
       "label": "Población",
       "mejor": "mayor"
@@ -1022,77 +1022,77 @@
       {
         "anio": 2011,
         "colombia": 45259614,
-        "oponente": 10557560
+        "oponente": 10565836
       },
       {
         "anio": 2012,
         "colombia": 45715810,
-        "oponente": 10514844
+        "oponente": 10531420
       },
       {
         "anio": 2013,
         "colombia": 46151584,
-        "oponente": 10457295
+        "oponente": 10473991
       },
       {
         "anio": 2014,
         "colombia": 46565429,
-        "oponente": 10401062
+        "oponente": 10419607
       },
       {
         "anio": 2015,
         "colombia": 46969940,
-        "oponente": 10358076
+        "oponente": 10381838
       },
       {
         "anio": 2016,
         "colombia": 47437512,
-        "oponente": 10325452
+        "oponente": 10356516
       },
       {
         "anio": 2017,
         "colombia": 48131078,
-        "oponente": 10300300
+        "oponente": 10340124
       },
       {
         "anio": 2018,
         "colombia": 49024465,
-        "oponente": 10283822
+        "oponente": 10334633
       },
       {
         "anio": 2019,
         "colombia": 49907985,
-        "oponente": 10286263
+        "oponente": 10354446
       },
       {
         "anio": 2020,
         "colombia": 50629997,
-        "oponente": 10297081
+        "oponente": 10373508
       },
       {
         "anio": 2021,
         "colombia": 51188173,
-        "oponente": 10361831
+        "oponente": 10407707
       },
       {
         "anio": 2022,
         "colombia": 51737944,
-        "oponente": 10434332
+        "oponente": 10764411
       },
       {
         "anio": 2023,
         "colombia": 52321152,
-        "oponente": 10578174
+        "oponente": 11067026
       },
       {
         "anio": 2024,
         "colombia": 52886363,
-        "oponente": 10694681
+        "oponente": 11295785
       },
       {
         "anio": 2025,
         "colombia": 53425635,
-        "oponente": 10804871
+        "oponente": 11405627
       }
     ],
     "inflacion": [

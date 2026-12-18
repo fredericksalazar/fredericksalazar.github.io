@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "ultima_actualizacion": "2026-12-17T14:55:46+00:00",
+    "ultima_actualizacion": "2026-12-18T16:49:23+00:00",
     "fuentes": {
       "banrep_trm": {
         "nombre": "Banco de la Republica — TRM",
@@ -38,9 +38,9 @@
     "trm": {
       "actual": {
         "periodo": "2026-12",
-        "valor": 3502.64,
+        "valor": 3500.24,
         "variacion": "subio",
-        "delta": 146.88
+        "delta": 144.48
       },
       "unidad": "COP/USD"
     },
@@ -84,8 +84,8 @@
   "serie": [
     {
       "periodo": "2026-12",
-      "trm": 3502.64,
-      "trm_delta": 146.88,
+      "trm": 3500.24,
+      "trm_delta": 144.48,
       "trm_variacion": "subio",
       "reservas_netas": null,
       "reservas_netas_delta": null,
@@ -6066,7 +6066,7 @@
       "2023": 4327.55,
       "2024": 4071.18,
       "2025": 4053.02,
-      "2026": 3463.8
+      "2026": 3463.6
     },
     "reservas_netas": {
       "1960": 0.17,

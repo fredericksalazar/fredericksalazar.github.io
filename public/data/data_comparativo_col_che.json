@@ -13,7 +13,7 @@
       "primer_anio": 1960,
       "ultimo_anio": 2025
     },
-    "ultima_actualizacion": "2026-12-17",
+    "ultima_actualizacion": "2026-12-18",
     "nota": "Cada indicador usa el último año con dato disponible en ambos países; el año se indica en cada fila. Placeholders del CSV (0 y -100) tratados como nulos. El Banco Mundial sólo publica la deuda externa (% del INB) para países de ingreso bajo y medio, por lo que esa fila se omite para este rival."
   },
   "indicadores": {
@@ -36,7 +36,7 @@
     "poblacion": {
       "anio": 2025,
       "colombia": 53425635,
-      "oponente": 9092436,
+      "oponente": 9087659,
       "unidad": "habitantes",
       "label": "Población",
       "mejor": "mayor"
@@ -1087,12 +1087,12 @@
       {
         "anio": 2024,
         "colombia": 52886363,
-        "oponente": 9005582
+        "oponente": 9006644
       },
       {
         "anio": 2025,
         "colombia": 53425635,
-        "oponente": 9092436
+        "oponente": 9087659
       }
     ],
     "inflacion": [
